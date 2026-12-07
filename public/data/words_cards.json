@@ -1,0 +1,95 @@
+[
+  {
+    "id": "w_001",
+    "hsk_level": 1,
+    "word": "喜欢",
+    "pinyin_display": "xǐ huan (3, neutral/1)",
+    "meaning": "to like; to be fond of",
+    "status": "BOUND MORPHEME (欢 is bound in modern Mandarin; 喜 can stand alone in formal/compound contexts)",
+    "literal_breakdown": [
+      { "char": "喜", "literal": "happiness; joy; delight" },
+      { "char": "欢", "literal": "joyous; vigorous; pleased" }
+    ],
+    "component_analysis": [
+      {
+        "char": "喜",
+        "analysis": "壴 (drum on a stand) -> Festive Drum, 口 (mouth) -> Laughing Mouth. Pictograph of beating a drum and singing in celebration."
+      },
+      {
+        "char": "欢",
+        "analysis": "又 (right hand) -> Hand, 欠 (person yawning/exhaling) -> Cheering Person. Simplified from 歡 (replacing the complex heron phonetic with 又)."
+      }
+    ],
+    "mnemonic": "At a block party, a giant Laughing Mouth (口) bangs on a Festive Drum (壴) while a Cheering Person (欠) waves their Hand (又) in the air because they genuinely **like** the music.",
+    "sound_tag": "\"She huan\" — sounds like \"She won!\" (celebrating something you like).",
+    "micro_context": {
+      "hanzi_before": "我非常",
+      "hanzi_target": "喜欢",
+      "hanzi_after": "吃中国菜。",
+      "pinyin": "Wǒ fēicháng xǐhuan chī Zhōngguócài.",
+      "meaning": "I really like eating Chinese food."
+    }
+  },
+  {
+    "id": "w_002",
+    "hsk_level": 1,
+    "word": "电脑",
+    "pinyin_display": "diàn nǎo (4, 3)",
+    "meaning": "computer",
+    "status": "MUST BE TOGETHER (Compound noun: literal \"electric brain\")",
+    "literal_breakdown": [
+      { "char": "电", "literal": "electricity; lightning" },
+      { "char": "脑", "literal": "brain; mind" }
+    ],
+    "component_analysis": [
+      {
+        "char": "电",
+        "analysis": "日/田-top (lightning flash) -> Power Box, 乚 (tail/hook) -> Lightning Bolt. Simplified from 電 by removing the rain radical (雨)."
+      },
+      {
+        "char": "脑",
+        "analysis": "月 (flesh/body radical) -> Organ Meat, 亠 + 凶 (skull & brain folds) -> Cracked Skull. Simplified from 腦."
+      }
+    ],
+    "mnemonic": "A glowing Lightning Bolt (电) shoots straight into a jar of Organ Meat (月) sitting inside a Cracked Skull (凶), bringing an artificial **computer** brain to life.",
+    "sound_tag": "\"Dian now!\" — \"Turn on the **dian** (computer) **now**!\"",
+    "micro_context": {
+      "hanzi_before": "我的",
+      "hanzi_target": "电脑",
+      "hanzi_after": "在桌子上。",
+      "pinyin": "Wǒ de diànnǎo zài zhuōzi shàng.",
+      "meaning": "My computer is on the table."
+    }
+  },
+  {
+    "id": "w_003",
+    "hsk_level": 1,
+    "word": "东西",
+    "pinyin_display": "dōng xi (1, neutral/1)",
+    "meaning": "thing; object; stuff",
+    "status": "MUST BE TOGETHER (As \"thing\"; separately 东 = east and 西 = west)",
+    "literal_breakdown": [
+      { "char": "东", "literal": "east" },
+      { "char": "西", "literal": "west" }
+    ],
+    "component_analysis": [
+      {
+        "char": "东",
+        "analysis": "一 + 撇折 (tied sack) -> Bundled Sack, 小 (small/three dots) -> Tied Ends. Originally a bag tied at both ends; simplified from 東."
+      },
+      {
+        "char": "西",
+        "analysis": "一 (cover) + 儿/口 (nest) -> Bird's Nest. Pictograph of a bird settling into its nest at sunset in the west."
+      }
+    ],
+    "mnemonic": "A traveler carries a Bundled Sack (东) filled with random **things** from the East and dumps them into a giant Bird's Nest (西) in the West.",
+    "sound_tag": "\"Dong she\" — ringing a **dong** bell every time **she** buys a new **thing**.",
+    "micro_context": {
+      "hanzi_before": "你想买什么",
+      "hanzi_target": "东西",
+      "hanzi_after": "？",
+      "pinyin": "Nǐ xiǎng mǎi shénme dōngxi?",
+      "meaning": "What things do you want to buy?"
+    }
+  }
+]
