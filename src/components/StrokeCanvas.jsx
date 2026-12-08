@@ -2,10 +2,10 @@ import { useEffect, useRef, useState } from 'react';
 import HanziWriter from 'hanzi-writer';
 import { Play, PenTool, RotateCcw } from 'lucide-react';
 
-export default function StrokeCanvas({ character, size = 200 }) {
+export default function StrokeCanvas({ character, size = 190, onPracticeComplete }) {
   const containerRef = useRef(null);
   const writerRef = useRef(null);
-  const [mode, setMode] = useState('animate'); // 'animate' | 'quiz'
+  const [mode, setMode] = useState('animate');
   const [statusText, setStatusText] = useState('');
 
   useEffect(() => {
@@ -24,7 +24,6 @@ export default function StrokeCanvas({ character, size = 200 }) {
       outlineColor: '#334155',
       drawingColor: '#38bdf8',
       highlightColor: '#22c55e',
-      // CRITICAL: Load strictly from local /public/data/strokes/ instead of jsdelivr CDN
       charDataLoader: (char, onComplete) => {
         fetch(`./data/strokes/${char}.json`)
           .then((res) => {
@@ -57,12 +56,13 @@ export default function StrokeCanvas({ character, size = 200 }) {
     setMode('quiz');
     setStatusText('Draw the strokes in order');
     writerInstance.quiz({
-      onMistake: () => setStatusText('Wrong stroke order or direction—try again'),
+      onMistake: () => setStatusText('Wrong stroke order/direction—try again'),
       onCorrectStroke: (strokeData) => {
         setStatusText(`Stroke ${strokeData.strokeNum + 1} good!`);
       },
       onComplete: (summaryData) => {
-        setStatusText(`Completed with ${summaryData.totalMistakes} mistake(s)!`);
+        setStatusText(`Completed (${summaryData.totalMistakes} mistake(s))! +1 Rep`);
+        if (onPracticeComplete) onPracticeComplete(character);
       },
     });
   };
@@ -77,7 +77,6 @@ export default function StrokeCanvas({ character, size = 200 }) {
   return (
     <div className="stroke-box">
       <div className="canvas-grid" style={{ width: size, height: size }}>
-        {/* Tianzige (田字格) dashed guide lines */}
         <svg className="tianzi-grid" width={size} height={size}>
           <line x1={size / 2} y1="0" x2={size / 2} y2={size} stroke="#1e293b" strokeDasharray="4 4" />
           <line x1="0" y1={size / 2} x2={size} y2={size / 2} stroke="#1e293b" strokeDasharray="4 4" />

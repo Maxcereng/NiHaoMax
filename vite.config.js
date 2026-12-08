@@ -10,6 +10,7 @@ export default defineConfig({
       registerType: 'autoUpdate',
       includeAssets: [
         'icon.svg',
+        'apple-touch-icon.png',
         'data/nihaomax_db.json',
         'data/words_cards.json',
         'data/strokes/*.json',
