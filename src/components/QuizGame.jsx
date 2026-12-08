@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
+import StrokeCanvas from './StrokeCanvas';
 import { speakMandarin } from '../utils/speechAndTones';
-import { Volume2, Trophy, ArrowRight, RotateCcw } from 'lucide-react';
+import { Volume2, Trophy, ArrowRight, PenTool } from 'lucide-react';
 
 function shuffleArray(arr) {
   const copy = [...arr];
@@ -11,16 +12,17 @@ function shuffleArray(arr) {
   return copy;
 }
 
-export default function QuizGame({ deck, isWordDeck = false, onCorrectAnswer }) {
+export default function QuizGame({ deck, isWordDeck = false, charLookup = {}, onCorrectAnswer }) {
   const [questions, setQuestions] = useState([]);
   const [qIndex, setQIndex] = useState(0);
   const [options, setOptions] = useState([]);
   const [selectedIdx, setSelectedIdx] = useState(null);
+  const [completedChars, setCompletedChars] = useState({});
   const [score, setScore] = useState(0);
   const [streak, setStreak] = useState(0);
-  const [direction, setDirection] = useState('hanzi_to_meaning'); // 'hanzi_to_meaning' | 'meaning_to_hanzi'
+  // 'hanzi_to_meaning' | 'meaning_to_hanzi' | 'draw_strokes'
+  const [direction, setDirection] = useState('hanzi_to_meaning');
 
-  // Build shuffled question queue whenever deck changes
   useEffect(() => {
     if (!deck || deck.length < 4) return;
     setQuestions(shuffleArray(deck));
@@ -28,11 +30,11 @@ export default function QuizGame({ deck, isWordDeck = false, onCorrectAnswer }) 
     setScore(0);
     setStreak(0);
     setSelectedIdx(null);
+    setCompletedChars({});
   }, [deck]);
 
   const currentTarget = questions[qIndex];
 
-  // Generate 4 multiple-choice options for current question
   useEffect(() => {
     if (!currentTarget || deck.length < 4) return;
     const targetKey = isWordDeck ? currentTarget.word : currentTarget.hanzi;
@@ -42,6 +44,7 @@ export default function QuizGame({ deck, isWordDeck = false, onCorrectAnswer }) 
 
     setOptions(shuffleArray([currentTarget, ...distractors]));
     setSelectedIdx(null);
+    setCompletedChars({});
   }, [currentTarget, deck, isWordDeck, direction]);
 
   if (!deck || deck.length < 4) {
@@ -57,6 +60,38 @@ export default function QuizGame({ deck, isWordDeck = false, onCorrectAnswer }) 
   const targetHanzi = isWordDeck ? currentTarget.word : currentTarget.hanzi;
   const targetPinyin = isWordDeck ? currentTarget.pinyin_display : currentTarget.pinyin.join(' / ');
   const targetMeaning = currentTarget.meaning;
+  const targetChars = [...targetHanzi].filter((ch) => '\u4e00' <= ch && ch <= '\u9fff');
+
+  // Collect 2-4 short example usages/sentences for the current item
+  const getExamples = () => {
+    const list = [];
+    if (isWordDeck && currentTarget.micro_context) {
+      list.push({
+        word: `${currentTarget.micro_context.hanzi_before}${currentTarget.micro_context.hanzi_target}${currentTarget.micro_context.hanzi_after}`,
+        pinyin: currentTarget.micro_context.pinyin,
+        meaning: currentTarget.micro_context.meaning,
+      });
+    }
+    if (currentTarget.examples && currentTarget.examples.length > 0) {
+      for (const ex of currentTarget.examples) {
+        if (list.length < 4 && !list.some((x) => x.word === ex.word)) {
+          list.push(ex);
+        }
+      }
+    }
+    // Fallback to character lookup examples if needed
+    if (list.length < 2) {
+      for (const ch of targetChars) {
+        const cEx = charLookup[ch]?.examples || [];
+        for (const ex of cEx) {
+          if (list.length < 4 && !list.some((x) => x.word === ex.word)) {
+            list.push(ex);
+          }
+        }
+      }
+    }
+    return list.slice(0, 4);
+  };
 
   const handleChoice = (opt, idx) => {
     if (selectedIdx !== null) return;
@@ -76,6 +111,21 @@ export default function QuizGame({ deck, isWordDeck = false, onCorrectAnswer }) 
     }
   };
 
+  const handleStrokeCharDone = (ch) => {
+    setCompletedChars((prev) => {
+      const updated = { ...prev, [ch]: true };
+      const allDone = targetChars.every((c) => updated[c]);
+      if (allDone && selectedIdx === null) {
+        setSelectedIdx(0);
+        setScore((s) => s + 1);
+        setStreak((st) => st + 1);
+        speakMandarin(targetHanzi, 0.95);
+        if (onCorrectAnswer) onCorrectAnswer(targetHanzi);
+      }
+      return updated;
+    });
+  };
+
   const nextQuestion = () => {
     if (qIndex + 1 >= questions.length) {
       setQuestions(shuffleArray(deck));
@@ -84,6 +134,8 @@ export default function QuizGame({ deck, isWordDeck = false, onCorrectAnswer }) 
       setQIndex((i) => i + 1);
     }
   };
+
+  const examples = getExamples();
 
   return (
     <div className="quiz-container">
@@ -108,12 +160,18 @@ export default function QuizGame({ deck, isWordDeck = false, onCorrectAnswer }) 
           >
             Meaning → Hanzi
           </button>
+          <button
+            className={direction === 'draw_strokes' ? 'pill-active' : 'pill'}
+            onClick={() => setDirection('draw_strokes')}
+          >
+            <PenTool size={13} /> Draw Strokes
+          </button>
         </div>
       </div>
 
-      {/* Prompt Card */}
+      {/* Prompt Box */}
       <div className="quiz-prompt-box">
-        {direction === 'hanzi_to_meaning' ? (
+        {direction === 'hanzi_to_meaning' && (
           <>
             <div className="quiz-big-hanzi">{targetHanzi}</div>
             <button
@@ -124,61 +182,113 @@ export default function QuizGame({ deck, isWordDeck = false, onCorrectAnswer }) 
               <Volume2 size={15} /> Audio Hint
             </button>
           </>
-        ) : (
+        )}
+
+        {direction === 'meaning_to_hanzi' && (
           <>
             <div className="quiz-prompt-meaning">{targetMeaning}</div>
             <div className="quiz-prompt-pinyin">{targetPinyin}</div>
-            <button
-              className="btn-audio"
-              onClick={() => speakMandarin(targetHanzi, 0.9)}
-            >
+            <button className="btn-audio" onClick={() => speakMandarin(targetHanzi, 0.9)}>
               <Volume2 size={15} /> Hear Word
             </button>
           </>
         )}
-      </div>
 
-      {/* 4 Answer Choices */}
-      <div className="quiz-options-grid">
-        {options.map((opt, idx) => {
-          const optHanzi = isWordDeck ? opt.word : opt.hanzi;
-          const optPinyin = isWordDeck ? opt.pinyin_display : opt.pinyin.join(' / ');
-          const isCorrect = optHanzi === targetHanzi;
-
-          let btnClass = 'quiz-option';
-          if (selectedIdx !== null) {
-            if (isCorrect) btnClass = 'quiz-option-correct';
-            else if (idx === selectedIdx) btnClass = 'quiz-option-wrong';
-          }
-
-          return (
-            <button
-              key={`${optHanzi}-${idx}`}
-              className={btnClass}
-              onClick={() => handleChoice(opt, idx)}
-            >
-              {direction === 'hanzi_to_meaning' ? (
-                <>
-                  <span className="opt-pinyin">{optPinyin}</span>
-                  <span className="opt-meaning">{opt.meaning}</span>
-                </>
-              ) : (
-                <span className="opt-hanzi">{optHanzi}</span>
-              )}
+        {direction === 'draw_strokes' && (
+          <>
+            <div className="quiz-prompt-meaning">{targetMeaning}</div>
+            <div className="quiz-prompt-pinyin">{targetPinyin}</div>
+            <button className="btn-audio" onClick={() => speakMandarin(targetHanzi, 0.9)}>
+              <Volume2 size={15} /> Hear Pronunciation
             </button>
-          );
-        })}
+
+            <div className="multi-stroke-row" style={{ justifyContent: 'center', marginTop: '0.75rem' }}>
+              {targetChars.map((ch, idx) => (
+                <StrokeCanvas
+                  key={`${targetHanzi}-${ch}-${idx}-${qIndex}`}
+                  character={ch}
+                  size={175}
+                  defaultMode="quiz"
+                  hideOutline={true}
+                  onPracticeComplete={handleStrokeCharDone}
+                />
+              ))}
+            </div>
+          </>
+        )}
       </div>
 
-      {/* Post-answer Feedback & Next Button */}
+      {/* Multiple Choice Options (for Hanzi->Meaning and Meaning->Hanzi) */}
+      {direction !== 'draw_strokes' && (
+        <div className="quiz-options-grid">
+          {options.map((opt, idx) => {
+            const optHanzi = isWordDeck ? opt.word : opt.hanzi;
+            const optPinyin = isWordDeck ? opt.pinyin_display : opt.pinyin.join(' / ');
+            const isCorrect = optHanzi === targetHanzi;
+
+            let btnClass = 'quiz-option';
+            if (selectedIdx !== null) {
+              if (isCorrect) btnClass = 'quiz-option-correct';
+              else if (idx === selectedIdx) btnClass = 'quiz-option-wrong';
+            }
+
+            return (
+              <button
+                key={`${optHanzi}-${idx}`}
+                className={btnClass}
+                onClick={() => handleChoice(opt, idx)}
+              >
+                {direction === 'hanzi_to_meaning' ? (
+                  <>
+                    <span className="opt-pinyin">{optPinyin}</span>
+                    <span className="opt-meaning">{opt.meaning}</span>
+                  </>
+                ) : (
+                  <span className="opt-hanzi">{optHanzi}</span>
+                )}
+              </button>
+            );
+          })}
+        </div>
+      )}
+
+      {/* Post-Answer Reveal + 2-4 Short Usage Examples */}
       {selectedIdx !== null && (
-        <div className="quiz-footer">
-          <div className="quiz-reveal">
-            <strong>{targetHanzi}</strong> ({targetPinyin}) — {targetMeaning}
+        <div className="quiz-reveal-panel">
+          <div className="quiz-footer">
+            <div className="quiz-reveal">
+              <strong>{targetHanzi}</strong> ({targetPinyin}) — {targetMeaning}
+            </div>
+            <button className="btn-active" onClick={nextQuestion}>
+              Next Question <ArrowRight size={16} />
+            </button>
           </div>
-          <button className="btn-active" onClick={nextQuestion}>
-            Next Question <ArrowRight size={16} />
-          </button>
+
+          {examples.length > 0 && (
+            <div className="examples-section" style={{ marginTop: '0.9rem' }}>
+              <h3>Examples in Context ({examples.length})</h3>
+              <div className="examples-grid">
+                {examples.map((ex, i) => (
+                  <div key={i} className="example-card">
+                    <div className="example-top">
+                      <div>
+                        <span className="example-word">{ex.word}</span>
+                        <span className="example-pinyin">{ex.pinyin}</span>
+                      </div>
+                      <button
+                        className="btn-audio-mini"
+                        onClick={() => speakMandarin(ex.word, 0.9)}
+                        title="Listen"
+                      >
+                        <Volume2 size={13} />
+                      </button>
+                    </div>
+                    <div className="example-meaning">{ex.meaning}</div>
+                  </div>
+                ))}
+              </div>
+            </div>
+          )}
         </div>
       )}
     </div>

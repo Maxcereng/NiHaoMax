@@ -1,12 +1,24 @@
 import { useEffect, useRef, useState } from 'react';
 import HanziWriter from 'hanzi-writer';
-import { Play, PenTool, RotateCcw } from 'lucide-react';
+import { Play, PenTool, RotateCcw, Eye } from 'lucide-react';
 
-export default function StrokeCanvas({ character, size = 190, onPracticeComplete }) {
+export default function StrokeCanvas({
+  character,
+  size = 190,
+  defaultMode = 'animate',
+  hideOutline = false,
+  onPracticeComplete,
+}) {
   const containerRef = useRef(null);
   const writerRef = useRef(null);
-  const [mode, setMode] = useState('animate');
+  const [mode, setMode] = useState(defaultMode);
+  const [outlineVisible, setOutlineVisible] = useState(!hideOutline);
   const [statusText, setStatusText] = useState('');
+
+  useEffect(() => {
+    setMode(defaultMode);
+    setOutlineVisible(!hideOutline);
+  }, [character, defaultMode, hideOutline]);
 
   useEffect(() => {
     if (!containerRef.current || !character) return;
@@ -17,7 +29,7 @@ export default function StrokeCanvas({ character, size = 190, onPracticeComplete
       width: size,
       height: size,
       padding: 12,
-      showOutline: true,
+      showOutline: !hideOutline,
       strokeAnimationSpeed: 1.2,
       delayBetweenStrokes: 200,
       strokeColor: '#f8fafc',
@@ -40,16 +52,16 @@ export default function StrokeCanvas({ character, size = 190, onPracticeComplete
 
     writerRef.current = writer;
 
-    if (mode === 'animate') {
-      writer.animateCharacter();
-    } else {
+    if (defaultMode === 'quiz') {
       startQuiz(writer);
+    } else {
+      writer.animateCharacter();
     }
 
     return () => {
       if (containerRef.current) containerRef.current.innerHTML = '';
     };
-  }, [character, size]);
+  }, [character, size, defaultMode, hideOutline]);
 
   const startQuiz = (writerInstance = writerRef.current) => {
     if (!writerInstance) return;
@@ -72,6 +84,12 @@ export default function StrokeCanvas({ character, size = 190, onPracticeComplete
     setStatusText('');
     writerRef.current?.cancelQuiz();
     writerRef.current?.animateCharacter();
+  };
+
+  const handlePeekOutline = () => {
+    if (!writerRef.current) return;
+    writerRef.current.showOutline();
+    setOutlineVisible(true);
   };
 
   return (
@@ -99,6 +117,15 @@ export default function StrokeCanvas({ character, size = 190, onPracticeComplete
         >
           <PenTool size={15} /> Practice
         </button>
+        {!outlineVisible && (
+          <button
+            onClick={handlePeekOutline}
+            className="btn-secondary"
+            title="Show faint character outline hint"
+          >
+            <Eye size={15} /> Hint
+          </button>
+        )}
         <button
           onClick={() => (mode === 'quiz' ? startQuiz() : handleAnimate())}
           className="btn-secondary"

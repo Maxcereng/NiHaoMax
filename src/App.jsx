@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import StrokeCanvas from './components/StrokeCanvas';
 import WordCardView from './components/WordCardView';
 import QuizGame from './components/QuizGame';
@@ -22,6 +22,7 @@ import {
   Bell,
   CheckCircle2,
   AlertTriangle,
+  FastForward,
 } from 'lucide-react';
 import './App.css';
 
@@ -57,19 +58,22 @@ export default function App() {
   const [wordDb, setWordDb] = useState(null);
 
   // Navigation & Filter States
-  const [deckCategory, setDeckCategory] = useState('freq'); // 'freq' | 'words' | 'hsk2' | 'hsk3'
+  const [deckCategory, setDeckCategory] = useState('freq');
   const [subDeck, setSubDeck] = useState('group_1_top_99');
-  const [wordTier, setWordTier] = useState('tier_1_top_99');
+  const [wordTier, setWordTier] = useState('curated');
   const [hskBlock, setHskBlock] = useState('all');
   const [currentIndex, setCurrentIndex] = useState(0);
   const [searchQuery, setSearchQuery] = useState('');
 
-  // Order & Mode Toggles
+  // Order, Mode & Auto-Advance Toggles
   const [isRandomOrder, setIsRandomOrder] = useState(false);
   const [shuffleSeed, setShuffleSeed] = useState(0);
-  const [studyMode, setStudyMode] = useState('cards'); // 'cards' | 'game'
+  const [studyMode, setStudyMode] = useState('cards');
+  const [autoAdvance, setAutoAdvance] = useState(true);
 
-  // Local-First Persistence: Character Reps & 5-Minute Daily Streak
+  // Track which characters of a multi-character word have been drawn in current session
+  const wordDrawnRef = useRef({});
+
   const [practiceCounts, setPracticeCounts] = useState(() => {
     try {
       return JSON.parse(localStorage.getItem('nihaomax_reps') || '{}');
@@ -98,7 +102,6 @@ export default function App() {
     }
   });
 
-  // Active 1-second timer (only counts while tab is visible)
   useEffect(() => {
     const interval = setInterval(() => {
       if (document.visibilityState !== 'visible') return;
@@ -109,7 +112,6 @@ export default function App() {
         let nextStreak = prev.streak;
         let nextCompleted = prev.lastCompletedDate;
 
-        // Unlock daily streak at 5 minutes (300 seconds)
         if (nextSeconds >= 300 && prev.lastCompletedDate !== today) {
           nextStreak = (prev.streak || 0) + 1;
           nextCompleted = today;
@@ -164,7 +166,6 @@ export default function App() {
     return map;
   }, [db]);
 
-  // Build ordered deck list
   const orderedDeck = useMemo(() => {
     if (!db || !wordDb) return [];
     let list = [];
@@ -225,11 +226,9 @@ export default function App() {
     return list;
   }, [db, wordDb, deckCategory, subDeck, wordTier, hskBlock, searchQuery, charLookup]);
 
-  // Apply Normal vs. Random Order
   const activeDeck = useMemo(() => {
     if (!isRandomOrder) return orderedDeck;
     const copy = [...orderedDeck];
-    // Deterministic Fisher-Yates shuffle keyed by shuffleSeed
     let seed = shuffleSeed + 1;
     for (let i = copy.length - 1; i > 0; i--) {
       seed = (seed * 16807) % 2147483647;
@@ -241,6 +240,34 @@ export default function App() {
 
   const currentItem = activeDeck[currentIndex] || activeDeck[0];
 
+  // Reset multi-char word drawing progress when card changes
+  useEffect(() => {
+    wordDrawnRef.current = {};
+  }, [currentIndex, deckCategory, subDeck, wordTier]);
+
+  // Handle stroke quiz completion + auto-advance to next card
+  const handleStrokeQuizSuccess = (completedChar) => {
+    incrementPractice(completedChar);
+
+    if (!autoAdvance || !currentItem) return;
+
+    if (deckCategory === 'words') {
+      wordDrawnRef.current[completedChar] = true;
+      const wordChars = [...currentItem.word].filter((c) => '\u4e00' <= c && c <= '\u9fff');
+      const allCharsDone = wordChars.every((c) => wordDrawnRef.current[c]);
+      if (allCharsDone) {
+        incrementPractice(currentItem.word);
+        setTimeout(() => {
+          setCurrentIndex((i) => (i < activeDeck.length - 1 ? i + 1 : 0));
+        }, 950);
+      }
+    } else {
+      setTimeout(() => {
+        setCurrentIndex((i) => (i < activeDeck.length - 1 ? i + 1 : 0));
+      }, 900);
+    }
+  };
+
   if (!db || !wordDb) {
     return <div className="loading-screen">Loading NiHaoMax Offline Database...</div>;
   }
@@ -251,7 +278,6 @@ export default function App() {
 
   return (
     <div className="app-shell">
-      {/* Top Bar with Daily 5-Min Streak & Reminder */}
       <header className="topbar">
         <div className="brand">
           <BookOpen size={22} className="brand-icon" />
@@ -293,7 +319,6 @@ export default function App() {
         </div>
       </header>
 
-      {/* Deck Category Tabs */}
       <section className="deck-controls">
         <div className="tab-group-row">
           <div className="tab-group">
@@ -323,12 +348,10 @@ export default function App() {
             </button>
           </div>
 
-          {/* Order Toggle & Guess Game Toggle */}
           <div className="mode-controls">
             <button
               className={!isRandomOrder ? 'pill-active' : 'pill'}
               onClick={() => { setIsRandomOrder(false); setCurrentIndex(0); }}
-              title="Show characters in standard rank/alphabetical order"
             >
               <ListOrdered size={14} /> Normal Order
             </button>
@@ -339,9 +362,18 @@ export default function App() {
                 setShuffleSeed((s) => s + 1);
                 setCurrentIndex(0);
               }}
-              title="Shuffle deck into random order"
             >
               <Shuffle size={14} /> Random Order
+            </button>
+
+            <span className="divider">|</span>
+
+            <button
+              className={autoAdvance ? 'pill-active' : 'pill'}
+              onClick={() => setAutoAdvance((v) => !v)}
+              title="Automatically jump to the next character after finishing stroke practice"
+            >
+              <FastForward size={13} /> Auto-Next: {autoAdvance ? 'ON' : 'OFF'}
             </button>
 
             <span className="divider">|</span>
@@ -361,7 +393,6 @@ export default function App() {
           </div>
         </div>
 
-        {/* Sub-Deck Pills */}
         {deckCategory === 'freq' && (
           <div className="sub-tabs">
             <button
@@ -443,11 +474,11 @@ export default function App() {
         )}
       </section>
 
-      {/* Main Workspace: Either Guess Game or Flashcard Study */}
       {studyMode === 'game' ? (
         <QuizGame
           deck={activeDeck}
           isWordDeck={deckCategory === 'words'}
+          charLookup={charLookup}
           onCorrectAnswer={incrementPractice}
         />
       ) : currentItem ? (
@@ -457,16 +488,12 @@ export default function App() {
               <WordCardView
                 card={currentItem}
                 practiceCount={practiceCounts[currentItem.word] || 0}
-                onPracticeComplete={incrementPractice}
+                onPracticeComplete={handleStrokeQuizSuccess}
               />
             ) : (
               (() => {
                 const { structure, parts } = parseDecomposition(currentItem.decomposition);
                 const reps = practiceCounts[currentItem.hanzi] || 0;
-                const charToneNotes = analyzeToneSandhi(
-                  currentItem.hanzi,
-                  currentItem.pinyin[0] || ''
-                );
 
                 return (
                   <>
@@ -484,7 +511,7 @@ export default function App() {
                       <button
                         className="reps-badge"
                         onClick={() => incrementPractice(currentItem.hanzi)}
-                        title="Click to log +1 practice rep (auto-increments when you complete stroke quiz)"
+                        title="Click to log +1 practice rep"
                       >
                         <CheckCircle2 size={14} /> Trained: {reps}x
                       </button>
@@ -494,7 +521,7 @@ export default function App() {
                       <StrokeCanvas
                         character={currentItem.hanzi}
                         size={190}
-                        onPracticeComplete={incrementPractice}
+                        onPracticeComplete={handleStrokeQuizSuccess}
                       />
 
                       <div className="hero-details">
@@ -542,7 +569,6 @@ export default function App() {
                       </div>
                     </div>
 
-                    {/* 2-4 Contextual Usage Examples */}
                     {currentItem.examples && currentItem.examples.length > 0 && (
                       <div className="examples-section">
                         <h3>Usage in Context ({currentItem.examples.length} Examples)</h3>
@@ -579,7 +605,6 @@ export default function App() {
               })()
             )}
 
-            {/* Shared Previous / Next Controls */}
             <div className="nav-footer">
               <button
                 className="btn-nav"
@@ -601,7 +626,6 @@ export default function App() {
             </div>
           </div>
 
-          {/* Right Sidebar Deck Grid with Mastery Color Coding */}
           <aside className="char-grid-panel">
             <div className="grid-header-row">
               <h3>
