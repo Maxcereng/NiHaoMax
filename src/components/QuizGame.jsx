@@ -12,6 +12,13 @@ function shuffleArray(arr) {
   return copy;
 }
 
+function formatPinyin(item, isWordDeck) {
+  if (!item) return '—';
+  if (isWordDeck) return item.pinyin_display || '';
+  if (Array.isArray(item.pinyin)) return item.pinyin.join(' / ');
+  return String(item.pinyin || '—');
+}
+
 export default function QuizGame({ deck, isWordDeck = false, charLookup = {}, onCorrectAnswer }) {
   const [questions, setQuestions] = useState([]);
   const [qIndex, setQIndex] = useState(0);
@@ -36,7 +43,7 @@ export default function QuizGame({ deck, isWordDeck = false, charLookup = {}, on
   const currentTarget = questions[qIndex];
 
   useEffect(() => {
-    if (!currentTarget || deck.length < 4) return;
+    if (!currentTarget || !deck || deck.length < 4) return;
     const targetKey = isWordDeck ? currentTarget.word : currentTarget.hanzi;
     const distractors = shuffleArray(
       deck.filter((item) => (isWordDeck ? item.word : item.hanzi) !== targetKey)
@@ -58,9 +65,9 @@ export default function QuizGame({ deck, isWordDeck = false, charLookup = {}, on
   if (!currentTarget) return null;
 
   const targetHanzi = isWordDeck ? currentTarget.word : currentTarget.hanzi;
-  const targetPinyin = isWordDeck ? currentTarget.pinyin_display : currentTarget.pinyin.join(' / ');
-  const targetMeaning = currentTarget.meaning;
-  const targetChars = [...targetHanzi].filter((ch) => '\u4e00' <= ch && ch <= '\u9fff');
+  const targetPinyin = formatPinyin(currentTarget, isWordDeck);
+  const targetMeaning = currentTarget.meaning || 'HSK Character';
+  const targetChars = [...(targetHanzi || '')].filter((ch) => '\u4e00' <= ch && ch <= '\u9fff');
 
   // Collect 2-4 short example usages/sentences for the current item
   const getExamples = () => {
@@ -72,14 +79,13 @@ export default function QuizGame({ deck, isWordDeck = false, charLookup = {}, on
         meaning: currentTarget.micro_context.meaning,
       });
     }
-    if (currentTarget.examples && currentTarget.examples.length > 0) {
+    if (Array.isArray(currentTarget.examples) && currentTarget.examples.length > 0) {
       for (const ex of currentTarget.examples) {
         if (list.length < 4 && !list.some((x) => x.word === ex.word)) {
           list.push(ex);
         }
       }
     }
-    // Fallback to character lookup examples if needed
     if (list.length < 2) {
       for (const ch of targetChars) {
         const cEx = charLookup[ch]?.examples || [];
@@ -218,12 +224,12 @@ export default function QuizGame({ deck, isWordDeck = false, charLookup = {}, on
         )}
       </div>
 
-      {/* Multiple Choice Options (for Hanzi->Meaning and Meaning->Hanzi) */}
+      {/* Multiple Choice Options */}
       {direction !== 'draw_strokes' && (
         <div className="quiz-options-grid">
           {options.map((opt, idx) => {
             const optHanzi = isWordDeck ? opt.word : opt.hanzi;
-            const optPinyin = isWordDeck ? opt.pinyin_display : opt.pinyin.join(' / ');
+            const optPinyin = formatPinyin(opt, isWordDeck);
             const isCorrect = optHanzi === targetHanzi;
 
             let btnClass = 'quiz-option';
@@ -241,7 +247,7 @@ export default function QuizGame({ deck, isWordDeck = false, charLookup = {}, on
                 {direction === 'hanzi_to_meaning' ? (
                   <>
                     <span className="opt-pinyin">{optPinyin}</span>
-                    <span className="opt-meaning">{opt.meaning}</span>
+                    <span className="opt-meaning">{opt.meaning || 'HSK Character'}</span>
                   </>
                 ) : (
                   <span className="opt-hanzi">{optHanzi}</span>
