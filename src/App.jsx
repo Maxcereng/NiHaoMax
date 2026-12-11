@@ -166,6 +166,30 @@ export default function App() {
     return map;
   }, [db]);
 
+  const jumpToCharacter = (targetChar) => {
+    if (!db || !targetChar) return;
+    const groups = [
+      ['group_1_top_99', db.frequency_groups.group_1_top_99],
+      ['group_2_next_400', db.frequency_groups.group_2_next_400],
+      ['group_3_next_500', db.frequency_groups.group_3_next_500],
+    ];
+    for (const [grpKey, list] of groups) {
+      const foundIdx = list.findIndex((c) => c.hanzi === targetChar);
+      if (foundIdx !== -1) {
+        setDeckCategory('freq');
+        setSubDeck(grpKey);
+        setIsRandomOrder(false);
+        setSearchQuery('');
+        setStudyMode('cards');
+        setCurrentIndex(foundIdx);
+        return;
+      }
+    }
+    setSearchQuery(targetChar);
+    setStudyMode('cards');
+    setCurrentIndex(0);
+  };
+
   const orderedDeck = useMemo(() => {
     if (!db || !wordDb) return [];
     let list = [];
@@ -552,18 +576,73 @@ export default function App() {
                         )}
 
                         <div className="anatomy-box">
-                          <h3>Component Analysis</h3>
-                          <p><strong>Structure:</strong> {structure}</p>
+                          <h3>Radical, Semantic & Phonetic Analysis</h3>
                           <p>
+                            <strong>Structure:</strong> {structure} &nbsp;|&nbsp;{' '}
                             <strong>Components:</strong>{' '}
-                            {parts.length > 0 ? parts.join('  +  ') : currentItem.hanzi}
+                            {parts.length > 0 ? parts.join(' + ') : currentItem.hanzi}
                           </p>
-                          {currentItem.etymology && (
-                            <p className="etymology-note">
-                              <strong>Formation ({currentItem.etymology.type}):</strong>{' '}
-                              {currentItem.etymology.hint ||
-                                `Semantic: ${currentItem.etymology.semantic || '—'} | Phonetic: ${currentItem.etymology.phonetic || '—'}`}
-                            </p>
+
+                          {currentItem.linguistic_breakdown && (
+                            <>
+                              <p>
+                                <strong>Radical (部首):</strong>{' '}
+                                <span className="char-highlight">{currentItem.linguistic_breakdown.radical}</span>
+                                {currentItem.linguistic_breakdown.radical_meaning
+                                  ? ` — "${currentItem.linguistic_breakdown.radical_meaning}"`
+                                  : ''}
+                              </p>
+
+                              {currentItem.linguistic_breakdown.semantic_component && (
+                                <p>
+                                  <strong>Semantic Component (意符 — Meaning):</strong>{' '}
+                                  <span className="char-highlight">
+                                    {currentItem.linguistic_breakdown.semantic_component}
+                                  </span>
+                                  {currentItem.linguistic_breakdown.semantic_meaning
+                                    ? ` (${currentItem.linguistic_breakdown.semantic_meaning})`
+                                    : ''}
+                                </p>
+                              )}
+
+                              {currentItem.linguistic_breakdown.phonetic_component && (
+                                <p>
+                                  <strong>Phonetic Component (声符 — Sound):</strong>{' '}
+                                  <span className="char-highlight">
+                                    {currentItem.linguistic_breakdown.phonetic_component}
+                                  </span>
+                                  {currentItem.linguistic_breakdown.phonetic_pinyin
+                                    ? ` [${currentItem.linguistic_breakdown.phonetic_pinyin}]`
+                                    : ''}
+                                  {currentItem.linguistic_breakdown.phonetic_meaning
+                                    ? ` — "${currentItem.linguistic_breakdown.phonetic_meaning}"`
+                                    : ''}
+                                </p>
+                              )}
+
+                              {currentItem.linguistic_breakdown.hint && (
+                                <p className="etymology-note">
+                                  <strong>Formation ({currentItem.linguistic_breakdown.formation_type}):</strong>{' '}
+                                  {currentItem.linguistic_breakdown.hint}
+                                </p>
+                              )}
+
+                              {currentItem.linguistic_breakdown.phonetic_series?.length > 0 && (
+                                <div className="phonetic-series-row">
+                                  <span className="series-label">Same Phonetic Family:</span>
+                                  {currentItem.linguistic_breakdown.phonetic_series.map((sib) => (
+                                    <button
+                                      key={sib}
+                                      className="series-pill"
+                                      onClick={() => jumpToCharacter(sib)}
+                                      title={`Jump to ${sib}`}
+                                    >
+                                      {sib}
+                                    </button>
+                                  ))}
+                                </div>
+                              )}
+                            </>
                           )}
                         </div>
                       </div>
