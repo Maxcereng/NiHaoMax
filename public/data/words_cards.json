@@ -763,11 +763,11 @@
       "literal_breakdown": [
         {
           "char": "本",
-          "literal": "root, origin, source"
+          "literal": "root"
         },
         {
           "char": "子",
-          "literal": "offspring, child"
+          "literal": "offspring"
         }
       ],
       "component_analysis": [
@@ -780,7 +780,7 @@
           "analysis": "Structure: ⿻了一 — A child in a wrap, with outstretched arms but bundled legs"
         }
       ],
-      "mnemonic": "Combine 本 (root, origin, source) + 子 (offspring, child) to mean \"book\".",
+      "mnemonic": "Combine 本 (root) + 子 (offspring) to mean \"book\".",
       "sound_tag": "Pronounced: běn zi",
       "micro_context": {
         "hanzi_before": "这个",
@@ -823,11 +823,11 @@
       "literal_breakdown": [
         {
           "char": "不",
-          "literal": "no, not"
+          "literal": "no"
         },
         {
           "char": "大",
-          "literal": "big, great, vast, large, high"
+          "literal": "big"
         }
       ],
       "component_analysis": [
@@ -840,7 +840,7 @@
           "analysis": "Structure: ⿻一人 — A man 人 with outstretched arms"
         }
       ],
-      "mnemonic": "Combine 不 (no, not) + 大 (big, great, vast, large, high) to mean \"not very\".",
+      "mnemonic": "Combine 不 (no) + 大 (big) to mean \"not very\".",
       "sound_tag": "Pronounced: bù dà",
       "micro_context": {
         "hanzi_before": "这个",
@@ -883,11 +883,11 @@
       "literal_breakdown": [
         {
           "char": "不",
-          "literal": "no, not"
+          "literal": "no"
         },
         {
           "char": "对",
-          "literal": "correct, right"
+          "literal": "correct"
         }
       ],
       "component_analysis": [
@@ -900,7 +900,7 @@
           "analysis": "Structure: ⿰又寸 — A pair 又 of hands 寸"
         }
       ],
-      "mnemonic": "Combine 不 (no, not) + 对 (correct, right) to mean \"incorrect\".",
+      "mnemonic": "Combine 不 (no) + 对 (correct) to mean \"incorrect\".",
       "sound_tag": "Pronounced: bù duì",
       "micro_context": {
         "hanzi_before": "这个",
@@ -943,11 +943,11 @@
       "literal_breakdown": [
         {
           "char": "不",
-          "literal": "no, not"
+          "literal": "no"
         },
         {
           "char": "要",
-          "literal": "necessary, essential"
+          "literal": "necessary"
         }
       ],
       "component_analysis": [
@@ -960,7 +960,7 @@
           "analysis": "Structure: ⿱覀女 — A woman 女 with hands on her waist 覀"
         }
       ],
-      "mnemonic": "Combine 不 (no, not) + 要 (necessary, essential) to mean \"don't!\".",
+      "mnemonic": "Combine 不 (no) + 要 (necessary) to mean \"don't!\".",
       "sound_tag": "Pronounced: bù yào",
       "micro_context": {
         "hanzi_before": "这个",
@@ -1003,11 +1003,11 @@
       "literal_breakdown": [
         {
           "char": "不",
-          "literal": "no, not"
+          "literal": "no"
         },
         {
           "char": "用",
-          "literal": "use, employ, apply, operate"
+          "literal": "use"
         }
       ],
       "component_analysis": [
@@ -1020,7 +1020,7 @@
           "analysis": "Structure: ⿵冂？"
         }
       ],
-      "mnemonic": "Combine 不 (no, not) + 用 (use, employ, apply, operate) to mean \"need not\".",
+      "mnemonic": "Combine 不 (no) + 用 (use) to mean \"need not\".",
       "sound_tag": "Pronounced: bù yòng",
       "micro_context": {
         "hanzi_before": "这个",
@@ -1063,11 +1063,11 @@
       "literal_breakdown": [
         {
           "char": "出",
-          "literal": "go out, send out"
+          "literal": "go out"
         },
         {
           "char": "来",
-          "literal": "come, coming"
+          "literal": "come"
         }
       ],
       "component_analysis": [
@@ -1080,7 +1080,7 @@
           "analysis": "Structure: ⿻未丷 — A wheat plant that has not yet borne fruit; compare 來"
         }
       ],
-      "mnemonic": "Combine 出 (go out, send out) + 来 (come, coming) to mean \"to come out\".",
+      "mnemonic": "Combine 出 (go out) + 来 (come) to mean \"to come out\".",
       "sound_tag": "Pronounced: chū lái",
       "micro_context": {
         "hanzi_before": "我想",
@@ -1123,11 +1123,11 @@
       "literal_breakdown": [
         {
           "char": "出",
-          "literal": "go out, send out"
+          "literal": "go out"
         },
         {
           "char": "去",
-          "literal": "go away, leave, depart"
+          "literal": "go away"
         }
       ],
       "component_analysis": [
@@ -1140,7 +1140,7 @@
           "analysis": "Structure: ⿱土厶"
         }
       ],
-      "mnemonic": "Combine 出 (go out, send out) + 去 (go away, leave, depart) to mean \"to go out\".",
+      "mnemonic": "Combine 出 (go out) + 去 (go away) to mean \"to go out\".",
       "sound_tag": "Pronounced: chū qù",
       "micro_context": {
         "hanzi_before": "我想",
@@ -1183,11 +1183,11 @@
       "literal_breakdown": [
         {
           "char": "大",
-          "literal": "big, great, vast, large, high"
+          "literal": "big"
         },
         {
           "char": "家",
-          "literal": "house, home, residence"
+          "literal": "house"
         }
       ],
       "component_analysis": [
@@ -1200,7 +1200,7 @@
           "analysis": "Structure: ⿱宀豕 — roof"
         }
       ],
-      "mnemonic": "Combine 大 (big, great, vast, large, high) + 家 (house, home, residence) to mean \"everyone\".",
+      "mnemonic": "Combine 大 (big) + 家 (house) to mean \"everyone\".",
       "sound_tag": "Pronounced: dà jiā",
       "micro_context": {
         "hanzi_before": "这个",
@@ -1243,11 +1243,11 @@
       "literal_breakdown": [
         {
           "char": "大",
-          "literal": "big, great, vast, large, high"
+          "literal": "big"
         },
         {
           "char": "学",
-          "literal": "learning, knowledge"
+          "literal": "learning"
         }
       ],
       "component_analysis": [
@@ -1260,7 +1260,7 @@
           "analysis": "Structure: ⿱⿱⺍冖子 — A building 冖 where children 子 study; ⺍ provides the pronunciation"
         }
       ],
-      "mnemonic": "Combine 大 (big, great, vast, large, high) + 学 (learning, knowledge) to mean \"the Great Learning, one of the Four Books 四书 in Confucianism\".",
+      "mnemonic": "Combine 大 (big) + 学 (learning) to mean \"the Great Learning, one of the Four Books 四书 in Confucianism\".",
       "sound_tag": "Pronounced: Dà xué",
       "micro_context": {
         "hanzi_before": "这个",
@@ -1307,7 +1307,7 @@
         },
         {
           "char": "方",
-          "literal": "a square, rectangle"
+          "literal": "a square"
         }
       ],
       "component_analysis": [
@@ -1320,7 +1320,7 @@
           "analysis": "Structure: ⿱亠？"
         }
       ],
-      "mnemonic": "Combine 地 (earth) + 方 (a square, rectangle) to mean \"region\".",
+      "mnemonic": "Combine 地 (earth) + 方 (a square) to mean \"region\".",
       "sound_tag": "Pronounced: dì fāng",
       "micro_context": {
         "hanzi_before": "这个",
@@ -1423,11 +1423,11 @@
       "literal_breakdown": [
         {
           "char": "得",
-          "literal": "obtain, get, gain, acquire"
+          "literal": "obtain"
         },
         {
           "char": "到",
-          "literal": "go to, arrive, been to"
+          "literal": "go to"
         }
       ],
       "component_analysis": [
@@ -1440,7 +1440,7 @@
           "analysis": "Structure: ⿰至刂 — arrive"
         }
       ],
-      "mnemonic": "Combine 得 (obtain, get, gain, acquire) + 到 (go to, arrive, been to) to mean \"to get\".",
+      "mnemonic": "Combine 得 (obtain) + 到 (go to) to mean \"to get\".",
       "sound_tag": "Pronounced: dé dào",
       "micro_context": {
         "hanzi_before": "我想",
@@ -1483,7 +1483,7 @@
       "literal_breakdown": [
         {
           "char": "动",
-          "literal": "move, happen"
+          "literal": "move"
         },
         {
           "char": "作",
@@ -1500,7 +1500,7 @@
           "analysis": "Structure: ⿰亻乍 — A person 亻 making something for the first time 乍; 乍 also provides the pronunciation"
         }
       ],
-      "mnemonic": "Combine 动 (move, happen) + 作 (make) to mean \"movement\".",
+      "mnemonic": "Combine 动 (move) + 作 (make) to mean \"movement\".",
       "sound_tag": "Pronounced: dòng zuò",
       "micro_context": {
         "hanzi_before": "这个",
@@ -1543,11 +1543,11 @@
       "literal_breakdown": [
         {
           "char": "国",
-          "literal": "nation, country, nation-state"
+          "literal": "nation"
         },
         {
           "char": "家",
-          "literal": "house, home, residence"
+          "literal": "house"
         }
       ],
       "component_analysis": [
@@ -1560,7 +1560,7 @@
           "analysis": "Structure: ⿱宀豕 — roof"
         }
       ],
-      "mnemonic": "Combine 国 (nation, country, nation-state) + 家 (house, home, residence) to mean \"country\".",
+      "mnemonic": "Combine 国 (nation) + 家 (house) to mean \"country\".",
       "sound_tag": "Pronounced: guó jiā",
       "micro_context": {
         "hanzi_before": "这个",
@@ -1603,11 +1603,11 @@
       "literal_breakdown": [
         {
           "char": "还",
-          "literal": "still, yet, also, besides"
+          "literal": "still"
         },
         {
           "char": "是",
-          "literal": "indeed, yes, right"
+          "literal": "indeed"
         }
       ],
       "component_analysis": [
@@ -1620,7 +1620,7 @@
           "analysis": "Structure: ⿱日疋 — To speak 日 directly 疋"
         }
       ],
-      "mnemonic": "Combine 还 (still, yet, also, besides) + 是 (indeed, yes, right) to mean \"still (as before)\".",
+      "mnemonic": "Combine 还 (still) + 是 (indeed) to mean \"still (as before)\".",
       "sound_tag": "Pronounced: hái shi",
       "micro_context": {
         "hanzi_before": "这个",
@@ -1663,11 +1663,11 @@
       "literal_breakdown": [
         {
           "char": "还",
-          "literal": "still, yet, also, besides"
+          "literal": "still"
         },
         {
           "char": "有",
-          "literal": "have, own, possess"
+          "literal": "have"
         }
       ],
       "component_analysis": [
@@ -1680,7 +1680,7 @@
           "analysis": "Structure: ⿸？月"
         }
       ],
-      "mnemonic": "Combine 还 (still, yet, also, besides) + 有 (have, own, possess) to mean \"furthermore\".",
+      "mnemonic": "Combine 还 (still) + 有 (have) to mean \"furthermore\".",
       "sound_tag": "Pronounced: hái yǒu",
       "micro_context": {
         "hanzi_before": "这个",
@@ -1723,11 +1723,11 @@
       "literal_breakdown": [
         {
           "char": "好",
-          "literal": "good, excellent, fine"
+          "literal": "good"
         },
         {
           "char": "看",
-          "literal": "look, see"
+          "literal": "look"
         }
       ],
       "component_analysis": [
@@ -1740,7 +1740,7 @@
           "analysis": "Structure: ⿱手目 — Shielding one's eyes 目 with a hand 手 to look to the distance"
         }
       ],
-      "mnemonic": "Combine 好 (good, excellent, fine) + 看 (look, see) to mean \"good-looking\".",
+      "mnemonic": "Combine 好 (good) + 看 (look) to mean \"good-looking\".",
       "sound_tag": "Pronounced: hǎo kàn",
       "micro_context": {
         "hanzi_before": "这个",
@@ -1783,7 +1783,7 @@
       "literal_breakdown": [
         {
           "char": "后",
-          "literal": "queen, empress, sovereign"
+          "literal": "queen"
         },
         {
           "char": "面",
@@ -1800,7 +1800,7 @@
           "analysis": "Structure: ⿱？？ — A person's face"
         }
       ],
-      "mnemonic": "Combine 后 (queen, empress, sovereign) + 面 (face) to mean \"the back\".",
+      "mnemonic": "Combine 后 (queen) + 面 (face) to mean \"the back\".",
       "sound_tag": "Pronounced: hòu mian",
       "micro_context": {
         "hanzi_before": "他现在在",
@@ -1843,11 +1843,11 @@
       "literal_breakdown": [
         {
           "char": "后",
-          "literal": "queen, empress, sovereign"
+          "literal": "queen"
         },
         {
           "char": "天",
-          "literal": "sky, heaven"
+          "literal": "sky"
         }
       ],
       "component_analysis": [
@@ -1860,7 +1860,7 @@
           "analysis": "Structure: ⿱一大 — The heavens 一 above a man 大"
         }
       ],
-      "mnemonic": "Combine 后 (queen, empress, sovereign) + 天 (sky, heaven) to mean \"the day after tomorrow\".",
+      "mnemonic": "Combine 后 (queen) + 天 (sky) to mean \"the day after tomorrow\".",
       "sound_tag": "Pronounced: hòu tiān",
       "micro_context": {
         "hanzi_before": "我们",
@@ -1903,7 +1903,7 @@
       "literal_breakdown": [
         {
           "char": "家",
-          "literal": "house, home, residence"
+          "literal": "house"
         },
         {
           "char": "里",
@@ -1920,7 +1920,7 @@
           "analysis": "Structure: ⿱田土 — Unit of measure for farm 田 land 土"
         }
       ],
-      "mnemonic": "Combine 家 (house, home, residence) + 里 (unit of distance) to mean \"home\".",
+      "mnemonic": "Combine 家 (house) + 里 (unit of distance) to mean \"home\".",
       "sound_tag": "Pronounced: jiā lǐ",
       "micro_context": {
         "hanzi_before": "他现在在",
@@ -1963,7 +1963,7 @@
       "literal_breakdown": [
         {
           "char": "家",
-          "literal": "house, home, residence"
+          "literal": "house"
         },
         {
           "char": "人",
@@ -1980,7 +1980,7 @@
           "analysis": "Structure: ？ — The legs of a human being"
         }
       ],
-      "mnemonic": "Combine 家 (house, home, residence) + 人 (man) to mean \"family member\".",
+      "mnemonic": "Combine 家 (house) + 人 (man) to mean \"family member\".",
       "sound_tag": "Pronounced: jiā rén",
       "micro_context": {
         "hanzi_before": "这个",
@@ -2023,11 +2023,11 @@
       "literal_breakdown": [
         {
           "char": "进",
-          "literal": "advance, make progress, enter"
+          "literal": "advance"
         },
         {
           "char": "来",
-          "literal": "come, coming"
+          "literal": "come"
         }
       ],
       "component_analysis": [
@@ -2040,7 +2040,7 @@
           "analysis": "Structure: ⿻未丷 — A wheat plant that has not yet borne fruit; compare 來"
         }
       ],
-      "mnemonic": "Combine 进 (advance, make progress, enter) + 来 (come, coming) to mean \"to come in\".",
+      "mnemonic": "Combine 进 (advance) + 来 (come) to mean \"to come in\".",
       "sound_tag": "Pronounced: jìn lái",
       "micro_context": {
         "hanzi_before": "我想",
@@ -2083,11 +2083,11 @@
       "literal_breakdown": [
         {
           "char": "进",
-          "literal": "advance, make progress, enter"
+          "literal": "advance"
         },
         {
           "char": "去",
-          "literal": "go away, leave, depart"
+          "literal": "go away"
         }
       ],
       "component_analysis": [
@@ -2100,7 +2100,7 @@
           "analysis": "Structure: ⿱土厶"
         }
       ],
-      "mnemonic": "Combine 进 (advance, make progress, enter) + 去 (go away, leave, depart) to mean \"to go in\".",
+      "mnemonic": "Combine 进 (advance) + 去 (go away) to mean \"to go in\".",
       "sound_tag": "Pronounced: jìn qù",
       "micro_context": {
         "hanzi_before": "我想",
@@ -2147,7 +2147,7 @@
         },
         {
           "char": "会",
-          "literal": "assemble, meet together"
+          "literal": "assemble"
         }
       ],
       "component_analysis": [
@@ -2160,7 +2160,7 @@
           "analysis": "Structure: ⿱人云 — People 人 speaking 云"
         }
       ],
-      "mnemonic": "Combine 开 (open) + 会 (assemble, meet together) to mean \"to hold a meeting\".",
+      "mnemonic": "Combine 开 (open) + 会 (assemble) to mean \"to hold a meeting\".",
       "sound_tag": "Pronounced: kāi huì",
       "micro_context": {
         "hanzi_before": "我想",
@@ -2203,11 +2203,11 @@
       "literal_breakdown": [
         {
           "char": "看",
-          "literal": "look, see"
+          "literal": "look"
         },
         {
           "char": "到",
-          "literal": "go to, arrive, been to"
+          "literal": "go to"
         }
       ],
       "component_analysis": [
@@ -2220,7 +2220,7 @@
           "analysis": "Structure: ⿰至刂 — arrive"
         }
       ],
-      "mnemonic": "Combine 看 (look, see) + 到 (go to, arrive, been to) to mean \"to see\".",
+      "mnemonic": "Combine 看 (look) + 到 (go to) to mean \"to see\".",
       "sound_tag": "Pronounced: kàn dào",
       "micro_context": {
         "hanzi_before": "我想",
@@ -2263,7 +2263,7 @@
       "literal_breakdown": [
         {
           "char": "可",
-          "literal": "may, can, -able"
+          "literal": "may"
         },
         {
           "char": "以",
@@ -2280,7 +2280,7 @@
           "analysis": "Structure: ⿰？人"
         }
       ],
-      "mnemonic": "Combine 可 (may, can, -able) + 以 (by means of) to mean \"can\".",
+      "mnemonic": "Combine 可 (may) + 以 (by means of) to mean \"can\".",
       "sound_tag": "Pronounced: kě yǐ",
       "micro_context": {
         "hanzi_before": "这个",
@@ -2323,11 +2323,11 @@
       "literal_breakdown": [
         {
           "char": "来",
-          "literal": "come, coming"
+          "literal": "come"
         },
         {
           "char": "到",
-          "literal": "go to, arrive, been to"
+          "literal": "go to"
         }
       ],
       "component_analysis": [
@@ -2340,7 +2340,7 @@
           "analysis": "Structure: ⿰至刂 — arrive"
         }
       ],
-      "mnemonic": "Combine 来 (come, coming) + 到 (go to, arrive, been to) to mean \"to arrive\".",
+      "mnemonic": "Combine 来 (come) + 到 (go to) to mean \"to arrive\".",
       "sound_tag": "Pronounced: lái dào",
       "micro_context": {
         "hanzi_before": "我想",
@@ -2383,11 +2383,11 @@
       "literal_breakdown": [
         {
           "char": "没",
-          "literal": "not, have not, none"
+          "literal": "not"
         },
         {
           "char": "有",
-          "literal": "have, own, possess"
+          "literal": "have"
         }
       ],
       "component_analysis": [
@@ -2400,7 +2400,7 @@
           "analysis": "Structure: ⿸？月"
         }
       ],
-      "mnemonic": "Combine 没 (not, have not, none) + 有 (have, own, possess) to mean \"haven't\".",
+      "mnemonic": "Combine 没 (not) + 有 (have) to mean \"haven't\".",
       "sound_tag": "Pronounced: méi yǒu",
       "micro_context": {
         "hanzi_before": "这个",
@@ -2443,7 +2443,7 @@
       "literal_breakdown": [
         {
           "char": "那",
-          "literal": "that, that one, those"
+          "literal": "that"
         },
         {
           "char": "里",
@@ -2460,7 +2460,7 @@
           "analysis": "Structure: ⿱田土 — Unit of measure for farm 田 land 土"
         }
       ],
-      "mnemonic": "Combine 那 (that, that one, those) + 里 (unit of distance) to mean \"there\".",
+      "mnemonic": "Combine 那 (that) + 里 (unit of distance) to mean \"there\".",
       "sound_tag": "Pronounced: nà li",
       "micro_context": {
         "hanzi_before": "他现在在",
@@ -2503,11 +2503,11 @@
       "literal_breakdown": [
         {
           "char": "那",
-          "literal": "that, that one, those"
+          "literal": "that"
         },
         {
           "char": "些",
-          "literal": "little, few"
+          "literal": "little"
         }
       ],
       "component_analysis": [
@@ -2520,7 +2520,7 @@
           "analysis": "Structure: ⿱此二 — two"
         }
       ],
-      "mnemonic": "Combine 那 (that, that one, those) + 些 (little, few) to mean \"those\".",
+      "mnemonic": "Combine 那 (that) + 些 (little) to mean \"those\".",
       "sound_tag": "Pronounced: nà xiē",
       "micro_context": {
         "hanzi_before": "这个",
@@ -2563,7 +2563,7 @@
       "literal_breakdown": [
         {
           "char": "你",
-          "literal": "you, second person pronoun"
+          "literal": "you"
         },
         {
           "char": "们",
@@ -2580,7 +2580,7 @@
           "analysis": "Structure: ⿰亻门 — people"
         }
       ],
-      "mnemonic": "Combine 你 (you, second person pronoun) + 们 (adjunct pronoun indicate plural) to mean \"you (plural)\".",
+      "mnemonic": "Combine 你 (you) + 们 (adjunct pronoun indicate plural) to mean \"you (plural)\".",
       "sound_tag": "Pronounced: nǐ men",
       "micro_context": {
         "hanzi_before": "这个",
@@ -2623,11 +2623,11 @@
       "literal_breakdown": [
         {
           "char": "起",
-          "literal": "rise, stand up"
+          "literal": "rise"
         },
         {
           "char": "来",
-          "literal": "come, coming"
+          "literal": "come"
         }
       ],
       "component_analysis": [
@@ -2640,7 +2640,7 @@
           "analysis": "Structure: ⿻未丷 — A wheat plant that has not yet borne fruit; compare 來"
         }
       ],
-      "mnemonic": "Combine 起 (rise, stand up) + 来 (come, coming) to mean \"to stand up\".",
+      "mnemonic": "Combine 起 (rise) + 来 (come) to mean \"to stand up\".",
       "sound_tag": "Pronounced: qǐ lai",
       "micro_context": {
         "hanzi_before": "我想",
@@ -2683,7 +2683,7 @@
       "literal_breakdown": [
         {
           "char": "前",
-          "literal": "in front, forward"
+          "literal": "in front"
         },
         {
           "char": "面",
@@ -2700,7 +2700,7 @@
           "analysis": "Structure: ⿱？？ — A person's face"
         }
       ],
-      "mnemonic": "Combine 前 (in front, forward) + 面 (face) to mean \"ahead\".",
+      "mnemonic": "Combine 前 (in front) + 面 (face) to mean \"ahead\".",
       "sound_tag": "Pronounced: qián miàn",
       "micro_context": {
         "hanzi_before": "他现在在",
@@ -2743,11 +2743,11 @@
       "literal_breakdown": [
         {
           "char": "前",
-          "literal": "in front, forward"
+          "literal": "in front"
         },
         {
           "char": "天",
-          "literal": "sky, heaven"
+          "literal": "sky"
         }
       ],
       "component_analysis": [
@@ -2760,7 +2760,7 @@
           "analysis": "Structure: ⿱一大 — The heavens 一 above a man 大"
         }
       ],
-      "mnemonic": "Combine 前 (in front, forward) + 天 (sky, heaven) to mean \"the day before yesterday\".",
+      "mnemonic": "Combine 前 (in front) + 天 (sky) to mean \"the day before yesterday\".",
       "sound_tag": "Pronounced: qián tiān",
       "micro_context": {
         "hanzi_before": "我们",
@@ -2803,11 +2803,11 @@
       "literal_breakdown": [
         {
           "char": "去",
-          "literal": "go away, leave, depart"
+          "literal": "go away"
         },
         {
           "char": "年",
-          "literal": "year"
+          "literal": "surname Nian"
         }
       ],
       "component_analysis": [
@@ -2820,7 +2820,7 @@
           "analysis": "Structure: ⿻干？ — A man 干 carrying grain, representing the annual harvest"
         }
       ],
-      "mnemonic": "Combine 去 (go away, leave, depart) + 年 (year) to mean \"last year\".",
+      "mnemonic": "Combine 去 (go away) + 年 (surname Nian) to mean \"last year\".",
       "sound_tag": "Pronounced: qù nián",
       "micro_context": {
         "hanzi_before": "我们",
@@ -2867,7 +2867,7 @@
         },
         {
           "char": "学",
-          "literal": "learning, knowledge"
+          "literal": "learning"
         }
       ],
       "component_analysis": [
@@ -2880,7 +2880,7 @@
           "analysis": "Structure: ⿱⿱⺍冖子 — A building 冖 where children 子 study; ⺍ provides the pronunciation"
         }
       ],
-      "mnemonic": "Combine 上 (top) + 学 (learning, knowledge) to mean \"to go to school\".",
+      "mnemonic": "Combine 上 (top) + 学 (learning) to mean \"to go to school\".",
       "sound_tag": "Pronounced: shàng xué",
       "micro_context": {
         "hanzi_before": "他现在在",
@@ -2923,7 +2923,7 @@
       "literal_breakdown": [
         {
           "char": "他",
-          "literal": "other, another"
+          "literal": "other"
         },
         {
           "char": "们",
@@ -2940,7 +2940,7 @@
           "analysis": "Structure: ⿰亻门 — people"
         }
       ],
-      "mnemonic": "Combine 他 (other, another) + 们 (adjunct pronoun indicate plural) to mean \"they\".",
+      "mnemonic": "Combine 他 (other) + 们 (adjunct pronoun indicate plural) to mean \"they\".",
       "sound_tag": "Pronounced: tā men",
       "micro_context": {
         "hanzi_before": "这个",
@@ -2983,7 +2983,7 @@
       "literal_breakdown": [
         {
           "char": "她",
-          "literal": "she, her"
+          "literal": "she"
         },
         {
           "char": "们",
@@ -3000,7 +3000,7 @@
           "analysis": "Structure: ⿰亻门 — people"
         }
       ],
-      "mnemonic": "Combine 她 (she, her) + 们 (adjunct pronoun indicate plural) to mean \"they\".",
+      "mnemonic": "Combine 她 (she) + 们 (adjunct pronoun indicate plural) to mean \"they\".",
       "sound_tag": "Pronounced: tā men",
       "micro_context": {
         "hanzi_before": "这个",
@@ -3043,11 +3043,11 @@
       "literal_breakdown": [
         {
           "char": "同",
-          "literal": "same, similar"
+          "literal": "same"
         },
         {
           "char": "学",
-          "literal": "learning, knowledge"
+          "literal": "learning"
         }
       ],
       "component_analysis": [
@@ -3060,7 +3060,7 @@
           "analysis": "Structure: ⿱⿱⺍冖子 — A building 冖 where children 子 study; ⺍ provides the pronunciation"
         }
       ],
-      "mnemonic": "Combine 同 (same, similar) + 学 (learning, knowledge) to mean \"to study at the same school\".",
+      "mnemonic": "Combine 同 (same) + 学 (learning) to mean \"to study at the same school\".",
       "sound_tag": "Pronounced: tóng xué",
       "micro_context": {
         "hanzi_before": "他现在在",
@@ -3103,7 +3103,7 @@
       "literal_breakdown": [
         {
           "char": "我",
-          "literal": "our, us, i, me, my, we"
+          "literal": "our"
         },
         {
           "char": "们",
@@ -3120,7 +3120,7 @@
           "analysis": "Structure: ⿰亻门 — people"
         }
       ],
-      "mnemonic": "Combine 我 (our, us, i, me, my, we) + 们 (adjunct pronoun indicate plural) to mean \"we\".",
+      "mnemonic": "Combine 我 (our) + 们 (adjunct pronoun indicate plural) to mean \"we\".",
       "sound_tag": "Pronounced: wǒ men",
       "micro_context": {
         "hanzi_before": "这个",
@@ -3213,11 +3213,11 @@
       "literal_breakdown": [
         {
           "char": "小",
-          "literal": "small, tiny, insignificant"
+          "literal": "small"
         },
         {
           "char": "时",
-          "literal": "time, season"
+          "literal": "time"
         }
       ],
       "component_analysis": [
@@ -3230,7 +3230,7 @@
           "analysis": "Structure: ⿰日寸 — day"
         }
       ],
-      "mnemonic": "Combine 小 (small, tiny, insignificant) + 时 (time, season) to mean \"hour\".",
+      "mnemonic": "Combine 小 (small) + 时 (time) to mean \"hour\".",
       "sound_tag": "Pronounced: xiǎo shí",
       "micro_context": {
         "hanzi_before": "我们",
@@ -3273,11 +3273,11 @@
       "literal_breakdown": [
         {
           "char": "小",
-          "literal": "small, tiny, insignificant"
+          "literal": "small"
         },
         {
           "char": "学",
-          "literal": "learning, knowledge"
+          "literal": "learning"
         }
       ],
       "component_analysis": [
@@ -3290,7 +3290,7 @@
           "analysis": "Structure: ⿱⿱⺍冖子 — A building 冖 where children 子 study; ⺍ provides the pronunciation"
         }
       ],
-      "mnemonic": "Combine 小 (small, tiny, insignificant) + 学 (learning, knowledge) to mean \"elementary school\".",
+      "mnemonic": "Combine 小 (small) + 学 (learning) to mean \"elementary school\".",
       "sound_tag": "Pronounced: xiǎo xué",
       "micro_context": {
         "hanzi_before": "他现在在",
@@ -3333,11 +3333,11 @@
       "literal_breakdown": [
         {
           "char": "学",
-          "literal": "learning, knowledge"
+          "literal": "learning"
         },
         {
           "char": "生",
-          "literal": "life, living, lifetime"
+          "literal": "life"
         }
       ],
       "component_analysis": [
@@ -3347,10 +3347,10 @@
         },
         {
           "char": "生",
-          "analysis": "Structure: ⿻一土 —  A shoot 屮 growing in the soil 土"
+          "analysis": "Structure: ⿻一土 — A shoot 屮 growing in the soil 土"
         }
       ],
-      "mnemonic": "Combine 学 (learning, knowledge) + 生 (life, living, lifetime) to mean \"student\".",
+      "mnemonic": "Combine 学 (learning) + 生 (life) to mean \"student\".",
       "sound_tag": "Pronounced: xué sheng",
       "micro_context": {
         "hanzi_before": "他现在在",
@@ -3397,7 +3397,7 @@
         },
         {
           "char": "起",
-          "literal": "rise, stand up"
+          "literal": "rise"
         }
       ],
       "component_analysis": [
@@ -3410,7 +3410,7 @@
           "analysis": "Structure: ⿺走己 — walk"
         }
       ],
-      "mnemonic": "Combine 一 (one) + 起 (rise, stand up) to mean \"in the same place\".",
+      "mnemonic": "Combine 一 (one) + 起 (rise) to mean \"in the same place\".",
       "sound_tag": "Pronounced: yī qǐ",
       "micro_context": {
         "hanzi_before": "他现在在",
@@ -3455,11 +3455,11 @@
       "literal_breakdown": [
         {
           "char": "爱",
-          "literal": "love, be fond of, like"
+          "literal": "love"
         },
         {
           "char": "好",
-          "literal": "good, excellent, fine"
+          "literal": "good"
         }
       ],
       "component_analysis": [
@@ -3472,7 +3472,7 @@
           "analysis": "Structure: ⿰女子 — A woman 女 with a son 子"
         }
       ],
-      "mnemonic": "Combine 爱 (love, be fond of, like) + 好 (good, excellent, fine) to mean \"to like\".",
+      "mnemonic": "Combine 爱 (love) + 好 (good) to mean \"to like\".",
       "sound_tag": "Pronounced: ài hào",
       "micro_context": {
         "hanzi_before": "我想",
@@ -3519,7 +3519,7 @@
         },
         {
           "char": "天",
-          "literal": "sky, heaven"
+          "literal": "sky"
         }
       ],
       "component_analysis": [
@@ -3532,7 +3532,7 @@
           "analysis": "Structure: ⿱一大 — The heavens 一 above a man 大"
         }
       ],
-      "mnemonic": "Combine 白 (white) + 天 (sky, heaven) to mean \"daytime\".",
+      "mnemonic": "Combine 白 (white) + 天 (sky) to mean \"daytime\".",
       "sound_tag": "Pronounced: bái tiān",
       "micro_context": {
         "hanzi_before": "我们",
@@ -3575,11 +3575,11 @@
       "literal_breakdown": [
         {
           "char": "包",
-          "literal": "wrap, pack, bundle"
+          "literal": "wrap"
         },
         {
           "char": "子",
-          "literal": "offspring, child"
+          "literal": "offspring"
         }
       ],
       "component_analysis": [
@@ -3592,7 +3592,7 @@
           "analysis": "Structure: ⿻了一 — A child in a wrap, with outstretched arms but bundled legs"
         }
       ],
-      "mnemonic": "Combine 包 (wrap, pack, bundle) + 子 (offspring, child) to mean \"bao (steamed stuffed bun)\".",
+      "mnemonic": "Combine 包 (wrap) + 子 (offspring) to mean \"bao (steamed stuffed bun)\".",
       "sound_tag": "Pronounced: bāo zi",
       "micro_context": {
         "hanzi_before": "这个",
@@ -3639,7 +3639,7 @@
         },
         {
           "char": "边",
-          "literal": "edge, margin, side, border"
+          "literal": "edge"
         }
       ],
       "component_analysis": [
@@ -3652,7 +3652,7 @@
           "analysis": "Structure: ⿺辶力 — walk"
         }
       ],
-      "mnemonic": "Combine 北 (north) + 边 (edge, margin, side, border) to mean \"north\".",
+      "mnemonic": "Combine 北 (north) + 边 (edge) to mean \"north\".",
       "sound_tag": "Pronounced: běi biān",
       "micro_context": {
         "hanzi_before": "这个",
@@ -3695,11 +3695,11 @@
       "literal_breakdown": [
         {
           "char": "别",
-          "literal": "separate, other"
+          "literal": "separate"
         },
         {
           "char": "的",
-          "literal": "possessive, adjectival suffix"
+          "literal": "possessive"
         }
       ],
       "component_analysis": [
@@ -3712,7 +3712,7 @@
           "analysis": "Structure: ⿰白勺"
         }
       ],
-      "mnemonic": "Combine 别 (separate, other) + 的 (possessive, adjectival suffix) to mean \"else\".",
+      "mnemonic": "Combine 别 (separate) + 的 (possessive) to mean \"else\".",
       "sound_tag": "Pronounced: bié de",
       "micro_context": {
         "hanzi_before": "这个",
@@ -3755,7 +3755,7 @@
       "literal_breakdown": [
         {
           "char": "别",
-          "literal": "separate, other"
+          "literal": "separate"
         },
         {
           "char": "人",
@@ -3772,7 +3772,7 @@
           "analysis": "Structure: ？ — The legs of a human being"
         }
       ],
-      "mnemonic": "Combine 别 (separate, other) + 人 (man) to mean \"other people\".",
+      "mnemonic": "Combine 别 (separate) + 人 (man) to mean \"other people\".",
       "sound_tag": "Pronounced: bié ren",
       "micro_context": {
         "hanzi_before": "这个",
@@ -3815,7 +3815,7 @@
       "literal_breakdown": [
         {
           "char": "病",
-          "literal": "illness, sickness, disease"
+          "literal": "illness"
         },
         {
           "char": "人",
@@ -3832,7 +3832,7 @@
           "analysis": "Structure: ？ — The legs of a human being"
         }
       ],
-      "mnemonic": "Combine 病 (illness, sickness, disease) + 人 (man) to mean \"sick person\".",
+      "mnemonic": "Combine 病 (illness) + 人 (man) to mean \"sick person\".",
       "sound_tag": "Pronounced: bìng rén",
       "micro_context": {
         "hanzi_before": "这个",
@@ -3875,11 +3875,11 @@
       "literal_breakdown": [
         {
           "char": "常",
-          "literal": "common, normal, frequent, regular"
+          "literal": "common"
         },
         {
           "char": "常",
-          "literal": "common, normal, frequent, regular"
+          "literal": "common"
         }
       ],
       "component_analysis": [
@@ -3892,7 +3892,7 @@
           "analysis": "Structure: ⿱尚巾 — cloth"
         }
       ],
-      "mnemonic": "Combine 常 (common, normal, frequent, regular) + 常 (common, normal, frequent, regular) to mean \"frequently\".",
+      "mnemonic": "Combine 常 (common) + 常 (common) to mean \"frequently\".",
       "sound_tag": "Pronounced: cháng cháng",
       "micro_context": {
         "hanzi_before": "这个",
@@ -3935,7 +3935,7 @@
       "literal_breakdown": [
         {
           "char": "车",
-          "literal": "cart, vehicle"
+          "literal": "cart"
         },
         {
           "char": "上",
@@ -3952,7 +3952,7 @@
           "analysis": "Structure: ⿱⺊一 — One stroke on top of another; compare 下 (below)"
         }
       ],
-      "mnemonic": "Combine 车 (cart, vehicle) + 上 (top) to mean \"Car\".",
+      "mnemonic": "Combine 车 (cart) + 上 (top) to mean \"Car\".",
       "sound_tag": "Pronounced: chē shàng",
       "micro_context": {
         "hanzi_before": "这个",
@@ -3995,11 +3995,11 @@
       "literal_breakdown": [
         {
           "char": "打",
-          "literal": "strike, hit, beat"
+          "literal": "strike"
         },
         {
           "char": "车",
-          "literal": "cart, vehicle"
+          "literal": "cart"
         }
       ],
       "component_analysis": [
@@ -4012,7 +4012,7 @@
           "analysis": "Structure: ⿻七十 — Simplified form of 車, a cart with two wheels, seen from above"
         }
       ],
-      "mnemonic": "Combine 打 (strike, hit, beat) + 车 (cart, vehicle) to mean \"to take a taxi (in town)\".",
+      "mnemonic": "Combine 打 (strike) + 车 (cart) to mean \"to take a taxi (in town)\".",
       "sound_tag": "Pronounced: dǎ chē",
       "micro_context": {
         "hanzi_before": "我想",
@@ -4055,7 +4055,7 @@
       "literal_breakdown": [
         {
           "char": "打",
-          "literal": "strike, hit, beat"
+          "literal": "strike"
         },
         {
           "char": "开",
@@ -4072,7 +4072,7 @@
           "analysis": "Structure: ⿱一廾 — Simplified form of 開; hands 廾 lifting the latch 一 of a door"
         }
       ],
-      "mnemonic": "Combine 打 (strike, hit, beat) + 开 (open) to mean \"to open\".",
+      "mnemonic": "Combine 打 (strike) + 开 (open) to mean \"to open\".",
       "sound_tag": "Pronounced: dǎ kāi",
       "micro_context": {
         "hanzi_before": "我想",
@@ -4119,7 +4119,7 @@
         },
         {
           "char": "点",
-          "literal": "dot, speck, spot"
+          "literal": "dot"
         }
       ],
       "component_analysis": [
@@ -4132,7 +4132,7 @@
           "analysis": "Structure: ⿱占灬 — fire"
         }
       ],
-      "mnemonic": "Combine 地 (earth) + 点 (dot, speck, spot) to mean \"place\".",
+      "mnemonic": "Combine 地 (earth) + 点 (dot) to mean \"place\".",
       "sound_tag": "Pronounced: dì diǎn",
       "micro_context": {
         "hanzi_before": "他现在在",
@@ -4235,7 +4235,7 @@
       "literal_breakdown": [
         {
           "char": "第",
-          "literal": "sequence, number"
+          "literal": "sequence"
         },
         {
           "char": "二",
@@ -4252,7 +4252,7 @@
           "analysis": "Structure: ⿱一一 — Two  parallel lines; compare 一 (one) and 三 (three)"
         }
       ],
-      "mnemonic": "Combine 第 (sequence, number) + 二 (two) to mean \"second\".",
+      "mnemonic": "Combine 第 (sequence) + 二 (two) to mean \"second\".",
       "sound_tag": "Pronounced: dì èr",
       "micro_context": {
         "hanzi_before": "这个",
@@ -4299,7 +4299,7 @@
         },
         {
           "char": "话",
-          "literal": "speech, talk, language"
+          "literal": "speech"
         }
       ],
       "component_analysis": [
@@ -4312,7 +4312,7 @@
           "analysis": "Structure: ⿰讠舌 — A spoken 讠 tongue 舌; 舌 also provides the pronunciation"
         }
       ],
-      "mnemonic": "Combine 电 (electricity) + 话 (speech, talk, language) to mean \"telephone\".",
+      "mnemonic": "Combine 电 (electricity) + 话 (speech) to mean \"telephone\".",
       "sound_tag": "Pronounced: diàn huà",
       "micro_context": {
         "hanzi_before": "这个",
@@ -4359,7 +4359,7 @@
         },
         {
           "char": "视",
-          "literal": "look at, inspect, observe, see"
+          "literal": "look at"
         }
       ],
       "component_analysis": [
@@ -4372,7 +4372,7 @@
           "analysis": "Structure: ⿰礻见 — see"
         }
       ],
-      "mnemonic": "Combine 电 (electricity) + 视 (look at, inspect, observe, see) to mean \"television\".",
+      "mnemonic": "Combine 电 (electricity) + 视 (look at) to mean \"television\".",
       "sound_tag": "Pronounced: diàn shì",
       "micro_context": {
         "hanzi_before": "这个",
@@ -4475,11 +4475,11 @@
       "literal_breakdown": [
         {
           "char": "东",
-          "literal": "east, eastern, eastward"
+          "literal": "east"
         },
         {
           "char": "边",
-          "literal": "edge, margin, side, border"
+          "literal": "edge"
         }
       ],
       "component_analysis": [
@@ -4492,7 +4492,7 @@
           "analysis": "Structure: ⿺辶力 — walk"
         }
       ],
-      "mnemonic": "Combine 东 (east, eastern, eastward) + 边 (edge, margin, side, border) to mean \"east\".",
+      "mnemonic": "Combine 东 (east) + 边 (edge) to mean \"east\".",
       "sound_tag": "Pronounced: dōng bian",
       "micro_context": {
         "hanzi_before": "这个",
@@ -4585,11 +4585,11 @@
       "literal_breakdown": [
         {
           "char": "多",
-          "literal": "much, many"
+          "literal": "much"
         },
         {
           "char": "少",
-          "literal": "few, less, inadequate"
+          "literal": "few"
         }
       ],
       "component_analysis": [
@@ -4602,7 +4602,7 @@
           "analysis": "Structure: ⿱小丿 — Grains of sand; 小 provides the pronunciation and meaning"
         }
       ],
-      "mnemonic": "Combine 多 (much, many) + 少 (few, less, inadequate) to mean \"number\".",
+      "mnemonic": "Combine 多 (much) + 少 (few) to mean \"number\".",
       "sound_tag": "Pronounced: duō shǎo",
       "micro_context": {
         "hanzi_before": "这个",
@@ -4645,11 +4645,11 @@
       "literal_breakdown": [
         {
           "char": "儿",
-          "literal": "son, child"
+          "literal": "son"
         },
         {
           "char": "子",
-          "literal": "offspring, child"
+          "literal": "offspring"
         }
       ],
       "component_analysis": [
@@ -4662,7 +4662,7 @@
           "analysis": "Structure: ⿻了一 — A child in a wrap, with outstretched arms but bundled legs"
         }
       ],
-      "mnemonic": "Combine 儿 (son, child) + 子 (offspring, child) to mean \"son\".",
+      "mnemonic": "Combine 儿 (son) + 子 (offspring) to mean \"son\".",
       "sound_tag": "Pronounced: ér zi",
       "micro_context": {
         "hanzi_before": "这个",
@@ -4705,11 +4705,11 @@
       "literal_breakdown": [
         {
           "char": "放",
-          "literal": "put, release, free, liberate"
+          "literal": "put"
         },
         {
           "char": "学",
-          "literal": "learning, knowledge"
+          "literal": "learning"
         }
       ],
       "component_analysis": [
@@ -4722,7 +4722,7 @@
           "analysis": "Structure: ⿱⿱⺍冖子 — A building 冖 where children 子 study; ⺍ provides the pronunciation"
         }
       ],
-      "mnemonic": "Combine 放 (put, release, free, liberate) + 学 (learning, knowledge) to mean \"to dismiss students at the end of the school day\".",
+      "mnemonic": "Combine 放 (put) + 学 (learning) to mean \"to dismiss students at the end of the school day\".",
       "sound_tag": "Pronounced: fàng xué",
       "micro_context": {
         "hanzi_before": "我们",
@@ -4825,11 +4825,11 @@
       "literal_breakdown": [
         {
           "char": "非",
-          "literal": "not, negative, non-"
+          "literal": "not"
         },
         {
           "char": "常",
-          "literal": "common, normal, frequent, regular"
+          "literal": "common"
         }
       ],
       "component_analysis": [
@@ -4842,7 +4842,7 @@
           "analysis": "Structure: ⿱尚巾 — cloth"
         }
       ],
-      "mnemonic": "Combine 非 (not, negative, non-) + 常 (common, normal, frequent, regular) to mean \"very\".",
+      "mnemonic": "Combine 非 (not) + 常 (common) to mean \"very\".",
       "sound_tag": "Pronounced: fēi cháng",
       "micro_context": {
         "hanzi_before": "这个",
@@ -4885,7 +4885,7 @@
       "literal_breakdown": [
         {
           "char": "工",
-          "literal": "labor, work"
+          "literal": "labor"
         },
         {
           "char": "人",
@@ -4902,7 +4902,7 @@
           "analysis": "Structure: ？ — The legs of a human being"
         }
       ],
-      "mnemonic": "Combine 工 (labor, work) + 人 (man) to mean \"worker\".",
+      "mnemonic": "Combine 工 (labor) + 人 (man) to mean \"worker\".",
       "sound_tag": "Pronounced: gōng rén",
       "micro_context": {
         "hanzi_before": "这个",
@@ -4995,11 +4995,11 @@
       "literal_breakdown": [
         {
           "char": "公",
-          "literal": "fair, equitable"
+          "literal": "fair"
         },
         {
           "char": "司",
-          "literal": "take charge of, control, manage"
+          "literal": "take charge of"
         }
       ],
       "component_analysis": [
@@ -5012,7 +5012,7 @@
           "analysis": "Structure: ⿹？口 — A person speaking orders 口 and raising their arm"
         }
       ],
-      "mnemonic": "Combine 公 (fair, equitable) + 司 (take charge of, control, manage) to mean \"company\".",
+      "mnemonic": "Combine 公 (fair) + 司 (take charge of) to mean \"company\".",
       "sound_tag": "Pronounced: gōng sī",
       "micro_context": {
         "hanzi_before": "这个",
@@ -5115,11 +5115,11 @@
       "literal_breakdown": [
         {
           "char": "国",
-          "literal": "nation, country, nation-state"
+          "literal": "nation"
         },
         {
           "char": "外",
-          "literal": "out, outside, external"
+          "literal": "out"
         }
       ],
       "component_analysis": [
@@ -5132,7 +5132,7 @@
           "analysis": "Structure: ⿰夕卜 — Night-time 夕 divinations 卜; the supernatural, the foreign"
         }
       ],
-      "mnemonic": "Combine 国 (nation, country, nation-state) + 外 (out, outside, external) to mean \"abroad\".",
+      "mnemonic": "Combine 国 (nation) + 外 (out) to mean \"abroad\".",
       "sound_tag": "Pronounced: guó wài",
       "micro_context": {
         "hanzi_before": "这个",
@@ -5175,7 +5175,7 @@
       "literal_breakdown": [
         {
           "char": "好",
-          "literal": "good, excellent, fine"
+          "literal": "good"
         },
         {
           "char": "吃",
@@ -5192,7 +5192,7 @@
           "analysis": "Structure: ⿰口乞 — mouth"
         }
       ],
-      "mnemonic": "Combine 好 (good, excellent, fine) + 吃 (eat) to mean \"tasty\".",
+      "mnemonic": "Combine 好 (good) + 吃 (eat) to mean \"tasty\".",
       "sound_tag": "Pronounced: hǎo chī",
       "micro_context": {
         "hanzi_before": "这个",
@@ -5235,7 +5235,7 @@
       "literal_breakdown": [
         {
           "char": "好",
-          "literal": "good, excellent, fine"
+          "literal": "good"
         },
         {
           "char": "听",
@@ -5252,7 +5252,7 @@
           "analysis": "Structure: ⿰口斤 — Words 口 reaching an ear 斤"
         }
       ],
-      "mnemonic": "Combine 好 (good, excellent, fine) + 听 (hear) to mean \"pleasant to hear\".",
+      "mnemonic": "Combine 好 (good) + 听 (hear) to mean \"pleasant to hear\".",
       "sound_tag": "Pronounced: hǎo tīng",
       "micro_context": {
         "hanzi_before": "这个",
@@ -5295,11 +5295,11 @@
       "literal_breakdown": [
         {
           "char": "后",
-          "literal": "queen, empress, sovereign"
+          "literal": "queen"
         },
         {
           "char": "边",
-          "literal": "edge, margin, side, border"
+          "literal": "edge"
         }
       ],
       "component_analysis": [
@@ -5312,7 +5312,7 @@
           "analysis": "Structure: ⿺辶力 — walk"
         }
       ],
-      "mnemonic": "Combine 后 (queen, empress, sovereign) + 边 (edge, margin, side, border) to mean \"the back\".",
+      "mnemonic": "Combine 后 (queen) + 边 (edge) to mean \"the back\".",
       "sound_tag": "Pronounced: hòu bian",
       "micro_context": {
         "hanzi_before": "他现在在",
@@ -5355,11 +5355,11 @@
       "literal_breakdown": [
         {
           "char": "回",
-          "literal": "return, turn around"
+          "literal": "return"
         },
         {
           "char": "到",
-          "literal": "go to, arrive, been to"
+          "literal": "go to"
         }
       ],
       "component_analysis": [
@@ -5372,7 +5372,7 @@
           "analysis": "Structure: ⿰至刂 — arrive"
         }
       ],
-      "mnemonic": "Combine 回 (return, turn around) + 到 (go to, arrive, been to) to mean \"to return to\".",
+      "mnemonic": "Combine 回 (return) + 到 (go to) to mean \"to return to\".",
       "sound_tag": "Pronounced: huí dào",
       "micro_context": {
         "hanzi_before": "我想",
@@ -5415,11 +5415,11 @@
       "literal_breakdown": [
         {
           "char": "回",
-          "literal": "return, turn around"
+          "literal": "return"
         },
         {
           "char": "家",
-          "literal": "house, home, residence"
+          "literal": "house"
         }
       ],
       "component_analysis": [
@@ -5432,7 +5432,7 @@
           "analysis": "Structure: ⿱宀豕 — roof"
         }
       ],
-      "mnemonic": "Combine 回 (return, turn around) + 家 (house, home, residence) to mean \"to return home\".",
+      "mnemonic": "Combine 回 (return) + 家 (house) to mean \"to return home\".",
       "sound_tag": "Pronounced: huí jiā",
       "micro_context": {
         "hanzi_before": "他现在在",
@@ -5475,11 +5475,11 @@
       "literal_breakdown": [
         {
           "char": "回",
-          "literal": "return, turn around"
+          "literal": "return"
         },
         {
           "char": "来",
-          "literal": "come, coming"
+          "literal": "come"
         }
       ],
       "component_analysis": [
@@ -5492,7 +5492,7 @@
           "analysis": "Structure: ⿻未丷 — A wheat plant that has not yet borne fruit; compare 來"
         }
       ],
-      "mnemonic": "Combine 回 (return, turn around) + 来 (come, coming) to mean \"to return\".",
+      "mnemonic": "Combine 回 (return) + 来 (come) to mean \"to return\".",
       "sound_tag": "Pronounced: huí lai",
       "micro_context": {
         "hanzi_before": "他现在在",
@@ -5535,11 +5535,11 @@
       "literal_breakdown": [
         {
           "char": "回",
-          "literal": "return, turn around"
+          "literal": "return"
         },
         {
           "char": "去",
-          "literal": "go away, leave, depart"
+          "literal": "go away"
         }
       ],
       "component_analysis": [
@@ -5552,7 +5552,7 @@
           "analysis": "Structure: ⿱土厶"
         }
       ],
-      "mnemonic": "Combine 回 (return, turn around) + 去 (go away, leave, depart) to mean \"to return\".",
+      "mnemonic": "Combine 回 (return) + 去 (go away) to mean \"to return\".",
       "sound_tag": "Pronounced: huí qu",
       "micro_context": {
         "hanzi_before": "他现在在",
@@ -5595,11 +5595,11 @@
       "literal_breakdown": [
         {
           "char": "火",
-          "literal": "fire, flame"
+          "literal": "fire"
         },
         {
           "char": "车",
-          "literal": "cart, vehicle"
+          "literal": "cart"
         }
       ],
       "component_analysis": [
@@ -5612,7 +5612,7 @@
           "analysis": "Structure: ⿻七十 — Simplified form of 車, a cart with two wheels, seen from above"
         }
       ],
-      "mnemonic": "Combine 火 (fire, flame) + 车 (cart, vehicle) to mean \"train\".",
+      "mnemonic": "Combine 火 (fire) + 车 (cart) to mean \"train\".",
       "sound_tag": "Pronounced: huǒ chē",
       "micro_context": {
         "hanzi_before": "这个",
@@ -5659,7 +5659,7 @@
         },
         {
           "char": "场",
-          "literal": "open space, field, market"
+          "literal": "open space"
         }
       ],
       "component_analysis": [
@@ -5672,7 +5672,7 @@
           "analysis": "Structure: ⿰土勿 — earth"
         }
       ],
-      "mnemonic": "Combine 机 (desk) + 场 (open space, field, market) to mean \"airport\".",
+      "mnemonic": "Combine 机 (desk) + 场 (open space) to mean \"airport\".",
       "sound_tag": "Pronounced: jī chǎng",
       "micro_context": {
         "hanzi_before": "这个",
@@ -5719,7 +5719,7 @@
         },
         {
           "char": "得",
-          "literal": "obtain, get, gain, acquire"
+          "literal": "obtain"
         }
       ],
       "component_analysis": [
@@ -5732,7 +5732,7 @@
           "analysis": "Structure: ⿰彳⿱旦寸 — A hand 寸 grabbing a shell 旦"
         }
       ],
-      "mnemonic": "Combine 记 (record) + 得 (obtain, get, gain, acquire) to mean \"to remember\".",
+      "mnemonic": "Combine 记 (record) + 得 (obtain) to mean \"to remember\".",
       "sound_tag": "Pronounced: jì de",
       "micro_context": {
         "hanzi_before": "我想",
@@ -5779,7 +5779,7 @@
         },
         {
           "char": "住",
-          "literal": "reside, live at, dwell, lodge"
+          "literal": "reside"
         }
       ],
       "component_analysis": [
@@ -5792,7 +5792,7 @@
           "analysis": "Structure: ⿰亻主 — A person 亻 who hosts 主; 主 also provides the pronunciation"
         }
       ],
-      "mnemonic": "Combine 记 (record) + 住 (reside, live at, dwell, lodge) to mean \"to remember\".",
+      "mnemonic": "Combine 记 (record) + 住 (reside) to mean \"to remember\".",
       "sound_tag": "Pronounced: jì zhu",
       "micro_context": {
         "hanzi_before": "我想",
@@ -5835,7 +5835,7 @@
       "literal_breakdown": [
         {
           "char": "见",
-          "literal": "see, observe, behold"
+          "literal": "see"
         },
         {
           "char": "面",
@@ -5852,7 +5852,7 @@
           "analysis": "Structure: ⿱？？ — A person's face"
         }
       ],
-      "mnemonic": "Combine 见 (see, observe, behold) + 面 (face) to mean \"to meet\".",
+      "mnemonic": "Combine 见 (see) + 面 (face) to mean \"to meet\".",
       "sound_tag": "Pronounced: jiàn miàn",
       "micro_context": {
         "hanzi_before": "我想",
@@ -5895,11 +5895,11 @@
       "literal_breakdown": [
         {
           "char": "今",
-          "literal": "now, today, modern era"
+          "literal": "now"
         },
         {
           "char": "年",
-          "literal": "year"
+          "literal": "surname Nian"
         }
       ],
       "component_analysis": [
@@ -5912,7 +5912,7 @@
           "analysis": "Structure: ⿻干？ — A man 干 carrying grain, representing the annual harvest"
         }
       ],
-      "mnemonic": "Combine 今 (now, today, modern era) + 年 (year) to mean \"this year\".",
+      "mnemonic": "Combine 今 (now) + 年 (surname Nian) to mean \"this year\".",
       "sound_tag": "Pronounced: jīn nián",
       "micro_context": {
         "hanzi_before": "我们",
@@ -5955,11 +5955,11 @@
       "literal_breakdown": [
         {
           "char": "今",
-          "literal": "now, today, modern era"
+          "literal": "now"
         },
         {
           "char": "天",
-          "literal": "sky, heaven"
+          "literal": "sky"
         }
       ],
       "component_analysis": [
@@ -5972,7 +5972,7 @@
           "analysis": "Structure: ⿱一大 — The heavens 一 above a man 大"
         }
       ],
-      "mnemonic": "Combine 今 (now, today, modern era) + 天 (sky, heaven) to mean \"today\".",
+      "mnemonic": "Combine 今 (now) + 天 (sky) to mean \"today\".",
       "sound_tag": "Pronounced: jīn tiān",
       "micro_context": {
         "hanzi_before": "我们",
@@ -6069,7 +6069,7 @@
         },
         {
           "char": "车",
-          "literal": "cart, vehicle"
+          "literal": "cart"
         }
       ],
       "component_analysis": [
@@ -6082,7 +6082,7 @@
           "analysis": "Structure: ⿻七十 — Simplified form of 車, a cart with two wheels, seen from above"
         }
       ],
-      "mnemonic": "Combine 开 (open) + 车 (cart, vehicle) to mean \"to drive a car\".",
+      "mnemonic": "Combine 开 (open) + 车 (cart) to mean \"to drive a car\".",
       "sound_tag": "Pronounced: kāi chē",
       "micro_context": {
         "hanzi_before": "我想",
@@ -6125,11 +6125,11 @@
       "literal_breakdown": [
         {
           "char": "看",
-          "literal": "look, see"
+          "literal": "look"
         },
         {
           "char": "病",
-          "literal": "illness, sickness, disease"
+          "literal": "illness"
         }
       ],
       "component_analysis": [
@@ -6142,7 +6142,7 @@
           "analysis": "Structure: ⿸疒丙 — sickness"
         }
       ],
-      "mnemonic": "Combine 看 (look, see) + 病 (illness, sickness, disease) to mean \"to visit a doctor\".",
+      "mnemonic": "Combine 看 (look) + 病 (illness) to mean \"to visit a doctor\".",
       "sound_tag": "Pronounced: kàn bìng",
       "micro_context": {
         "hanzi_before": "我想",
@@ -6185,11 +6185,11 @@
       "literal_breakdown": [
         {
           "char": "看",
-          "literal": "look, see"
+          "literal": "look"
         },
         {
           "char": "见",
-          "literal": "see, observe, behold"
+          "literal": "see"
         }
       ],
       "component_analysis": [
@@ -6202,7 +6202,7 @@
           "analysis": "Structure: ⿵冂儿 — Simplified form of 見; a man 儿 with the eye 目 emphasized"
         }
       ],
-      "mnemonic": "Combine 看 (look, see) + 见 (see, observe, behold) to mean \"to see\".",
+      "mnemonic": "Combine 看 (look) + 见 (see) to mean \"to see\".",
       "sound_tag": "Pronounced: kàn jiàn",
       "micro_context": {
         "hanzi_before": "我想",
@@ -6245,7 +6245,7 @@
       "literal_breakdown": [
         {
           "char": "老",
-          "literal": "old, aged"
+          "literal": "old"
         },
         {
           "char": "人",
@@ -6262,7 +6262,7 @@
           "analysis": "Structure: ？ — The legs of a human being"
         }
       ],
-      "mnemonic": "Combine 老 (old, aged) + 人 (man) to mean \"old man or woman\".",
+      "mnemonic": "Combine 老 (old) + 人 (man) to mean \"old man or woman\".",
       "sound_tag": "Pronounced: lǎo rén",
       "micro_context": {
         "hanzi_before": "这个",
@@ -6305,11 +6305,11 @@
       "literal_breakdown": [
         {
           "char": "老",
-          "literal": "old, aged"
+          "literal": "old"
         },
         {
           "char": "师",
-          "literal": "teacher, master, specialist"
+          "literal": "teacher"
         }
       ],
       "component_analysis": [
@@ -6322,7 +6322,7 @@
           "analysis": "Structure: ⿰刂帀 — To skillfully wield 帀 a knife 刂"
         }
       ],
-      "mnemonic": "Combine 老 (old, aged) + 师 (teacher, master, specialist) to mean \"teacher\".",
+      "mnemonic": "Combine 老 (old) + 师 (teacher) to mean \"teacher\".",
       "sound_tag": "Pronounced: lǎo shī",
       "micro_context": {
         "hanzi_before": "这个",
@@ -6369,7 +6369,7 @@
         },
         {
           "char": "边",
-          "literal": "edge, margin, side, border"
+          "literal": "edge"
         }
       ],
       "component_analysis": [
@@ -6382,7 +6382,7 @@
           "analysis": "Structure: ⿺辶力 — walk"
         }
       ],
-      "mnemonic": "Combine 里 (unit of distance) + 边 (edge, margin, side, border) to mean \"inside\".",
+      "mnemonic": "Combine 里 (unit of distance) + 边 (edge) to mean \"inside\".",
       "sound_tag": "Pronounced: lǐ bian",
       "micro_context": {
         "hanzi_before": "他现在在",
@@ -6425,7 +6425,7 @@
       "literal_breakdown": [
         {
           "char": "路",
-          "literal": "road, path, street"
+          "literal": "road"
         },
         {
           "char": "口",
@@ -6442,7 +6442,7 @@
           "analysis": "Structure: ⿱冂一 — An open mouth"
         }
       ],
-      "mnemonic": "Combine 路 (road, path, street) + 口 (mouth) to mean \"crossing\".",
+      "mnemonic": "Combine 路 (road) + 口 (mouth) to mean \"crossing\".",
       "sound_tag": "Pronounced: lù kǒu",
       "micro_context": {
         "hanzi_before": "这个",
@@ -6485,7 +6485,7 @@
       "literal_breakdown": [
         {
           "char": "路",
-          "literal": "road, path, street"
+          "literal": "road"
         },
         {
           "char": "上",
@@ -6502,7 +6502,7 @@
           "analysis": "Structure: ⿱⺊一 — One stroke on top of another; compare 下 (below)"
         }
       ],
-      "mnemonic": "Combine 路 (road, path, street) + 上 (top) to mean \"on the road\".",
+      "mnemonic": "Combine 路 (road) + 上 (top) to mean \"on the road\".",
       "sound_tag": "Pronounced: lù shang",
       "micro_context": {
         "hanzi_before": "这个",
@@ -6549,7 +6549,7 @@
         },
         {
           "char": "路",
-          "literal": "road, path, street"
+          "literal": "road"
         }
       ],
       "component_analysis": [
@@ -6562,7 +6562,7 @@
           "analysis": "Structure: ⿰足各 — foot"
         }
       ],
-      "mnemonic": "Combine 马 (horse) + 路 (road, path, street) to mean \"street\".",
+      "mnemonic": "Combine 马 (horse) + 路 (road) to mean \"street\".",
       "sound_tag": "Pronounced: mǎ lù",
       "micro_context": {
         "hanzi_before": "这个",
@@ -6665,7 +6665,7 @@
       "literal_breakdown": [
         {
           "char": "门",
-          "literal": "gate, door, entrance, opening"
+          "literal": "gate"
         },
         {
           "char": "口",
@@ -6682,7 +6682,7 @@
           "analysis": "Structure: ⿱冂一 — An open mouth"
         }
       ],
-      "mnemonic": "Combine 门 (gate, door, entrance, opening) + 口 (mouth) to mean \"doorway\".",
+      "mnemonic": "Combine 门 (gate) + 口 (mouth) to mean \"doorway\".",
       "sound_tag": "Pronounced: mén kǒu",
       "micro_context": {
         "hanzi_before": "这个",
@@ -6729,7 +6729,7 @@
         },
         {
           "char": "包",
-          "literal": "wrap, pack, bundle"
+          "literal": "wrap"
         }
       ],
       "component_analysis": [
@@ -6742,7 +6742,7 @@
           "analysis": "Structure: ⿹勹巳 — To swaddle 勹 a baby 巳; 勹 also provides the pronunciation"
         }
       ],
-      "mnemonic": "Combine 面 (face) + 包 (wrap, pack, bundle) to mean \"bread\".",
+      "mnemonic": "Combine 面 (face) + 包 (wrap) to mean \"bread\".",
       "sound_tag": "Pronounced: miàn bāo",
       "micro_context": {
         "hanzi_before": "这个",
@@ -6785,11 +6785,11 @@
       "literal_breakdown": [
         {
           "char": "名",
-          "literal": "name, rank, title, position"
+          "literal": "name"
         },
         {
           "char": "字",
-          "literal": "letter, character, word"
+          "literal": "letter"
         }
       ],
       "component_analysis": [
@@ -6802,7 +6802,7 @@
           "analysis": "Structure: ⿱宀子 — A child 子 in a house 宀; 子 also provides the pronunciation"
         }
       ],
-      "mnemonic": "Combine 名 (name, rank, title, position) + 字 (letter, character, word) to mean \"name (of a person or thing)\".",
+      "mnemonic": "Combine 名 (name) + 字 (letter) to mean \"name (of a person or thing)\".",
       "sound_tag": "Pronounced: míng zi",
       "micro_context": {
         "hanzi_before": "这个",
@@ -6845,7 +6845,7 @@
       "literal_breakdown": [
         {
           "char": "明",
-          "literal": "bright, light, brilliant"
+          "literal": "bright"
         },
         {
           "char": "白",
@@ -6862,7 +6862,7 @@
           "analysis": "Structure: ⿻？日 — A burning candle; the rays of the sun"
         }
       ],
-      "mnemonic": "Combine 明 (bright, light, brilliant) + 白 (white) to mean \"clear\".",
+      "mnemonic": "Combine 明 (bright) + 白 (white) to mean \"clear\".",
       "sound_tag": "Pronounced: míng bai",
       "micro_context": {
         "hanzi_before": "这个",
@@ -6905,11 +6905,11 @@
       "literal_breakdown": [
         {
           "char": "明",
-          "literal": "bright, light, brilliant"
+          "literal": "bright"
         },
         {
           "char": "年",
-          "literal": "year"
+          "literal": "surname Nian"
         }
       ],
       "component_analysis": [
@@ -6922,7 +6922,7 @@
           "analysis": "Structure: ⿻干？ — A man 干 carrying grain, representing the annual harvest"
         }
       ],
-      "mnemonic": "Combine 明 (bright, light, brilliant) + 年 (year) to mean \"next year\".",
+      "mnemonic": "Combine 明 (bright) + 年 (surname Nian) to mean \"next year\".",
       "sound_tag": "Pronounced: míng nián",
       "micro_context": {
         "hanzi_before": "我们",
@@ -6965,11 +6965,11 @@
       "literal_breakdown": [
         {
           "char": "明",
-          "literal": "bright, light, brilliant"
+          "literal": "bright"
         },
         {
           "char": "天",
-          "literal": "sky, heaven"
+          "literal": "sky"
         }
       ],
       "component_analysis": [
@@ -6982,7 +6982,7 @@
           "analysis": "Structure: ⿱一大 — The heavens 一 above a man 大"
         }
       ],
-      "mnemonic": "Combine 明 (bright, light, brilliant) + 天 (sky, heaven) to mean \"tomorrow\".",
+      "mnemonic": "Combine 明 (bright) + 天 (sky) to mean \"tomorrow\".",
       "sound_tag": "Pronounced: míng tiān",
       "micro_context": {
         "hanzi_before": "我们",
@@ -7031,7 +7031,7 @@
         },
         {
           "char": "年",
-          "literal": "year"
+          "literal": "surname Nian"
         }
       ],
       "component_analysis": [
@@ -7044,7 +7044,7 @@
           "analysis": "Structure: ⿻干？ — A man 干 carrying grain, representing the annual harvest"
         }
       ],
-      "mnemonic": "Combine 半 (half) + 年 (year) to mean \"half a year\".",
+      "mnemonic": "Combine 半 (half) + 年 (surname Nian) to mean \"half a year\".",
       "sound_tag": "Pronounced: bàn nián",
       "micro_context": {
         "hanzi_before": "我们",
@@ -7091,7 +7091,7 @@
         },
         {
           "char": "天",
-          "literal": "sky, heaven"
+          "literal": "sky"
         }
       ],
       "component_analysis": [
@@ -7104,7 +7104,7 @@
           "analysis": "Structure: ⿱一大 — The heavens 一 above a man 大"
         }
       ],
-      "mnemonic": "Combine 半 (half) + 天 (sky, heaven) to mean \"half of the day\".",
+      "mnemonic": "Combine 半 (half) + 天 (sky) to mean \"half of the day\".",
       "sound_tag": "Pronounced: bàn tiān",
       "micro_context": {
         "hanzi_before": "我们",
@@ -7147,11 +7147,11 @@
       "literal_breakdown": [
         {
           "char": "帮",
-          "literal": "help, assist"
+          "literal": "help"
         },
         {
           "char": "忙",
-          "literal": "busy, pressed for time"
+          "literal": "busy"
         }
       ],
       "component_analysis": [
@@ -7164,7 +7164,7 @@
           "analysis": "Structure: ⿰忄亡 — A heart 忄 faced with death 亡; 亡 also provides the pronunciation"
         }
       ],
-      "mnemonic": "Combine 帮 (help, assist) + 忙 (busy, pressed for time) to mean \"to help\".",
+      "mnemonic": "Combine 帮 (help) + 忙 (busy) to mean \"to help\".",
       "sound_tag": "Pronounced: bāng máng",
       "micro_context": {
         "hanzi_before": "我想",
@@ -7267,11 +7267,11 @@
       "literal_breakdown": [
         {
           "char": "超",
-          "literal": "jump over, leap over"
+          "literal": "jump over"
         },
         {
           "char": "市",
-          "literal": "market, fair"
+          "literal": "market"
         }
       ],
       "component_analysis": [
@@ -7284,7 +7284,7 @@
           "analysis": "Structure: ⿱亠巾"
         }
       ],
-      "mnemonic": "Combine 超 (jump over, leap over) + 市 (market, fair) to mean \"supermarket (abbr. for 超级市场)\".",
+      "mnemonic": "Combine 超 (jump over) + 市 (market) to mean \"supermarket (abbr. for 超级市场)\".",
       "sound_tag": "Pronounced: chāo shì",
       "micro_context": {
         "hanzi_before": "这个",
@@ -7327,7 +7327,7 @@
       "literal_breakdown": [
         {
           "char": "车",
-          "literal": "cart, vehicle"
+          "literal": "cart"
         },
         {
           "char": "票",
@@ -7344,7 +7344,7 @@
           "analysis": "Structure: ⿱覀示 — Flames 覀 over an altar 示, referring to a Chinese tradition of burning fake money as an offering"
         }
       ],
-      "mnemonic": "Combine 车 (cart, vehicle) + 票 (slip of paper or bamboo) to mean \"ticket (for a bus or train)\".",
+      "mnemonic": "Combine 车 (cart) + 票 (slip of paper or bamboo) to mean \"ticket (for a bus or train)\".",
       "sound_tag": "Pronounced: chē piào",
       "micro_context": {
         "hanzi_before": "这个",
@@ -7387,7 +7387,7 @@
       "literal_breakdown": [
         {
           "char": "车",
-          "literal": "cart, vehicle"
+          "literal": "cart"
         },
         {
           "char": "站",
@@ -7404,7 +7404,7 @@
           "analysis": "Structure: ⿰立占 — stand"
         }
       ],
-      "mnemonic": "Combine 车 (cart, vehicle) + 站 (stand up) to mean \"rail station\".",
+      "mnemonic": "Combine 车 (cart) + 站 (stand up) to mean \"rail station\".",
       "sound_tag": "Pronounced: chē zhàn",
       "micro_context": {
         "hanzi_before": "他现在在",
@@ -7497,11 +7497,11 @@
       "literal_breakdown": [
         {
           "char": "打",
-          "literal": "strike, hit, beat"
+          "literal": "strike"
         },
         {
           "char": "球",
-          "literal": "ball, sphere, globe"
+          "literal": "ball"
         }
       ],
       "component_analysis": [
@@ -7514,7 +7514,7 @@
           "analysis": "Structure: ⿰王求 — jade"
         }
       ],
-      "mnemonic": "Combine 打 (strike, hit, beat) + 球 (ball, sphere, globe) to mean \"to play ball\".",
+      "mnemonic": "Combine 打 (strike) + 球 (ball) to mean \"to play ball\".",
       "sound_tag": "Pronounced: dǎ qiú",
       "micro_context": {
         "hanzi_before": "我想",
@@ -7667,11 +7667,11 @@
       "literal_breakdown": [
         {
           "char": "读",
-          "literal": "read, study"
+          "literal": "read"
         },
         {
           "char": "书",
-          "literal": "book, letter, document"
+          "literal": "book"
         }
       ],
       "component_analysis": [
@@ -7684,7 +7684,7 @@
           "analysis": "Structure: ⿻？丨 — A mark made by a pen ⺺"
         }
       ],
-      "mnemonic": "Combine 读 (read, study) + 书 (book, letter, document) to mean \"to read a book\".",
+      "mnemonic": "Combine 读 (read) + 书 (book) to mean \"to read a book\".",
       "sound_tag": "Pronounced: dú shū",
       "micro_context": {
         "hanzi_before": "他现在在",
@@ -7727,11 +7727,11 @@
       "literal_breakdown": [
         {
           "char": "房",
-          "literal": "house, building"
+          "literal": "house"
         },
         {
           "char": "间",
-          "literal": "midpoint, space"
+          "literal": "midpoint"
         }
       ],
       "component_analysis": [
@@ -7744,7 +7744,7 @@
           "analysis": "Structure: ⿵门日 — The sun 日 shining through a doorway 门"
         }
       ],
-      "mnemonic": "Combine 房 (house, building) + 间 (midpoint, space) to mean \"room\".",
+      "mnemonic": "Combine 房 (house) + 间 (midpoint) to mean \"room\".",
       "sound_tag": "Pronounced: fáng jiān",
       "micro_context": {
         "hanzi_before": "他现在在",
@@ -7787,11 +7787,11 @@
       "literal_breakdown": [
         {
           "char": "房",
-          "literal": "house, building"
+          "literal": "house"
         },
         {
           "char": "子",
-          "literal": "offspring, child"
+          "literal": "offspring"
         }
       ],
       "component_analysis": [
@@ -7804,7 +7804,7 @@
           "analysis": "Structure: ⿻了一 — A child in a wrap, with outstretched arms but bundled legs"
         }
       ],
-      "mnemonic": "Combine 房 (house, building) + 子 (offspring, child) to mean \"house\".",
+      "mnemonic": "Combine 房 (house) + 子 (offspring) to mean \"house\".",
       "sound_tag": "Pronounced: fáng zi",
       "micro_context": {
         "hanzi_before": "这个",
@@ -7847,11 +7847,11 @@
       "literal_breakdown": [
         {
           "char": "放",
-          "literal": "put, release, free, liberate"
+          "literal": "put"
         },
         {
           "char": "假",
-          "literal": "falsehood, deception"
+          "literal": "falsehood"
         }
       ],
       "component_analysis": [
@@ -7864,7 +7864,7 @@
           "analysis": "Structure: ⿰亻叚 — A false 叚 person 亻; 叚 also provides the pronunciation"
         }
       ],
-      "mnemonic": "Combine 放 (put, release, free, liberate) + 假 (falsehood, deception) to mean \"to have a holiday or vacation\".",
+      "mnemonic": "Combine 放 (put) + 假 (falsehood) to mean \"to have a holiday or vacation\".",
       "sound_tag": "Pronounced: fàng jià",
       "micro_context": {
         "hanzi_before": "我们",
@@ -7917,7 +7917,7 @@
       "component_analysis": [
         {
           "char": "分",
-          "analysis": "Structure: ⿱八刀 — Pieces 八 being further subdivided with a knife 刀 "
+          "analysis": "Structure: ⿱八刀 — Pieces 八 being further subdivided with a knife 刀"
         },
         {
           "char": "钟",
@@ -7967,11 +7967,11 @@
       "literal_breakdown": [
         {
           "char": "高",
-          "literal": "high, tall"
+          "literal": "high"
         },
         {
           "char": "兴",
-          "literal": "thrive, prosper, flourish"
+          "literal": "thrive"
         }
       ],
       "component_analysis": [
@@ -7984,7 +7984,7 @@
           "analysis": "Structure: ⿳⺍一八"
         }
       ],
-      "mnemonic": "Combine 高 (high, tall) + 兴 (thrive, prosper, flourish) to mean \"happy\".",
+      "mnemonic": "Combine 高 (high) + 兴 (thrive) to mean \"happy\".",
       "sound_tag": "Pronounced: gāo xìng",
       "micro_context": {
         "hanzi_before": "这个",
@@ -8027,7 +8027,7 @@
       "literal_breakdown": [
         {
           "char": "告",
-          "literal": "tell, announce, inform"
+          "literal": "tell"
         },
         {
           "char": "诉",
@@ -8044,7 +8044,7 @@
           "analysis": "Structure: ⿰讠斥 — Words 讠 of blame 斥; 斥 also provides the pronunciation"
         }
       ],
-      "mnemonic": "Combine 告 (tell, announce, inform) + 诉 (accuse) to mean \"to press charges\".",
+      "mnemonic": "Combine 告 (tell) + 诉 (accuse) to mean \"to press charges\".",
       "sound_tag": "Pronounced: gào sù",
       "micro_context": {
         "hanzi_before": "我想",
@@ -8137,11 +8137,11 @@
       "literal_breakdown": [
         {
           "char": "孩",
-          "literal": "baby, child"
+          "literal": "baby"
         },
         {
           "char": "子",
-          "literal": "offspring, child"
+          "literal": "offspring"
         }
       ],
       "component_analysis": [
@@ -8154,7 +8154,7 @@
           "analysis": "Structure: ⿻了一 — A child in a wrap, with outstretched arms but bundled legs"
         }
       ],
-      "mnemonic": "Combine 孩 (baby, child) + 子 (offspring, child) to mean \"child\".",
+      "mnemonic": "Combine 孩 (baby) + 子 (offspring) to mean \"child\".",
       "sound_tag": "Pronounced: hái zi",
       "micro_context": {
         "hanzi_before": "这个",
@@ -8201,7 +8201,7 @@
         },
         {
           "char": "语",
-          "literal": "language, words"
+          "literal": "language"
         }
       ],
       "component_analysis": [
@@ -8214,7 +8214,7 @@
           "analysis": "Structure: ⿰讠吾 — words"
         }
       ],
-      "mnemonic": "Combine 汉 (Chinese people) + 语 (language, words) to mean \"Chinese language\".",
+      "mnemonic": "Combine 汉 (Chinese people) + 语 (language) to mean \"Chinese language\".",
       "sound_tag": "Pronounced: Hàn yǔ",
       "micro_context": {
         "hanzi_before": "这个",
@@ -8261,7 +8261,7 @@
         },
         {
           "char": "字",
-          "literal": "letter, character, word"
+          "literal": "letter"
         }
       ],
       "component_analysis": [
@@ -8274,7 +8274,7 @@
           "analysis": "Structure: ⿱宀子 — A child 子 in a house 宀; 子 also provides the pronunciation"
         }
       ],
-      "mnemonic": "Combine 汉 (Chinese people) + 字 (letter, character, word) to mean \"Chinese character\".",
+      "mnemonic": "Combine 汉 (Chinese people) + 字 (letter) to mean \"Chinese character\".",
       "sound_tag": "Pronounced: hàn zì",
       "micro_context": {
         "hanzi_before": "这个",
@@ -8317,11 +8317,11 @@
       "literal_breakdown": [
         {
           "char": "回",
-          "literal": "return, turn around"
+          "literal": "return"
         },
         {
           "char": "答",
-          "literal": "answer, reply"
+          "literal": "answer"
         }
       ],
       "component_analysis": [
@@ -8334,7 +8334,7 @@
           "analysis": "Structure: ⿱⺮合"
         }
       ],
-      "mnemonic": "Combine 回 (return, turn around) + 答 (answer, reply) to mean \"to reply\".",
+      "mnemonic": "Combine 回 (return) + 答 (answer) to mean \"to reply\".",
       "sound_tag": "Pronounced: huí dá",
       "micro_context": {
         "hanzi_before": "我想",
@@ -8437,11 +8437,11 @@
       "literal_breakdown": [
         {
           "char": "姐",
-          "literal": "elder sister, young lady"
+          "literal": "elder sister"
         },
         {
           "char": "姐",
-          "literal": "elder sister, young lady"
+          "literal": "elder sister"
         }
       ],
       "component_analysis": [
@@ -8454,7 +8454,7 @@
           "analysis": "Structure: ⿰女且 — woman"
         }
       ],
-      "mnemonic": "Combine 姐 (elder sister, young lady) + 姐 (elder sister, young lady) to mean \"older sister\".",
+      "mnemonic": "Combine 姐 (elder sister) + 姐 (elder sister) to mean \"older sister\".",
       "sound_tag": "Pronounced: jiě jie",
       "micro_context": {
         "hanzi_before": "这个",
@@ -8492,11 +8492,11 @@
       "literal_breakdown": [
         {
           "char": "考",
-          "literal": "examine, test"
+          "literal": "examine"
         },
         {
           "char": "试",
-          "literal": "test, try, experiment"
+          "literal": "test"
         }
       ],
       "component_analysis": [
@@ -8509,7 +8509,7 @@
           "analysis": "Structure: ⿰讠式 — speech"
         }
       ],
-      "mnemonic": "Combine 考 (examine, test) + 试 (test, try, experiment) to mean \"to take an exam\".",
+      "mnemonic": "Combine 考 (examine) + 试 (test) to mean \"to take an exam\".",
       "sound_tag": "Pronounced: kǎo shì",
       "micro_context": {
         "hanzi_before": "我想",
@@ -8616,7 +8616,7 @@
         },
         {
           "char": "下",
-          "literal": "under, underneath, below"
+          "literal": "under"
         }
       ],
       "component_analysis": [
@@ -8629,7 +8629,7 @@
           "analysis": "Structure: ⿱一卜 — One stroke under another; compare 上 (above)"
         }
       ],
-      "mnemonic": "Combine 楼 (building of two or more stories) + 下 (under, underneath, below) to mean \"downstairs\".",
+      "mnemonic": "Combine 楼 (building of two or more stories) + 下 (under) to mean \"downstairs\".",
       "sound_tag": "Pronounced: lóu xià",
       "micro_context": {
         "hanzi_before": "这个",
@@ -8672,11 +8672,11 @@
       "literal_breakdown": [
         {
           "char": "妈",
-          "literal": "mother, mama"
+          "literal": "mother"
         },
         {
           "char": "妈",
-          "literal": "mother, mama"
+          "literal": "mother"
         }
       ],
       "component_analysis": [
@@ -8689,7 +8689,7 @@
           "analysis": "Structure: ⿰女马 — woman"
         }
       ],
-      "mnemonic": "Combine 妈 (mother, mama) + 妈 (mother, mama) to mean \"mama\".",
+      "mnemonic": "Combine 妈 (mother) + 妈 (mother) to mean \"mama\".",
       "sound_tag": "Pronounced: mā ma",
       "micro_context": {
         "hanzi_before": "这个",
@@ -8717,7 +8717,7 @@
       "literal_breakdown": [
         {
           "char": "门",
-          "literal": "gate, door, entrance, opening"
+          "literal": "gate"
         },
         {
           "char": "票",
@@ -8734,7 +8734,7 @@
           "analysis": "Structure: ⿱覀示 — Flames 覀 over an altar 示, referring to a Chinese tradition of burning fake money as an offering"
         }
       ],
-      "mnemonic": "Combine 门 (gate, door, entrance, opening) + 票 (slip of paper or bamboo) to mean \"ticket (for theater, cinema etc)\".",
+      "mnemonic": "Combine 门 (gate) + 票 (slip of paper or bamboo) to mean \"ticket (for theater, cinema etc)\".",
       "sound_tag": "Pronounced: mén piào",
       "micro_context": {
         "hanzi_before": "这个",
@@ -8841,7 +8841,7 @@
         },
         {
           "char": "儿",
-          "literal": "son, child"
+          "literal": "son"
         }
       ],
       "component_analysis": [
@@ -8854,7 +8854,7 @@
           "analysis": "Structure: ⿰丿乚 — Simplified form of 兒, a picture of a child; compare 人"
         }
       ],
-      "mnemonic": "Combine 哪 (which? where? how?) + 儿 (son, child) to mean \"where?\".",
+      "mnemonic": "Combine 哪 (which? where? how?) + 儿 (son) to mean \"where?\".",
       "sound_tag": "Pronounced: nǎ r",
       "micro_context": {
         "hanzi_before": "这个",
@@ -8961,7 +8961,7 @@
         },
         {
           "char": "些",
-          "literal": "little, few"
+          "literal": "little"
         }
       ],
       "component_analysis": [
@@ -8974,7 +8974,7 @@
           "analysis": "Structure: ⿱此二 — two"
         }
       ],
-      "mnemonic": "Combine 哪 (which? where? how?) + 些 (little, few) to mean \"which ones?\".",
+      "mnemonic": "Combine 哪 (which? where? how?) + 些 (little) to mean \"which ones?\".",
       "sound_tag": "Pronounced: nǎ xiē",
       "micro_context": {
         "hanzi_before": "这个",
@@ -9017,7 +9017,7 @@
       "literal_breakdown": [
         {
           "char": "男",
-          "literal": "male, man"
+          "literal": "male"
         },
         {
           "char": "人",
@@ -9034,7 +9034,7 @@
           "analysis": "Structure: ？ — The legs of a human being"
         }
       ],
-      "mnemonic": "Combine 男 (male, man) + 人 (man) to mean \"a man\".",
+      "mnemonic": "Combine 男 (male) + 人 (man) to mean \"a man\".",
       "sound_tag": "Pronounced: nán rén",
       "micro_context": {
         "hanzi_before": "这个",
@@ -9077,11 +9077,11 @@
       "literal_breakdown": [
         {
           "char": "男",
-          "literal": "male, man"
+          "literal": "male"
         },
         {
           "char": "生",
-          "literal": "life, living, lifetime"
+          "literal": "life"
         }
       ],
       "component_analysis": [
@@ -9091,10 +9091,10 @@
         },
         {
           "char": "生",
-          "analysis": "Structure: ⿻一土 —  A shoot 屮 growing in the soil 土"
+          "analysis": "Structure: ⿻一土 — A shoot 屮 growing in the soil 土"
         }
       ],
-      "mnemonic": "Combine 男 (male, man) + 生 (life, living, lifetime) to mean \"schoolboy\".",
+      "mnemonic": "Combine 男 (male) + 生 (life) to mean \"schoolboy\".",
       "sound_tag": "Pronounced: nán shēng",
       "micro_context": {
         "hanzi_before": "他现在在",
@@ -9141,7 +9141,7 @@
         },
         {
           "char": "边",
-          "literal": "edge, margin, side, border"
+          "literal": "edge"
         }
       ],
       "component_analysis": [
@@ -9154,7 +9154,7 @@
           "analysis": "Structure: ⿺辶力 — walk"
         }
       ],
-      "mnemonic": "Combine 旁 (side) + 边 (edge, margin, side, border) to mean \"side\".",
+      "mnemonic": "Combine 旁 (side) + 边 (edge) to mean \"side\".",
       "sound_tag": "Pronounced: páng biān",
       "micro_context": {
         "hanzi_before": "他现在在",
@@ -9247,11 +9247,11 @@
       "literal_breakdown": [
         {
           "char": "钱",
-          "literal": "money, currency, coins"
+          "literal": "money"
         },
         {
           "char": "包",
-          "literal": "wrap, pack, bundle"
+          "literal": "wrap"
         }
       ],
       "component_analysis": [
@@ -9264,7 +9264,7 @@
           "analysis": "Structure: ⿹勹巳 — To swaddle 勹 a baby 巳; 勹 also provides the pronunciation"
         }
       ],
-      "mnemonic": "Combine 钱 (money, currency, coins) + 包 (wrap, pack, bundle) to mean \"purse\".",
+      "mnemonic": "Combine 钱 (money) + 包 (wrap) to mean \"purse\".",
       "sound_tag": "Pronounced: qián bāo",
       "micro_context": {
         "hanzi_before": "这个",
@@ -9307,11 +9307,11 @@
       "literal_breakdown": [
         {
           "char": "请",
-          "literal": "ask, request"
+          "literal": "ask"
         },
         {
           "char": "假",
-          "literal": "falsehood, deception"
+          "literal": "falsehood"
         }
       ],
       "component_analysis": [
@@ -9324,7 +9324,7 @@
           "analysis": "Structure: ⿰亻叚 — A false 叚 person 亻; 叚 also provides the pronunciation"
         }
       ],
-      "mnemonic": "Combine 请 (ask, request) + 假 (falsehood, deception) to mean \"to request leave of absence\".",
+      "mnemonic": "Combine 请 (ask) + 假 (falsehood) to mean \"to request leave of absence\".",
       "sound_tag": "Pronounced: qǐng jià",
       "micro_context": {
         "hanzi_before": "我想",
@@ -9367,7 +9367,7 @@
       "literal_breakdown": [
         {
           "char": "请",
-          "literal": "ask, request"
+          "literal": "ask"
         },
         {
           "char": "坐",
@@ -9384,7 +9384,7 @@
           "analysis": "Structure: ⿻从土 — Two people 从 sitting on the ground 土"
         }
       ],
-      "mnemonic": "Combine 请 (ask, request) + 坐 (sit) to mean \"please, have a seat\".",
+      "mnemonic": "Combine 请 (ask) + 坐 (sit) to mean \"please, have a seat\".",
       "sound_tag": "Pronounced: qǐng zuò",
       "micro_context": {
         "hanzi_before": "这个",
@@ -9431,7 +9431,7 @@
         },
         {
           "char": "班",
-          "literal": "class, group, grade"
+          "literal": "class"
         }
       ],
       "component_analysis": [
@@ -9444,7 +9444,7 @@
           "analysis": "Structure: ⿲王刂王 — Cutting 刂 a piece of jade 王 in two, symbolizing two classes"
         }
       ],
-      "mnemonic": "Combine 上 (top) + 班 (class, group, grade) to mean \"to go to work\".",
+      "mnemonic": "Combine 上 (top) + 班 (class) to mean \"to go to work\".",
       "sound_tag": "Pronounced: shàng bān",
       "micro_context": {
         "hanzi_before": "我想",
@@ -9547,7 +9547,7 @@
       "literal_breakdown": [
         {
           "char": "睡",
-          "literal": "sleep, doze"
+          "literal": "sleep"
         },
         {
           "char": "觉",
@@ -9564,7 +9564,7 @@
           "analysis": "Structure: ⿳⺍冖见 — see"
         }
       ],
-      "mnemonic": "Combine 睡 (sleep, doze) + 觉 (to wake up from sleep) to mean \"to go to bed\".",
+      "mnemonic": "Combine 睡 (sleep) + 觉 (to wake up from sleep) to mean \"to go to bed\".",
       "sound_tag": "Pronounced: shuì jiào",
       "micro_context": {
         "hanzi_before": "我想",
@@ -9607,7 +9607,7 @@
       "literal_breakdown": [
         {
           "char": "晚",
-          "literal": "night, evening"
+          "literal": "night"
         },
         {
           "char": "饭",
@@ -9624,7 +9624,7 @@
           "analysis": "Structure: ⿰饣反 — food"
         }
       ],
-      "mnemonic": "Combine 晚 (night, evening) + 饭 (cooked rice) to mean \"evening meal\".",
+      "mnemonic": "Combine 晚 (night) + 饭 (cooked rice) to mean \"evening meal\".",
       "sound_tag": "Pronounced: wǎn fàn",
       "micro_context": {
         "hanzi_before": "这个",
@@ -9667,7 +9667,7 @@
       "literal_breakdown": [
         {
           "char": "晚",
-          "literal": "night, evening"
+          "literal": "night"
         },
         {
           "char": "上",
@@ -9684,7 +9684,7 @@
           "analysis": "Structure: ⿱⺊一 — One stroke on top of another; compare 下 (below)"
         }
       ],
-      "mnemonic": "Combine 晚 (night, evening) + 上 (top) to mean \"evening\".",
+      "mnemonic": "Combine 晚 (night) + 上 (top) to mean \"evening\".",
       "sound_tag": "Pronounced: wǎn shang",
       "micro_context": {
         "hanzi_before": "我们",
@@ -9791,7 +9791,7 @@
         },
         {
           "char": "友",
-          "literal": "friend, companion"
+          "literal": "friend"
         }
       ],
       "component_analysis": [
@@ -9804,7 +9804,7 @@
           "analysis": "Structure: ⿸？又 — Two hands 又 joined, representing friendship; 又 also provides the pronunciation"
         }
       ],
-      "mnemonic": "Combine 网 (net) + 友 (friend, companion) to mean \"online friend\".",
+      "mnemonic": "Combine 网 (net) + 友 (friend) to mean \"online friend\".",
       "sound_tag": "Pronounced: wǎng yǒu",
       "micro_context": {
         "hanzi_before": "这个",
@@ -9897,11 +9897,11 @@
       "literal_breakdown": [
         {
           "char": "下",
-          "literal": "under, underneath, below"
+          "literal": "under"
         },
         {
           "char": "班",
-          "literal": "class, group, grade"
+          "literal": "class"
         }
       ],
       "component_analysis": [
@@ -9914,7 +9914,7 @@
           "analysis": "Structure: ⿲王刂王 — Cutting 刂 a piece of jade 王 in two, symbolizing two classes"
         }
       ],
-      "mnemonic": "Combine 下 (under, underneath, below) + 班 (class, group, grade) to mean \"to finish work\".",
+      "mnemonic": "Combine 下 (under) + 班 (class) to mean \"to finish work\".",
       "sound_tag": "Pronounced: xià bān",
       "micro_context": {
         "hanzi_before": "我想",
@@ -9957,7 +9957,7 @@
       "literal_breakdown": [
         {
           "char": "下",
-          "literal": "under, underneath, below"
+          "literal": "under"
         },
         {
           "char": "雨",
@@ -9974,7 +9974,7 @@
           "analysis": "Structure: ⿻帀？ — Rain drops falling from a cloud 帀"
         }
       ],
-      "mnemonic": "Combine 下 (under, underneath, below) + 雨 (rain) to mean \"to rain\".",
+      "mnemonic": "Combine 下 (under) + 雨 (rain) to mean \"to rain\".",
       "sound_tag": "Pronounced: xià yǔ",
       "micro_context": {
         "hanzi_before": "我想",
@@ -10017,11 +10017,11 @@
       "literal_breakdown": [
         {
           "char": "小",
-          "literal": "small, tiny, insignificant"
+          "literal": "small"
         },
         {
           "char": "姐",
-          "literal": "elder sister, young lady"
+          "literal": "elder sister"
         }
       ],
       "component_analysis": [
@@ -10034,7 +10034,7 @@
           "analysis": "Structure: ⿰女且 — woman"
         }
       ],
-      "mnemonic": "Combine 小 (small, tiny, insignificant) + 姐 (elder sister, young lady) to mean \"young lady\".",
+      "mnemonic": "Combine 小 (small) + 姐 (elder sister) to mean \"young lady\".",
       "sound_tag": "Pronounced: xiǎo jie",
       "micro_context": {
         "hanzi_before": "这个",
@@ -10132,7 +10132,7 @@
       "literal_breakdown": [
         {
           "char": "星",
-          "literal": "a star, planet"
+          "literal": "a star"
         },
         {
           "char": "期",
@@ -10149,7 +10149,7 @@
           "analysis": "Structure: ⿰其月 — moon"
         }
       ],
-      "mnemonic": "Combine 星 (a star, planet) + 期 (period of time) to mean \"week\".",
+      "mnemonic": "Combine 星 (a star) + 期 (period of time) to mean \"week\".",
       "sound_tag": "Pronounced: xīng qī",
       "micro_context": {
         "hanzi_before": "我们",
@@ -10242,7 +10242,7 @@
       "literal_breakdown": [
         {
           "char": "学",
-          "literal": "learning, knowledge"
+          "literal": "learning"
         },
         {
           "char": "校",
@@ -10259,7 +10259,7 @@
           "analysis": "Structure: ⿰木交 — wood"
         }
       ],
-      "mnemonic": "Combine 学 (learning, knowledge) + 校 (school) to mean \"school\".",
+      "mnemonic": "Combine 学 (learning) + 校 (school) to mean \"school\".",
       "sound_tag": "Pronounced: xué xiào",
       "micro_context": {
         "hanzi_before": "他现在在",
@@ -10362,7 +10362,7 @@
       "literal_breakdown": [
         {
           "char": "衣",
-          "literal": "clothes, clothing"
+          "literal": "clothes"
         },
         {
           "char": "服",
@@ -10379,7 +10379,7 @@
           "analysis": "Structure: ⿰月⿸卩又 — A person 卩 putting on 又 a coat 月"
         }
       ],
-      "mnemonic": "Combine 衣 (clothes, clothing) + 服 (clothes) to mean \"clothes\".",
+      "mnemonic": "Combine 衣 (clothes) + 服 (clothes) to mean \"clothes\".",
       "sound_tag": "Pronounced: yī fu",
       "micro_context": {
         "hanzi_before": "这个",
@@ -10426,7 +10426,7 @@
         },
         {
           "char": "边",
-          "literal": "edge, margin, side, border"
+          "literal": "edge"
         }
       ],
       "component_analysis": [
@@ -10439,7 +10439,7 @@
           "analysis": "Structure: ⿺辶力 — walk"
         }
       ],
-      "mnemonic": "Combine 右 (right) + 边 (edge, margin, side, border) to mean \"right side\".",
+      "mnemonic": "Combine 右 (right) + 边 (edge) to mean \"right side\".",
       "sound_tag": "Pronounced: yòu bian",
       "micro_context": {
         "hanzi_before": "他现在在",
