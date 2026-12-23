@@ -3,7 +3,10 @@ import { Volume2, CheckCircle2, XCircle, BookOpen, PenTool } from 'lucide-react'
 import { speakMandarin } from '../utils/speechAndTones';
 
 export default function TextbookView({ textbookData, exercisesData, charLookup = {} }) {
-  const lessons = textbookData?.textbook_expressway_2?.lessons || [];
+  const lessons =
+  textbookData?.textbook_expressway_to_chinese_2?.lessons ||
+  textbookData?.textbook_expressway_2?.lessons ||
+  [];
   const [selectedLessonNum, setSelectedLessonNum] = useState(1);
   // 'vocab' | 'grammar'
   const [windowMode, setWindowMode] = useState('vocab');
