@@ -1,0 +1,802 @@
+{
+  "textbook_id": "expressway_2",
+  "schema": {
+    "tier_1": "marker_cloze - blank the grammar token only",
+    "tier_2": "slot_cloze - blank a phrase slot with an English cue",
+    "tier_3": "transform_cloze - contrast similar structures or convert affirmative to negative/question"
+  },
+  "lessons": {
+    "1": [
+      {
+        "language_point_index": 0,
+        "type": "marker_cloze",
+        "tier": 1,
+        "prompt_zh": "他 ____ 喝咖啡。",
+        "hint_en": "in the process of",
+        "answers": ["正在", "在", "正"],
+        "explanation": "Use 在 / 正在 / 正 before the verb to mark an ongoing action."
+      },
+      {
+        "language_point_index": 0,
+        "type": "marker_cloze",
+        "tier": 1,
+        "prompt_zh": "老师 ____ 教我们汉语。",
+        "hint_en": "The teacher is teaching us Chinese.",
+        "answers": ["在", "正在", "正"],
+        "explanation": "The ongoing-action marker sits between the subject and the verb."
+      },
+      {
+        "language_point_index": 0,
+        "type": "slot_cloze",
+        "tier": 2,
+        "prompt_zh": "我 ____ 听音乐（呢）。",
+        "hint_en": "I am listening to music.",
+        "answers": ["在", "正在"],
+        "explanation": "Place the ongoing-action adverbial before the verb phrase 听音乐."
+      },
+      {
+        "language_point_index": 0,
+        "type": "slot_cloze",
+        "tier": 2,
+        "prompt_zh": "A: 你在 ____ ？ B: 我在听音乐。",
+        "hint_en": "What are you doing?",
+        "answers": ["做什么"],
+        "explanation": "In an ongoing-action question the verb phrase 做什么 follows 在."
+      },
+      {
+        "language_point_index": 0,
+        "type": "transform_cloze",
+        "tier": 3,
+        "prompt_zh": "我们 ____ 看电视。",
+        "hint_en": "We are watching TV.",
+        "answers": ["正在", "在", "正"],
+        "explanation": "Confirm the marker stays before the verb, not after the object."
+      },
+      {
+        "language_point_index": 1,
+        "type": "marker_cloze",
+        "tier": 1,
+        "prompt_zh": "她 ____ 唱歌，____ 跳舞。",
+        "hint_en": "sings while dancing",
+        "answers": ["一边", "一边，一边", "一边,一边"],
+        "explanation": "Each 一边 is followed by a different verb for two simultaneous actions."
+      },
+      {
+        "language_point_index": 1,
+        "type": "marker_cloze",
+        "tier": 1,
+        "prompt_zh": "我喜欢 ____ 吃饭，____ 看书。",
+        "hint_en": "I like to read while eating.",
+        "answers": ["一边", "一边，一边", "一边,一边"],
+        "explanation": "The subject precedes 一边……，一边……."
+      },
+      {
+        "language_point_index": 1,
+        "type": "slot_cloze",
+        "tier": 2,
+        "prompt_zh": "他常常 ____ 走路，____ 听音乐。",
+        "hint_en": "He often listens to music while walking.",
+        "answers": ["一边", "一边，一边", "一边,一边"],
+        "explanation": "The two verbs 走路 and 听音乐 occupy the two slots after 一边."
+      },
+      {
+        "language_point_index": 1,
+        "type": "transform_cloze",
+        "tier": 3,
+        "prompt_zh": "她一边 ____ 一边 ____ 。",
+        "hint_en": "She sings and dances at the same time (e.g. 唱歌，跳舞).",
+        "answers": ["唱歌，跳舞", "唱歌,跳舞", "唱歌跳舞"],
+        "explanation": "Fill the two verb slots; do not repeat the same verb after each 一边."
+      }
+    ],
+    "2": [
+      {
+        "language_point_index": 0,
+        "type": "marker_cloze",
+        "tier": 1,
+        "prompt_zh": "3:00 — 三 ____（钟）",
+        "hint_en": "o'clock",
+        "answers": ["点"],
+        "explanation": "Whole hours use 点(钟) after the hour number."
+      },
+      {
+        "language_point_index": 0,
+        "type": "marker_cloze",
+        "tier": 1,
+        "prompt_zh": "12:30 — 十二点 ____",
+        "hint_en": "half",
+        "answers": ["半"],
+        "explanation": "Half past an hour uses 半 after 点."
+      },
+      {
+        "language_point_index": 0,
+        "type": "slot_cloze",
+        "tier": 2,
+        "prompt_zh": "6:15 — 六点 ____",
+        "hint_en": "a quarter",
+        "answers": ["一刻", "十五分", "十五", "十五（分）"],
+        "explanation": "15 minutes can be 一刻 or 十五（分）."
+      },
+      {
+        "language_point_index": 0,
+        "type": "slot_cloze",
+        "tier": 2,
+        "prompt_zh": "9:45 — 九点 ____",
+        "hint_en": "three quarters",
+        "answers": ["三刻"],
+        "explanation": "45 minutes is 三刻."
+      },
+      {
+        "language_point_index": 0,
+        "type": "transform_cloze",
+        "tier": 3,
+        "prompt_zh": "4:25 — 四点 ____",
+        "hint_en": "twenty-five minutes",
+        "answers": ["二十五分", "二十五", "二十五（分）"],
+        "explanation": "Remaining minutes use 分 after the number."
+      },
+      {
+        "language_point_index": 1,
+        "type": "marker_cloze",
+        "tier": 1,
+        "prompt_zh": "____ 八点一刻 (8:15 a.m.)",
+        "hint_en": "morning",
+        "answers": ["早上"],
+        "explanation": "The period of day goes before the clock time."
+      },
+      {
+        "language_point_index": 1,
+        "type": "slot_cloze",
+        "tier": 2,
+        "prompt_zh": "____ 十一点半 (11:30 a.m.)",
+        "hint_en": "noon",
+        "answers": ["中午"],
+        "explanation": "中午 precedes the time expression."
+      },
+      {
+        "language_point_index": 1,
+        "type": "slot_cloze",
+        "tier": 2,
+        "prompt_zh": "____ 三点二十（分） (3:20 p.m.)",
+        "hint_en": "afternoon",
+        "answers": ["下午"],
+        "explanation": "下午 precedes the clock time."
+      },
+      {
+        "language_point_index": 1,
+        "type": "transform_cloze",
+        "tier": 3,
+        "prompt_zh": "____ 六点三刻 (6:45 p.m.)",
+        "hint_en": "evening",
+        "answers": ["晚上"],
+        "explanation": "Reorder: period of day (晚上) + time, never time + 晚上."
+      }
+    ],
+    "3": [
+      {
+        "language_point_index": 0,
+        "type": "marker_cloze",
+        "tier": 1,
+        "prompt_zh": "我 ____ 用一下你的手机吗？",
+        "hint_en": "May I ...?",
+        "answers": ["可以"],
+        "explanation": "可以 marks a request for permission."
+      },
+      {
+        "language_point_index": 0,
+        "type": "marker_cloze",
+        "tier": 1,
+        "prompt_zh": "我 ____ 去。",
+        "hint_en": "I want to go.",
+        "answers": ["想"],
+        "explanation": "想 expresses subjective intention."
+      },
+      {
+        "language_point_index": 0,
+        "type": "slot_cloze",
+        "tier": 2,
+        "prompt_zh": "上课 ____ 不可以打电话？",
+        "hint_en": "Can I make a phone call in class?",
+        "answers": ["可"],
+        "explanation": "The A-not-A form is 可 + 不 + 可以."
+      },
+      {
+        "language_point_index": 0,
+        "type": "slot_cloze",
+        "tier": 2,
+        "prompt_zh": "你 ____ 不想去？",
+        "hint_en": "Do you want to go or not?",
+        "answers": ["想"],
+        "explanation": "The A-not-A form is 想 + 不 + 想."
+      },
+      {
+        "language_point_index": 0,
+        "type": "transform_cloze",
+        "tier": 3,
+        "prompt_zh": "我想去。→ 我 ____ 想去。",
+        "hint_en": "I don't want to go.",
+        "answers": ["不"],
+        "explanation": "Negation places 不 before the modal verb."
+      },
+      {
+        "language_point_index": 1,
+        "type": "marker_cloze",
+        "tier": 1,
+        "prompt_zh": "我可以看 ____ 你的书吗？",
+        "hint_en": "take a look at",
+        "answers": ["一下"],
+        "explanation": "一下 follows the verb to shorten the action and soften the request."
+      },
+      {
+        "language_point_index": 1,
+        "type": "marker_cloze",
+        "tier": 1,
+        "prompt_zh": "请等 ____ 。",
+        "hint_en": "wait a moment",
+        "answers": ["一下"],
+        "explanation": "一下 appears after the verb in polite imperatives."
+      },
+      {
+        "language_point_index": 1,
+        "type": "slot_cloze",
+        "tier": 2,
+        "prompt_zh": "我想用 ____ 你的电脑。",
+        "hint_en": "use your computer for a moment",
+        "answers": ["一下"],
+        "explanation": "一下 sits between the verb 用 and its object."
+      },
+      {
+        "language_point_index": 1,
+        "type": "transform_cloze",
+        "tier": 3,
+        "prompt_zh": "看看你的书。→ 我可以看 ____ 你的书吗？",
+        "hint_en": "soften the request",
+        "answers": ["一下"],
+        "explanation": "V + 一下 makes the request more polite than a bare repeated verb."
+      }
+    ],
+    "4": [
+      {
+        "language_point_index": 0,
+        "type": "marker_cloze",
+        "tier": 1,
+        "prompt_zh": "一 ____ 衣服",
+        "hint_en": "a piece of clothing",
+        "answers": ["件"],
+        "explanation": "件 is used for shirts and articles of clothing."
+      },
+      {
+        "language_point_index": 0,
+        "type": "marker_cloze",
+        "tier": 1,
+        "prompt_zh": "一 ____ 鞋",
+        "hint_en": "a pair of shoes",
+        "answers": ["双"],
+        "explanation": "双 is the measure word for paired items."
+      },
+      {
+        "language_point_index": 0,
+        "type": "slot_cloze",
+        "tier": 2,
+        "prompt_zh": "一 ____ 猫 / 狗",
+        "hint_en": "a cat / dog",
+        "answers": ["只"],
+        "explanation": "只 counts animals."
+      },
+      {
+        "language_point_index": 0,
+        "type": "slot_cloze",
+        "tier": 2,
+        "prompt_zh": "一 ____ 书店 / 饭店",
+        "hint_en": "a bookshop / restaurant",
+        "answers": ["家"],
+        "explanation": "家 counts establishments and businesses."
+      },
+      {
+        "language_point_index": 0,
+        "type": "transform_cloze",
+        "tier": 3,
+        "prompt_zh": "一 ____ 人 / 苹果",
+        "hint_en": "a person / an apple",
+        "answers": ["个"],
+        "explanation": "个 is the general measure word for people and everyday objects."
+      },
+      {
+        "language_point_index": 1,
+        "type": "marker_cloze",
+        "tier": 1,
+        "prompt_zh": "这双鞋有黑 ____ 吗？",
+        "hint_en": "the black one",
+        "answers": ["的"],
+        "explanation": "The 的-structure drops the noun after the adjective."
+      },
+      {
+        "language_point_index": 1,
+        "type": "marker_cloze",
+        "tier": 1,
+        "prompt_zh": "我的手机是苹果 ____ 。",
+        "hint_en": "the Apple one",
+        "answers": ["的"],
+        "explanation": "Pronoun / brand + 的 stands for the omitted noun."
+      },
+      {
+        "language_point_index": 1,
+        "type": "slot_cloze",
+        "tier": 2,
+        "prompt_zh": "这件衣服不是我 ____ ，是他 ____ 。",
+        "hint_en": "mine / his",
+        "answers": ["的", "的，的", "的,的"],
+        "explanation": "Both possessive slots use 的 to omit 衣服."
+      },
+      {
+        "language_point_index": 1,
+        "type": "transform_cloze",
+        "tier": 3,
+        "prompt_zh": "黑的 = 黑的 ____ ；他的 = 他的 ____",
+        "hint_en": "the omitted nouns (e.g. 颜色，衣服)",
+        "answers": ["颜色，衣服", "颜色,衣服", "颜色衣服"],
+        "explanation": "Recover the noun the 的-structure replaces."
+      }
+    ],
+    "5": [
+      {
+        "language_point_index": 0,
+        "type": "marker_cloze",
+        "tier": 1,
+        "prompt_zh": "他星期天要 ____ 女朋友一起吃饭。",
+        "hint_en": "with his girlfriend",
+        "answers": ["跟"],
+        "explanation": "跟 + person forms the prepositional phrase meaning 'with'."
+      },
+      {
+        "language_point_index": 0,
+        "type": "marker_cloze",
+        "tier": 1,
+        "prompt_zh": "我每个星期 ____ 妈妈打电话。",
+        "hint_en": "to my mother",
+        "answers": ["给"],
+        "explanation": "给 + person marks the target of an action."
+      },
+      {
+        "language_point_index": 0,
+        "type": "slot_cloze",
+        "tier": 2,
+        "prompt_zh": "你 ____ 我来。",
+        "hint_en": "Come with me.",
+        "answers": ["跟"],
+        "explanation": "跟 + object precedes the verb 来."
+      },
+      {
+        "language_point_index": 0,
+        "type": "slot_cloze",
+        "tier": 2,
+        "prompt_zh": "我 ____ 朋友一起去图书馆。",
+        "hint_en": "with a friend",
+        "answers": ["跟"],
+        "explanation": "The prepositional phrase goes before the main verb 去."
+      },
+      {
+        "language_point_index": 0,
+        "type": "transform_cloze",
+        "tier": 3,
+        "prompt_zh": "Preposition + object goes ____ the verb (before / after).",
+        "hint_en": "word order",
+        "answers": ["before", "在……前面"],
+        "explanation": "Unlike English, Chinese prepositional phrases precede the verb."
+      },
+      {
+        "language_point_index": 1,
+        "type": "marker_cloze",
+        "tier": 1,
+        "prompt_zh": "我觉得汉字 ____ 难。",
+        "hint_en": "a bit difficult (negative comment)",
+        "answers": ["有点儿"],
+        "explanation": "有点儿 + adjective marks a low, often negative degree."
+      },
+      {
+        "language_point_index": 1,
+        "type": "marker_cloze",
+        "tier": 1,
+        "prompt_zh": "今天的作业 ____ 多。",
+        "hint_en": "a bit much",
+        "answers": ["有点儿"],
+        "explanation": "有点儿 precedes the adjective 多."
+      },
+      {
+        "language_point_index": 1,
+        "type": "slot_cloze",
+        "tier": 2,
+        "prompt_zh": "请慢 ____ ！",
+        "hint_en": "a bit slower",
+        "answers": ["一点儿", "点儿", "（一）点儿"],
+        "explanation": "（一）点儿 follows an adjective in an imperative."
+      },
+      {
+        "language_point_index": 1,
+        "type": "slot_cloze",
+        "tier": 2,
+        "prompt_zh": "我喝 ____ 茶。",
+        "hint_en": "some tea",
+        "answers": ["一点儿", "点儿", "（一）点儿"],
+        "explanation": "（一）点儿 sits after the verb and before the noun."
+      },
+      {
+        "language_point_index": 1,
+        "type": "slot_cloze",
+        "tier": 2,
+        "prompt_zh": "我想买 ____ 苹果。",
+        "hint_en": "some apples",
+        "answers": ["一点儿", "点儿", "（一）点儿"],
+        "explanation": "（一）点儿 expresses quantity of the object."
+      },
+      {
+        "language_point_index": 1,
+        "type": "transform_cloze",
+        "tier": 3,
+        "prompt_zh": "我 ____ 饿。 / 我吃 ____ 东西。",
+        "hint_en": "a bit hungry / some food (e.g. 有点儿，一点儿)",
+        "answers": ["有点儿，一点儿", "有点儿,一点儿", "有点儿一点儿"],
+        "explanation": "有点儿 + Adj (feeling); V + 一点儿 + N (quantity). Do not swap them."
+      }
+    ],
+    "6": [
+      {
+        "language_point_index": 0,
+        "type": "marker_cloze",
+        "tier": 1,
+        "prompt_zh": "你昨天买什么 ____ ？",
+        "hint_en": "particle for a past completed event",
+        "answers": ["了"],
+        "explanation": "When the object has no modifier, 了 goes at the end of the sentence."
+      },
+      {
+        "language_point_index": 0,
+        "type": "marker_cloze",
+        "tier": 1,
+        "prompt_zh": "我买 ____ 一件衬衫和一双鞋。",
+        "hint_en": "completed action with a modified object",
+        "answers": ["了"],
+        "explanation": "With a modified object, 了 goes after the verb and before the object."
+      },
+      {
+        "language_point_index": 0,
+        "type": "slot_cloze",
+        "tier": 2,
+        "prompt_zh": "我去图书馆 ____ 。",
+        "hint_en": "I went to the library.",
+        "answers": ["了"],
+        "explanation": "Unmodified object: sentence-final 了."
+      },
+      {
+        "language_point_index": 0,
+        "type": "slot_cloze",
+        "tier": 2,
+        "prompt_zh": "你买 ____ 什么衣服？",
+        "hint_en": "What clothes did you buy?",
+        "answers": ["了"],
+        "explanation": "Modified/questioned object: post-verb 了."
+      },
+      {
+        "language_point_index": 0,
+        "type": "transform_cloze",
+        "tier": 3,
+        "prompt_zh": "我买衣服 ____ 。 / 我买 ____ 一件衬衫。",
+        "hint_en": "two placements of 了",
+        "answers": ["了", "了，了", "了,了"],
+        "explanation": "V+O+了 (bare object) versus V+了+modifier+O (modified object)."
+      },
+      {
+        "language_point_index": 1,
+        "type": "marker_cloze",
+        "tier": 1,
+        "prompt_zh": "你吃饭 ____ 吗？",
+        "hint_en": "completed-action question",
+        "answers": ["了"],
+        "explanation": "Pattern V(O) + 了 + 吗?"
+      },
+      {
+        "language_point_index": 1,
+        "type": "marker_cloze",
+        "tier": 1,
+        "prompt_zh": "你吃 ____ 吃饭？",
+        "hint_en": "eat or not",
+        "answers": ["没"],
+        "explanation": "Pattern V + 没 + V(O) A-not-A question."
+      },
+      {
+        "language_point_index": 1,
+        "type": "slot_cloze",
+        "tier": 2,
+        "prompt_zh": "你昨天打球 ____ 没有？",
+        "hint_en": "played ball yesterday?",
+        "answers": ["了"],
+        "explanation": "Pattern V(O) + 了 + 没有?"
+      },
+      {
+        "language_point_index": 1,
+        "type": "slot_cloze",
+        "tier": 2,
+        "prompt_zh": "你昨天打 ____ 打球？",
+        "hint_en": "played ball or not",
+        "answers": ["没"],
+        "explanation": "A-not-A: 打 + 没 + 打球."
+      },
+      {
+        "language_point_index": 2,
+        "type": "marker_cloze",
+        "tier": 1,
+        "prompt_zh": "我 ____ 吃（早饭）。",
+        "hint_en": "didn't eat",
+        "answers": ["没"],
+        "explanation": "Negate past actions with 没; do not use 了."
+      },
+      {
+        "language_point_index": 2,
+        "type": "marker_cloze",
+        "tier": 1,
+        "prompt_zh": "我 ____ 买（衣服）。",
+        "hint_en": "didn't buy",
+        "answers": ["没"],
+        "explanation": "没 + verb, no 了 in the negative."
+      },
+      {
+        "language_point_index": 2,
+        "type": "slot_cloze",
+        "tier": 2,
+        "prompt_zh": "我没 ____ （球）。",
+        "hint_en": "didn't play",
+        "answers": ["打"],
+        "explanation": "The main verb follows 没."
+      },
+      {
+        "language_point_index": 2,
+        "type": "transform_cloze",
+        "tier": 3,
+        "prompt_zh": "我昨天买衣服了。→ 我昨天 ____ 买衣服。",
+        "hint_en": "I didn't buy clothes yesterday.",
+        "answers": ["没"],
+        "explanation": "Affirmative 了-sentence becomes 没 + verb; the 了 is dropped."
+      },
+      {
+        "language_point_index": 3,
+        "type": "marker_cloze",
+        "tier": 1,
+        "prompt_zh": "他汉语很 ____ ，英语不好。",
+        "hint_en": "very good",
+        "answers": ["好"],
+        "explanation": "In an S-P predicate sentence, the inner predicate carries the adjective."
+      },
+      {
+        "language_point_index": 3,
+        "type": "slot_cloze",
+        "tier": 2,
+        "prompt_zh": "北京博物馆很 ____ ，广场不多。",
+        "hint_en": "many",
+        "answers": ["多"],
+        "explanation": "The topic 博物馆 is followed by its own subject-predicate."
+      },
+      {
+        "language_point_index": 3,
+        "type": "transform_cloze",
+        "tier": 3,
+        "prompt_zh": "否定词应置于主谓结构中的 ____ 前。",
+        "hint_en": "what the negative precedes",
+        "answers": ["谓语"],
+        "explanation": "In S-P predicate negation, 不/没 precede the inner predicate."
+      }
+    ],
+    "7": [
+      {
+        "language_point_index": 0,
+        "type": "marker_cloze",
+        "tier": 1,
+        "prompt_zh": "你今天（是）几点来学校 ____ ？",
+        "hint_en": "particle of emphasis",
+        "answers": ["的"],
+        "explanation": "Pattern 是 + time + V + 的."
+      },
+      {
+        "language_point_index": 0,
+        "type": "marker_cloze",
+        "tier": 1,
+        "prompt_zh": "这张照片（是）在哪儿拍 ____ ？",
+        "hint_en": "particle of emphasis",
+        "answers": ["的"],
+        "explanation": "Pattern 是 + location + V + 的."
+      },
+      {
+        "language_point_index": 0,
+        "type": "slot_cloze",
+        "tier": 2,
+        "prompt_zh": "你今天（是）怎么来学校 ____ ？",
+        "hint_en": "by what manner",
+        "answers": ["的"],
+        "explanation": "Pattern 是 + manner + V + 的."
+      },
+      {
+        "language_point_index": 0,
+        "type": "slot_cloze",
+        "tier": 2,
+        "prompt_zh": "这件事（是）谁告诉你 ____ ？",
+        "hint_en": "by whom",
+        "answers": ["的"],
+        "explanation": "Pattern 是 + doer + V + 的."
+      },
+      {
+        "language_point_index": 0,
+        "type": "slot_cloze",
+        "tier": 2,
+        "prompt_zh": "（是）走路来学校 ____ 。",
+        "hint_en": "emphasized manner of coming",
+        "answers": ["的"],
+        "explanation": "The closing 的 marks the emphasized past event."
+      },
+      {
+        "language_point_index": 0,
+        "type": "transform_cloze",
+        "tier": 3,
+        "prompt_zh": "我 ____ 是一个人来的，是跟我哥哥一起来的。",
+        "hint_en": "not alone",
+        "answers": ["不"],
+        "explanation": "Negative form 不是 …… 的; here 是 cannot be omitted."
+      },
+      {
+        "language_point_index": 0,
+        "type": "transform_cloze",
+        "tier": 3,
+        "prompt_zh": "是 + time / location / manner / doer + V + ____",
+        "hint_en": "final particle",
+        "answers": ["的"],
+        "explanation": "Recall the four slots that can follow 是 before the verb."
+      }
+    ],
+    "8": [
+      {
+        "language_point_index": 0,
+        "type": "marker_cloze",
+        "tier": 1,
+        "prompt_zh": "我 ____ 唱中文歌。",
+        "hint_en": "can (learned skill)",
+        "answers": ["会"],
+        "explanation": "会 + verb states a skill acquired through learning."
+      },
+      {
+        "language_point_index": 0,
+        "type": "marker_cloze",
+        "tier": 1,
+        "prompt_zh": "他 ____ 会说汉语。",
+        "hint_en": "cannot",
+        "answers": ["不"],
+        "explanation": "Negation: 不会 + V."
+      },
+      {
+        "language_point_index": 0,
+        "type": "slot_cloze",
+        "tier": 2,
+        "prompt_zh": "美京还会说 ____ 儿英语和汉语。",
+        "hint_en": "a little",
+        "answers": ["一点"],
+        "explanation": "A low proficiency level inserts 一点儿 between verb and object."
+      },
+      {
+        "language_point_index": 0,
+        "type": "slot_cloze",
+        "tier": 2,
+        "prompt_zh": "田中不会 ____ 饭。",
+        "hint_en": "to cook",
+        "answers": ["做"],
+        "explanation": "The verb follows 不会."
+      },
+      {
+        "language_point_index": 0,
+        "type": "transform_cloze",
+        "tier": 3,
+        "prompt_zh": "我 ____ 唱歌（技能）/ 我 ____ 用一下你的手机（许可）。",
+        "hint_en": "skill vs. permission (e.g. 会，可以)",
+        "answers": ["会，可以", "会,可以", "会可以"],
+        "explanation": "会 = learned skill; 可以 = permission. Do not swap them."
+      },
+      {
+        "language_point_index": 1,
+        "type": "marker_cloze",
+        "tier": 1,
+        "prompt_zh": "____ 英语以外，我还会汉语。",
+        "hint_en": "besides",
+        "answers": ["除了"],
+        "explanation": "除了 introduces the first excluded/included item."
+      },
+      {
+        "language_point_index": 1,
+        "type": "marker_cloze",
+        "tier": 1,
+        "prompt_zh": "除了英语 ____ ，我还会汉语。",
+        "hint_en": "apart from",
+        "answers": ["以外"],
+        "explanation": "……以外 closes the first item."
+      },
+      {
+        "language_point_index": 1,
+        "type": "slot_cloze",
+        "tier": 2,
+        "prompt_zh": "除了汉语 ____ ，我还会一点儿英语。",
+        "hint_en": "apart from",
+        "answers": ["以外"],
+        "explanation": "The second item appears after 还."
+      },
+      {
+        "language_point_index": 1,
+        "type": "transform_cloze",
+        "tier": 3,
+        "prompt_zh": "除了…… ____ ，……还……",
+        "hint_en": "fixed frame",
+        "answers": ["以外"],
+        "explanation": "Complete the fixed pattern 除了……以外，……还……."
+      }
+    ],
+    "9": [
+      {
+        "language_point_index": 0,
+        "type": "marker_cloze",
+        "tier": 1,
+        "prompt_zh": "我吃 ____ 中国菜，很好吃。",
+        "hint_en": "past experience particle",
+        "answers": ["过"],
+        "explanation": "V + 过 + (O) marks a past experience."
+      },
+      {
+        "language_point_index": 0,
+        "type": "marker_cloze",
+        "tier": 1,
+        "prompt_zh": "我 ____ 吃过中国菜。",
+        "hint_en": "haven't eaten",
+        "answers": ["没"],
+        "explanation": "Negative experience: 没 + V + 过."
+      },
+      {
+        "language_point_index": 0,
+        "type": "slot_cloze",
+        "tier": 2,
+        "prompt_zh": "你吃 ____ 吃过中国菜？",
+        "hint_en": "A-not-A experience question",
+        "answers": ["没"],
+        "explanation": "Pattern V + 没 + V + 过 + (O)."
+      },
+      {
+        "language_point_index": 0,
+        "type": "slot_cloze",
+        "tier": 2,
+        "prompt_zh": "我还没 ____ 听过中国歌。",
+        "hint_en": "still haven't heard",
+        "answers": ["过"],
+        "explanation": "还没 + V + 过 expresses a still-missing experience."
+      },
+      {
+        "language_point_index": 0,
+        "type": "transform_cloze",
+        "tier": 3,
+        "prompt_zh": "我吃过中国菜。→ 我 ____ 吃过中国菜。",
+        "hint_en": "I haven't eaten Chinese food.",
+        "answers": ["没"],
+        "explanation": "Convert affirmative experience to 没 + V + 过."
+      },
+      {
+        "language_point_index": 0,
+        "type": "transform_cloze",
+        "tier": 3,
+        "prompt_zh": "还没 + V + ____ + (O)",
+        "hint_en": "experience particle",
+        "answers": ["过"],
+        "explanation": "Recall the particle kept in the 还没 negative frame."
+      },
+      {
+        "language_point_index": 0,
+        "type": "transform_cloze",
+        "tier": 3,
+        "prompt_zh": "你 ____ 没 ____ 过中国菜？",
+        "hint_en": "eat or not",
+        "answers": ["吃", "吃，吃", "吃,吃"],
+        "explanation": "A-not-A repeats the verb on both sides of 没: 吃没吃过."
+      }
+    ]
+  }
+}

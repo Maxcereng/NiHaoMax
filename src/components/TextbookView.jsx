@@ -1,0 +1,247 @@
+import { useMemo, useState } from 'react';
+import { Volume2, CheckCircle2, XCircle, BookOpen, PenTool } from 'lucide-react';
+import { speakMandarin } from '../utils/speechAndTones';
+
+export default function TextbookView({ textbookData, exercisesData, charLookup = {} }) {
+  const lessons = textbookData?.textbook_expressway_2?.lessons || [];
+  const [selectedLessonNum, setSelectedLessonNum] = useState(1);
+  // 'vocab' | 'grammar'
+  const [windowMode, setWindowMode] = useState('vocab');
+  // 'all' | 'dictation'
+  const [vocabTab, setVocabTab] = useState('all');
+
+  // Exercise state keyed by `${lessonNum}-${lpIdx}-${exIdx}`
+  const [inputs, setInputs] = useState({});
+  const [checked, setChecked] = useState({});
+
+  const currentLesson = useMemo(
+    () => lessons.find((l) => l.lesson_number === selectedLessonNum) || lessons[0],
+    [lessons, selectedLessonNum]
+  );
+
+  const lessonExercises = exercisesData?.lessons?.[String(selectedLessonNum)] || [];
+
+  const getMetaBadge = (wordObj) => {
+    const firstChar = wordObj.characters?.[0] || wordObj.hanzi?.[0];
+    const ref = charLookup[wordObj.hanzi] || charLookup[firstChar];
+    if (!ref) return null;
+    return {
+      rank: ref.rank || null,
+      hsk: ref.hsk_level || null,
+    };
+  };
+
+  const handleCheck = (key, validAnswers) => {
+    const userVal = (inputs[key] || '').trim().replace(/\s+/g, '');
+    const isCorrect = validAnswers.some(
+      (ans) => ans.trim().replace(/\s+/g, '') === userVal
+    );
+    setChecked((prev) => ({ ...prev, [key]: isCorrect }));
+  };
+
+  if (!currentLesson) {
+    return <div className="empty-state">No textbook data loaded.</div>;
+  }
+
+  const vocabList =
+    vocabTab === 'all'
+      ? currentLesson.new_words || []
+      : currentLesson.dictation_characters || [];
+
+  return (
+    <div className="textbook-shell">
+      {/* Lesson Selector Bar */}
+      <div className="sub-tabs" style={{ marginBottom: '0.9rem' }}>
+        {lessons.map((l) => (
+          <button
+            key={l.lesson_number}
+            className={selectedLessonNum === l.lesson_number ? 'pill-active' : 'pill'}
+            onClick={() => setSelectedLessonNum(l.lesson_number)}
+          >
+            L{l.lesson_number}
+          </button>
+        ))}
+      </div>
+
+      {/* Main Window Switch: Vocabulary vs Language Points & Exercises */}
+      <div className="tab-group" style={{ marginBottom: '1rem' }}>
+        <button
+          className={windowMode === 'vocab' ? 'tab-active' : 'tab'}
+          onClick={() => setWindowMode('vocab')}
+        >
+          <BookOpen size={15} /> Vocabulary
+        </button>
+        <button
+          className={windowMode === 'grammar' ? 'tab-active' : 'tab'}
+          onClick={() => setWindowMode('grammar')}
+        >
+          <PenTool size={15} /> Language Points & Exercises
+        </button>
+      </div>
+
+      {/* Lesson Title (when present in textbook JSON) */}
+      {(currentLesson.title_zh || currentLesson.title_en) && (
+        <div className="card-panel" style={{ marginBottom: '1rem', padding: '0.9rem 1.2rem' }}>
+          <h2 style={{ margin: 0 }}>{currentLesson.title_zh}</h2>
+          {currentLesson.title_en && (
+            <p style={{ margin: '0.2rem 0 0', color: 'var(--muted)' }}>{currentLesson.title_en}</p>
+          )}
+        </div>
+      )}
+
+      {windowMode === 'vocab' ? (
+        <div className="card-panel">
+          <div className="sub-tabs" style={{ marginBottom: '1rem' }}>
+            <button
+              className={vocabTab === 'all' ? 'pill-active' : 'pill'}
+              onClick={() => setVocabTab('all')}
+            >
+              All Vocabs ({currentLesson.new_words?.length || 0})
+            </button>
+            <button
+              className={vocabTab === 'dictation' ? 'pill-active' : 'pill'}
+              onClick={() => setVocabTab('dictation')}
+            >
+              Dictations ({currentLesson.dictation_characters?.length || 0})
+            </button>
+          </div>
+
+          {vocabList.length === 0 ? (
+            <div className="empty-state">
+              No dictation characters recorded for Lesson {currentLesson.lesson_number}.
+            </div>
+          ) : (
+            <div className="examples-grid">
+              {vocabList.map((item, idx) => {
+                const badge = getMetaBadge(item);
+                return (
+                  <div key={`${item.hanzi}-${idx}`} className="example-card">
+                    <div className="example-top">
+                      <div>
+                        <span className="example-word" style={{ fontSize: '1.25rem' }}>
+                          {item.hanzi}
+                        </span>
+                        <span className="example-pinyin" style={{ marginLeft: '0.5rem' }}>
+                          {item.pinyin}
+                        </span>
+                      </div>
+                      <button
+                        className="btn-audio-mini"
+                        onClick={() => speakMandarin(item.hanzi.replace(/[….]/g, ''), 0.9)}
+                        title="Listen"
+                      >
+                        <Volume2 size={14} />
+                      </button>
+                    </div>
+                    <div className="example-meaning" style={{ marginTop: '0.3rem' }}>
+                      {item.pos && (
+                        <span className="meta-tag" style={{ marginRight: '0.4rem' }}>
+                          {item.pos}
+                        </span>
+                      )}
+                      {item.meaning}
+                    </div>
+                    {badge && (badge.rank || badge.hsk) && (
+                      <div style={{ marginTop: '0.4rem', display: 'flex', gap: '0.35rem' }}>
+                        {badge.rank && <span className="meta-tag">Freq #{badge.rank}</span>}
+                        {badge.hsk && <span className="meta-tag">HSK {badge.hsk}</span>}
+                      </div>
+                    )}
+                  </div>
+                );
+              })}
+            </div>
+          )}
+        </div>
+      ) : (
+        <div style={{ display: 'flex', flexDirection: 'column', gap: '1.2rem' }}>
+          {(currentLesson.language_points || []).map((lp, lpIdx) => {
+            const lpDrills = lessonExercises.filter(
+              (ex) => ex.language_point_index === lpIdx
+            );
+            return (
+              <div key={lpIdx} className="card-panel">
+                <h3 style={{ marginTop: 0 }}>{lp.title}</h3>
+                <p>
+                  <span className="meta-tag">Pattern</span> <strong>{lp.pattern}</strong>
+                </p>
+                <p style={{ color: 'var(--muted)', lineHeight: 1.5 }}>{lp.explanation}</p>
+
+                <div className="examples-grid" style={{ marginTop: '0.75rem' }}>
+                  {(lp.examples || []).map((ex, i) => (
+                    <div key={i} className="example-card">
+                      <div className="example-top">
+                        <div>
+                          <span className="example-word">{ex.zh}</span>
+                          <div className="example-pinyin">{ex.pinyin}</div>
+                        </div>
+                        <button
+                          className="btn-audio-mini"
+                          onClick={() => speakMandarin(ex.zh, 0.9)}
+                        >
+                          <Volume2 size={14} />
+                        </button>
+                      </div>
+                      <div className="example-meaning">{ex.en}</div>
+                    </div>
+                  ))}
+                </div>
+
+                {lpDrills.length > 0 && (
+                  <div style={{ marginTop: '1.1rem', paddingTop: '0.9rem', borderTop: '1px dashed var(--border)' }}>
+                    <h4 style={{ margin: '0 0 0.65rem' }}>Fill-in-the-Blank Drills</h4>
+                    {lpDrills.map((drill, dIdx) => {
+                      const key = `${selectedLessonNum}-${lpIdx}-${dIdx}`;
+                      const result = checked[key];
+                      return (
+                        <div key={key} className="example-card" style={{ marginBottom: '0.6rem' }}>
+                          <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: '0.35rem' }}>
+                            <span className="meta-tag">Tier {drill.tier} · {drill.type}</span>
+                          </div>
+                          <div style={{ fontSize: '1.05rem', marginBottom: '0.25rem' }}>{drill.prompt_zh}</div>
+                          <div style={{ fontSize: '0.85rem', color: 'var(--muted)', marginBottom: '0.45rem' }}>
+                            Cue: {drill.hint_en}
+                          </div>
+                          <div style={{ display: 'flex', gap: '0.5rem', flexWrap: 'wrap' }}>
+                            <input
+                              type="text"
+                              placeholder="Type Chinese answer..."
+                              value={inputs[key] || ''}
+                              onChange={(e) => setInputs((p) => ({ ...p, [key]: e.target.value }))}
+                              style={{ padding: '0.35rem 0.6rem', borderRadius: '6px', border: '1px solid var(--border)', background: 'transparent', color: 'inherit' }}
+                            />
+                            <button
+                              className="pill-active"
+                              onClick={() => handleCheck(key, drill.answers)}
+                            >
+                              Check
+                            </button>
+                          </div>
+                          {result !== undefined && (
+                            <div style={{ marginTop: '0.45rem', fontSize: '0.9rem', display: 'flex', alignItems: 'center', gap: '0.35rem' }}>
+                              {result ? (
+                                <CheckCircle2 size={15} color="#22c55e" />
+                              ) : (
+                                <XCircle size={15} color="#ef4444" />
+                              )}
+                              <span>
+                                {result
+                                  ? `Correct! `
+                                  : `Answer: ${drill.answers[0]}. `}
+                                {drill.explanation}
+                              </span>
+                            </div>
+                          )}
+                        </div>
+                      );
+                    })}
+                  </div>
+                )}
+              </div>
+            );
+          })}
+        </div>
+      )}
+    </div>
+  );
+}

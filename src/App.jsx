@@ -2,6 +2,7 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import StrokeCanvas from './components/StrokeCanvas';
 import WordCardView from './components/WordCardView';
 import QuizGame from './components/QuizGame';
+import TextbookView from './components/TextbookView';
 import {
   speakMandarin,
   analyzeToneSandhi,
@@ -56,6 +57,8 @@ function getTodayKey() {
 export default function App() {
   const [db, setDb] = useState(null);
   const [wordDb, setWordDb] = useState(null);
+  const [textbook2, setTextbook2] = useState(null);
+  const [exercises2, setExercises2] = useState(null);
 
   // Navigation & Filter States
   const [deckCategory, setDeckCategory] = useState('freq');
@@ -144,10 +147,14 @@ export default function App() {
     Promise.all([
       fetch('./data/nihaomax_db.json').then((r) => r.json()),
       fetch('./data/words_cards.json').then((r) => r.json()),
+      fetch('./data/textbook_expressway_2.json').then((r) => r.json()).catch(() => null),
+      fetch('./data/exercises_expressway_2.json').then((r) => r.json()).catch(() => null),
     ])
-      .then(([charData, wordsData]) => {
+      .then(([charData, wordsData, tb2Data, ex2Data]) => {
         setDb(charData);
         setWordDb(wordsData);
+        setTextbook2(tb2Data);
+        setExercises2(ex2Data);
       })
       .catch((err) => console.error('Failed to load offline databases:', err));
   }, []);
@@ -191,7 +198,7 @@ export default function App() {
   };
 
   const orderedDeck = useMemo(() => {
-    if (!db || !wordDb) return [];
+    if (!db || !wordDb || deckCategory === 'expressway2') return [];
     let list = [];
 
     if (deckCategory === 'words') {
@@ -370,51 +377,59 @@ export default function App() {
             >
               HSK 3.0 (1–3)
             </button>
-          </div>
-
-          <div className="mode-controls">
             <button
-              className={!isRandomOrder ? 'pill-active' : 'pill'}
-              onClick={() => { setIsRandomOrder(false); setCurrentIndex(0); }}
+              className={deckCategory === 'expressway2' ? 'tab-active' : 'tab'}
+              onClick={() => { setDeckCategory('expressway2'); setCurrentIndex(0); }}
             >
-              <ListOrdered size={14} /> Normal Order
-            </button>
-            <button
-              className={isRandomOrder ? 'pill-active' : 'pill'}
-              onClick={() => {
-                setIsRandomOrder(true);
-                setShuffleSeed((s) => s + 1);
-                setCurrentIndex(0);
-              }}
-            >
-              <Shuffle size={14} /> Random Order
-            </button>
-
-            <span className="divider">|</span>
-
-            <button
-              className={autoAdvance ? 'pill-active' : 'pill'}
-              onClick={() => setAutoAdvance((v) => !v)}
-              title="Automatically jump to the next character after finishing stroke practice"
-            >
-              <FastForward size={13} /> Auto-Next: {autoAdvance ? 'ON' : 'OFF'}
-            </button>
-
-            <span className="divider">|</span>
-
-            <button
-              className={studyMode === 'cards' ? 'pill-active' : 'pill'}
-              onClick={() => setStudyMode('cards')}
-            >
-              Flashcards
-            </button>
-            <button
-              className={studyMode === 'game' ? 'pill-active' : 'pill'}
-              onClick={() => setStudyMode('game')}
-            >
-              <Gamepad2 size={14} /> Guess Game
+              Expressway 2
             </button>
           </div>
+
+          {deckCategory !== 'expressway2' && (
+            <div className="mode-controls">
+              <button
+                className={!isRandomOrder ? 'pill-active' : 'pill'}
+                onClick={() => { setIsRandomOrder(false); setCurrentIndex(0); }}
+              >
+                <ListOrdered size={14} /> Normal Order
+              </button>
+              <button
+                className={isRandomOrder ? 'pill-active' : 'pill'}
+                onClick={() => {
+                  setIsRandomOrder(true);
+                  setShuffleSeed((s) => s + 1);
+                  setCurrentIndex(0);
+                }}
+              >
+                <Shuffle size={14} /> Random Order
+              </button>
+
+              <span className="divider">|</span>
+
+              <button
+                className={autoAdvance ? 'pill-active' : 'pill'}
+                onClick={() => setAutoAdvance((v) => !v)}
+                title="Automatically jump to the next character after finishing stroke practice"
+              >
+                <FastForward size={13} /> Auto-Next: {autoAdvance ? 'ON' : 'OFF'}
+              </button>
+
+              <span className="divider">|</span>
+
+              <button
+                className={studyMode === 'cards' ? 'pill-active' : 'pill'}
+                onClick={() => setStudyMode('cards')}
+              >
+                Flashcards
+              </button>
+              <button
+                className={studyMode === 'game' ? 'pill-active' : 'pill'}
+                onClick={() => setStudyMode('game')}
+              >
+                <Gamepad2 size={14} /> Guess Game
+              </button>
+            </div>
+          )}
         </div>
 
         {deckCategory === 'freq' && (
@@ -498,7 +513,13 @@ export default function App() {
         )}
       </section>
 
-      {studyMode === 'game' ? (
+      {deckCategory === 'expressway2' ? (
+        <TextbookView
+          textbookData={textbook2}
+          exercisesData={exercises2}
+          charLookup={charLookup}
+        />
+      ) : studyMode === 'game' ? (
         <QuizGame
           deck={activeDeck}
           isWordDeck={deckCategory === 'words'}

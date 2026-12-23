@@ -1,0 +1,614 @@
+{
+  "textbook_expressway_to_chinese_2": {
+    "metadata": {
+      "title": "Expressway to Chinese 2",
+      "edition": "2nd Edition",
+      "total_lessons": 9,
+      "notes": [
+        "Lesson titles for Lessons 1, 2, 3, 4, 5 and 9 were not visible in the provided photos; title_zh and title_en are null for those lessons.",
+        "An additional photographed section (p.117-118: 做客, 敲门, 欢迎, 爱人, 女儿, 儿子, 出去, 孩子, 麻烦, 别, 客气, 饭, 辛苦, 麻婆豆腐, 辣, 怕, 糖醋鱼, 酸, 甜) appears to be a lesson beyond the stated 1-9 target and was not assigned a lesson number.",
+        "Part of speech was left blank in the textbook for some items; those pos fields are null rather than invented.",
+        "English example translations are taken from the textbook where printed; otherwise they are derived from the printed word glosses.",
+        "No dictation words were provided for Lessons 8 and 9 (per user note); their dictation_characters arrays are empty.",
+        "The HSK entry keeps its Latin letters as shown in the textbook."
+      ]
+    },
+    "lessons": [
+      {
+        "lesson_number": 1,
+        "title_zh": null,
+        "title_en": null,
+        "new_words": [
+          {"hanzi": "在", "pinyin": "zài", "pos": "Adv", "meaning": "in the process of", "characters": ["在"]},
+          {"hanzi": "正在", "pinyin": "zhèngzài", "pos": "Adv", "meaning": "in the process of", "characters": ["正", "在"]},
+          {"hanzi": "正", "pinyin": "zhèng", "pos": "Adv", "meaning": "in the process of", "characters": ["正"]},
+          {"hanzi": "听", "pinyin": "tīng", "pos": "V", "meaning": "to listen to", "characters": ["听"]},
+          {"hanzi": "音乐", "pinyin": "yīnyuè", "pos": "N", "meaning": "music", "characters": ["音", "乐"]},
+          {"hanzi": "好听", "pinyin": "hǎotīng", "pos": "A", "meaning": "pleasant to hear", "characters": ["好", "听"]},
+          {"hanzi": "一边……,一边……", "pinyin": "yìbiān…, yìbiān…", "pos": "Adv", "meaning": "...while... (indicating two actions taking place simultaneously)", "characters": ["一", "边", "一", "边"]},
+          {"hanzi": "唱歌", "pinyin": "chàng gē", "pos": "VP", "meaning": "to sing (a song)", "characters": ["唱", "歌"]},
+          {"hanzi": "唱", "pinyin": "chàng", "pos": "V", "meaning": "to sing", "characters": ["唱"]},
+          {"hanzi": "歌", "pinyin": "gē", "pos": "N", "meaning": "song", "characters": ["歌"]},
+          {"hanzi": "只", "pinyin": "zhǐ", "pos": "Adv", "meaning": "only", "characters": ["只"]},
+          {"hanzi": "常常", "pinyin": "chángcháng", "pos": "Adv", "meaning": "often", "characters": ["常", "常"]},
+          {"hanzi": "常", "pinyin": "cháng", "pos": "Adv", "meaning": "often", "characters": ["常"]},
+          {"hanzi": "行", "pinyin": "xíng", "pos": "V", "meaning": "to be OK", "characters": ["行"]},
+          {"hanzi": "下次", "pinyin": "xià cì", "pos": null, "meaning": "next time", "characters": ["下", "次"]},
+          {"hanzi": "次", "pinyin": "cì", "pos": "M", "meaning": "time", "characters": ["次"]},
+          {"hanzi": "平时", "pinyin": "píngshí", "pos": "N", "meaning": "normal days", "characters": ["平", "时"]},
+          {"hanzi": "打球", "pinyin": "dǎ qiú", "pos": "VP", "meaning": "to play ball", "characters": ["打", "球"]},
+          {"hanzi": "打", "pinyin": "dǎ", "pos": "V", "meaning": "to play", "characters": ["打"]},
+          {"hanzi": "球", "pinyin": "qiú", "pos": "N", "meaning": "ball", "characters": ["球"]},
+          {"hanzi": "电视", "pinyin": "diànshì", "pos": "N", "meaning": "TV", "characters": ["电", "视"]},
+          {"hanzi": "跳舞", "pinyin": "tiào wǔ", "pos": "VO", "meaning": "to dance", "characters": ["跳", "舞"]},
+          {"hanzi": "跳", "pinyin": "tiào", "pos": "V", "meaning": "to jump, to dance", "characters": ["跳"]},
+          {"hanzi": "舞", "pinyin": "wǔ", "pos": "N", "meaning": "dance", "characters": ["舞"]},
+          {"hanzi": "街舞", "pinyin": "jiēwǔ", "pos": "N", "meaning": "hip-hop dance", "characters": ["街", "舞"]},
+          {"hanzi": "别人", "pinyin": "biérén", "pos": "Pron", "meaning": "others, someone else", "characters": ["别", "人"]},
+          {"hanzi": "篮球", "pinyin": "lánqiú", "pos": "N", "meaning": "basketball", "characters": ["篮", "球"]},
+          {"hanzi": "周末", "pinyin": "zhōumò", "pos": "N", "meaning": "weekend", "characters": ["周", "末"]},
+          {"hanzi": "一起", "pinyin": "yìqǐ", "pos": "Adv", "meaning": "together", "characters": ["一", "起"]},
+          {"hanzi": "下个", "pinyin": "xià gè", "pos": null, "meaning": "next", "characters": ["下", "个"]}
+        ],
+        "dictation_characters": [
+          {"hanzi": "听", "pinyin": "tīng", "meaning": "to listen to"},
+          {"hanzi": "音乐", "pinyin": "yīnyuè", "meaning": "music"},
+          {"hanzi": "一边……一边……", "pinyin": "yìbiān… yìbiān…", "meaning": "...while..."},
+          {"hanzi": "唱歌", "pinyin": "chàng gē", "meaning": "to sing (a song)"},
+          {"hanzi": "只", "pinyin": "zhǐ", "meaning": "only"},
+          {"hanzi": "电视", "pinyin": "diànshì", "meaning": "TV"},
+          {"hanzi": "跳舞", "pinyin": "tiào wǔ", "meaning": "to dance"},
+          {"hanzi": "别人", "pinyin": "biérén", "meaning": "others, someone else"},
+          {"hanzi": "篮球", "pinyin": "lánqiú", "meaning": "basketball"},
+          {"hanzi": "周末", "pinyin": "zhōumò", "meaning": "weekend"},
+          {"hanzi": "一起", "pinyin": "yìqǐ", "meaning": "together"}
+        ],
+        "language_points": [
+          {
+            "title": "动作正在进行 / Action in progress",
+            "pattern": "在 / 正在 / 正……(呢) + V",
+            "explanation": "副词“在……(呢)”“正在……(呢)”“正……(呢)”用于动词前，表示正在进行的动作。The adverb “在……(呢)”“正在……(呢)”“正……(呢)” is used before a verb to indicate an ongoing action.",
+            "examples": [
+              {"zh": "你在做什么？", "pinyin": "Nǐ zài zuò shénme?", "en": "What are you doing?"},
+              {"zh": "我在听音乐（呢）。", "pinyin": "Wǒ zài tīng yīnyuè (ne).", "en": "I'm listening to music."},
+              {"zh": "他正在喝咖啡。", "pinyin": "Tā zhèngzài hē kāfēi.", "en": "He is drinking coffee."},
+              {"zh": "老师在教我们汉语。", "pinyin": "Lǎoshī zài jiāo wǒmen Hànyǔ.", "en": "The teacher is teaching us Chinese."}
+            ]
+          },
+          {
+            "title": "一边……,一边…… / ...while...",
+            "pattern": "S + 一边……, 一边……",
+            "explanation": "用来表示两个或以上的动作同时进行。主语在前，“一边”后分别接不同的动词。“一边……，一边……” is used to indicate that two or more actions are going on at the same time. With the subject before “一边……，一边……”, each “一边” is followed by a different verb.",
+            "examples": [
+              {"zh": "她一边唱歌，一边跳舞。", "pinyin": "Tā yìbiān chàng gē, yìbiān tiào wǔ.", "en": "She sings while dancing."},
+              {"zh": "我喜欢一边吃饭，一边看书。", "pinyin": "Wǒ xǐhuan yìbiān chī fàn, yìbiān kàn shū.", "en": "I like to read while eating."},
+              {"zh": "他常常一边走路，一边听音乐。", "pinyin": "Tā chángcháng yìbiān zǒu lù, yìbiān tīng yīnyuè.", "en": "He often listens to music while walking."}
+            ]
+          }
+        ]
+      },
+      {
+        "lesson_number": 2,
+        "title_zh": null,
+        "title_en": null,
+        "new_words": [
+          {"hanzi": "现在", "pinyin": "xiànzài", "pos": "N", "meaning": "now", "characters": ["现", "在"]},
+          {"hanzi": "点（钟）", "pinyin": "diǎn (zhōng)", "pos": "M", "meaning": "o'clock", "characters": ["点", "钟"]},
+          {"hanzi": "半", "pinyin": "bàn", "pos": "Nu", "meaning": "half", "characters": ["半"]},
+          {"hanzi": "刻", "pinyin": "kè", "pos": "M", "meaning": "quarter (of an hour)", "characters": ["刻"]},
+          {"hanzi": "分", "pinyin": "fēn", "pos": "M", "meaning": "minute", "characters": ["分"]},
+          {"hanzi": "上课", "pinyin": "shàng kè", "pos": "VO", "meaning": "to attend class", "characters": ["上", "课"]},
+          {"hanzi": "课", "pinyin": "kè", "pos": "N", "meaning": "class, lesson", "characters": ["课"]},
+          {"hanzi": "下课", "pinyin": "xià kè", "pos": "VO", "meaning": "to finish class", "characters": ["下", "课"]},
+          {"hanzi": "中午", "pinyin": "zhōngwǔ", "pos": "N", "meaning": "noon", "characters": ["中", "午"]},
+          {"hanzi": "或者", "pinyin": "huòzhě", "pos": "Conj", "meaning": "or (in a statement)", "characters": ["或", "者"]},
+          {"hanzi": "学校", "pinyin": "xuéxiào", "pos": "N", "meaning": "school", "characters": ["学", "校"]},
+          {"hanzi": "门口", "pinyin": "ménkǒu", "pos": "N", "meaning": "gate, entrance", "characters": ["门", "口"]},
+          {"hanzi": "起床", "pinyin": "qǐ chuáng", "pos": "VO", "meaning": "to get up", "characters": ["起", "床"]},
+          {"hanzi": "有时候", "pinyin": "yǒushíhou", "pos": null, "meaning": "sometimes", "characters": ["有", "时", "候"]},
+          {"hanzi": "有时", "pinyin": "yǒushí", "pos": "Adv", "meaning": "sometimes", "characters": ["有", "时"]},
+          {"hanzi": "左右", "pinyin": "zuǒyòu", "pos": "N", "meaning": "around, approximately", "characters": ["左", "右"]},
+          {"hanzi": "每天", "pinyin": "měi tiān", "pos": null, "meaning": "every day", "characters": ["每", "天"]},
+          {"hanzi": "这么", "pinyin": "zhème", "pos": "Pron", "meaning": "so, like this", "characters": ["这", "么"]},
+          {"hanzi": "早", "pinyin": "zǎo", "pos": "A", "meaning": "early", "characters": ["早"]},
+          {"hanzi": "睡觉", "pinyin": "shuì jiào", "pos": "VO", "meaning": "to sleep", "characters": ["睡", "觉"]},
+          {"hanzi": "睡", "pinyin": "shuì", "pos": "V", "meaning": "to sleep", "characters": ["睡"]},
+          {"hanzi": "因为", "pinyin": "yīnwèi", "pos": "Conj", "meaning": "because", "characters": ["因", "为"]},
+          {"hanzi": "晚", "pinyin": "wǎn", "pos": "A", "meaning": "late", "characters": ["晚"]}
+        ],
+        "dictation_characters": [
+          {"hanzi": "刻", "pinyin": "kè", "meaning": "quarter (of an hour)"},
+          {"hanzi": "上课", "pinyin": "shàng kè", "meaning": "to attend class"},
+          {"hanzi": "或者", "pinyin": "huòzhě", "meaning": "or (in a statement)"},
+          {"hanzi": "门口", "pinyin": "ménkǒu", "meaning": "gate, entrance"},
+          {"hanzi": "起床", "pinyin": "qǐ chuáng", "meaning": "to get up"},
+          {"hanzi": "有时候", "pinyin": "yǒushíhou", "meaning": "sometimes"},
+          {"hanzi": "左右", "pinyin": "zuǒyòu", "meaning": "around, approximately"},
+          {"hanzi": "每天", "pinyin": "měi tiān", "meaning": "every day"},
+          {"hanzi": "早", "pinyin": "zǎo", "meaning": "early"},
+          {"hanzi": "因为", "pinyin": "yīnwèi", "meaning": "because"}
+        ],
+        "language_points": [
+          {
+            "title": "具体时间表达 / The expression of specific time: 点(钟)、半、刻、分",
+            "pattern": "点(钟) / 半 / 刻 / 分",
+            "explanation": "表达具体时间的词主要有“点(钟)、半、刻、分”，汉语中表达时间的顺序基本与英语相同，由点到分。The common words used to indicate a specific time in Chinese are “点(钟)”, “半”, “刻”, and “分”. The order of time expressions is basically the same as that in English, ranging from “点” to “分”.",
+            "examples": [
+              {"zh": "三点（钟）", "pinyin": "sān diǎn (zhōng)", "en": "3:00 o'clock"},
+              {"zh": "十点（钟）", "pinyin": "shí diǎn (zhōng)", "en": "10:00 o'clock"},
+              {"zh": "十二点半 / 十二点三十（分）", "pinyin": "shí'èr diǎn bàn / shí'èr diǎn sānshí (fēn)", "en": "12:30"},
+              {"zh": "五点半 / 五点三十（分）", "pinyin": "wǔ diǎn bàn / wǔ diǎn sānshí (fēn)", "en": "5:30"},
+              {"zh": "六点一刻 / 六点十五（分）", "pinyin": "liù diǎn yí kè / liù diǎn shíwǔ (fēn)", "en": "6:15"},
+              {"zh": "九点三刻", "pinyin": "jiǔ diǎn sān kè", "en": "9:45"},
+              {"zh": "八点十分", "pinyin": "bā diǎn shí fēn", "en": "8:10"},
+              {"zh": "十一点零五（分）", "pinyin": "shíyī diǎn líng wǔ (fēn)", "en": "11:05"},
+              {"zh": "四点二十五（分）", "pinyin": "sì diǎn èrshíwǔ (fēn)", "en": "4:25"}
+            ]
+          },
+          {
+            "title": "时间表达顺序 / The order of time expressions",
+            "pattern": "period of day + clock time",
+            "explanation": "The period of day (morning/noon/afternoon/evening) precedes the clock time in the Chinese expression.",
+            "examples": [
+              {"zh": "早上八点一刻", "pinyin": "zǎoshang bā diǎn yí kè", "en": "8:15 a.m."},
+              {"zh": "中午十一点半", "pinyin": "zhōngwǔ shíyī diǎn bàn", "en": "11:30 a.m."},
+              {"zh": "下午三点二十（分）", "pinyin": "xiàwǔ sān diǎn èrshí (fēn)", "en": "3:20 p.m."},
+              {"zh": "晚上六点三刻", "pinyin": "wǎnshang liù diǎn sān kè", "en": "6:45 p.m."}
+            ]
+          }
+        ]
+      },
+      {
+        "lesson_number": 3,
+        "title_zh": null,
+        "title_en": null,
+        "new_words": [
+          {"hanzi": "可以", "pinyin": "kěyǐ", "pos": "V", "meaning": "may, can", "characters": ["可", "以"]},
+          {"hanzi": "给", "pinyin": "gěi", "pos": "Prep", "meaning": "to, for", "characters": ["给"]},
+          {"hanzi": "打电话", "pinyin": "dǎ diànhuà", "pos": "VP", "meaning": "to call (someone)", "characters": ["打", "电", "话"]},
+          {"hanzi": "电话", "pinyin": "diànhuà", "pos": "N", "meaning": "telephone", "characters": ["电", "话"]},
+          {"hanzi": "可是", "pinyin": "kěshì", "pos": "Conj", "meaning": "but", "characters": ["可", "是"]},
+          {"hanzi": "号码", "pinyin": "hàomǎ", "pos": "N", "meaning": "number", "characters": ["号", "码"]},
+          {"hanzi": "号", "pinyin": "hào", "pos": "N", "meaning": "number", "characters": ["号"]},
+          {"hanzi": "手机", "pinyin": "shǒujī", "pos": "N", "meaning": "mobile phone", "characters": ["手", "机"]},
+          {"hanzi": "等", "pinyin": "děng", "pos": "V", "meaning": "to wait", "characters": ["等"]},
+          {"hanzi": "一下", "pinyin": "yíxià", "pos": "Q", "meaning": "a short while, a bit", "characters": ["一", "下"]},
+          {"hanzi": "支", "pinyin": "zhī", "pos": "M", "meaning": "a measure word for pens, cigarettes, etc.", "characters": ["支"]},
+          {"hanzi": "笔", "pinyin": "bǐ", "pos": "N", "meaning": "pen", "characters": ["笔"]},
+          {"hanzi": "写", "pinyin": "xiě", "pos": "V", "meaning": "to write", "characters": ["写"]},
+          {"hanzi": "慢", "pinyin": "màn", "pos": "A", "meaning": "slow", "characters": ["慢"]},
+          {"hanzi": "说", "pinyin": "shuō", "pos": "V", "meaning": "to speak, to say", "characters": ["说"]},
+          {"hanzi": "遍", "pinyin": "biàn", "pos": "M", "meaning": "(a measure word for actions) time", "characters": ["遍"]},
+          {"hanzi": "用", "pinyin": "yòng", "pos": "V", "meaning": "to use", "characters": ["用"]},
+          {"hanzi": "电脑", "pinyin": "diànnǎo", "pos": "N", "meaning": "computer", "characters": ["电", "脑"]},
+          {"hanzi": "对了", "pinyin": "duìle", "pos": "V", "meaning": "by the way", "characters": ["对", "了"]},
+          {"hanzi": "借", "pinyin": "jiè", "pos": "V", "meaning": "to borrow, to lend", "characters": ["借"]},
+          {"hanzi": "电", "pinyin": "diàn", "pos": "N", "meaning": "electricity", "characters": ["电"]},
+          {"hanzi": "没问题", "pinyin": "méi wèntí", "pos": null, "meaning": "No problem.", "characters": ["没", "问", "题"]},
+          {"hanzi": "找", "pinyin": "zhǎo", "pos": "V", "meaning": "to look for", "characters": ["找"]}
+        ],
+        "dictation_characters": [
+          {"hanzi": "可以", "pinyin": "kěyǐ", "meaning": "may, can"},
+          {"hanzi": "给", "pinyin": "gěi", "meaning": "to, for"},
+          {"hanzi": "打电话", "pinyin": "dǎ diànhuà", "meaning": "to call (someone)"},
+          {"hanzi": "可是", "pinyin": "kěshì", "meaning": "but"},
+          {"hanzi": "号码", "pinyin": "hàomǎ", "meaning": "number"},
+          {"hanzi": "手机", "pinyin": "shǒujī", "meaning": "mobile phone"},
+          {"hanzi": "等", "pinyin": "děng", "meaning": "to wait"},
+          {"hanzi": "一下", "pinyin": "yíxià", "meaning": "a short while, a bit"},
+          {"hanzi": "遍", "pinyin": "biàn", "meaning": "(a measure word for actions) time"},
+          {"hanzi": "用", "pinyin": "yòng", "meaning": "to use"},
+          {"hanzi": "借", "pinyin": "jiè", "meaning": "to borrow, to lend"},
+          {"hanzi": "没问题", "pinyin": "méi wèntí", "meaning": "No problem."},
+          {"hanzi": "找", "pinyin": "zhǎo", "meaning": "to look for"}
+        ],
+        "language_points": [
+          {
+            "title": "能愿动词：可以、想 / The modal verbs: 可以, 想",
+            "pattern": "S + modal verb + V",
+            "explanation": "置于动词前表示可能、需要或者意愿、准许意义的词被称为能愿动词，如“可以、想”。“可以”表示请求允许做某件事；“想”表达某人的主观意愿或希望做某件事，否定形式一般是在能愿动词前加“不”。A modal verb precedes a verb to indicate possibility, necessity, intention, or permission. “可以” often expresses objective conditions that permit or forbid someone to do something; “想” expresses one's subjective intention or hope. The negative form usually has a “不” before the modal verb.",
+            "examples": [
+              {"zh": "我可以用一下你的手机吗？", "pinyin": "Wǒ kěyǐ yòng yíxià nǐ de shǒujī ma?", "en": "May I use your phone for a moment?"},
+              {"zh": "可以。", "pinyin": "Kěyǐ.", "en": "Sure."},
+              {"zh": "上课可不可以打电话？", "pinyin": "Shàng kè kě bù kěyǐ dǎ diànhuà?", "en": "Can I make a phone call in class?"},
+              {"zh": "不可以！", "pinyin": "Bù kěyǐ!", "en": "No, you can't!"},
+              {"zh": "你想不想去？", "pinyin": "Nǐ xiǎng bù xiǎng qù?", "en": "Do you want to go?"},
+              {"zh": "我不想去。", "pinyin": "Wǒ bù xiǎng qù.", "en": "I don't want to go."}
+            ]
+          },
+          {
+            "title": "数量词：一下 / The quantifier: 一下",
+            "pattern": "V + 一下",
+            "explanation": "“一下”置于动词后，表示动作持续时间短暂，常在问句中或祈使句中出现，使问题或请求的语气更柔和轻松、更礼貌。“一下” is used after a verb to indicate an action lasting for a short time. It softens the tone in a question or an imperative sentence to make it more polite.",
+            "examples": [
+              {"zh": "我可以看一下你的书吗？", "pinyin": "Wǒ kěyǐ kàn yíxià nǐ de shū ma?", "en": "May I take a look at your book?"},
+              {"zh": "请等一下。", "pinyin": "Qǐng děng yíxià.", "en": "Please wait a moment."},
+              {"zh": "我想用一下你的电脑。", "pinyin": "Wǒ xiǎng yòng yíxià nǐ de diànnǎo.", "en": "I'd like to use your computer for a moment."}
+            ]
+          }
+        ]
+      },
+      {
+        "lesson_number": 4,
+        "title_zh": null,
+        "title_en": null,
+        "new_words": [
+          {"hanzi": "买", "pinyin": "mǎi", "pos": "V", "meaning": "to buy", "characters": ["买"]},
+          {"hanzi": "衣服", "pinyin": "yīfu", "pos": "N", "meaning": "clothes", "characters": ["衣", "服"]},
+          {"hanzi": "件", "pinyin": "jiàn", "pos": "M", "meaning": "(a measure word for particular items) piece", "characters": ["件"]},
+          {"hanzi": "衬衫", "pinyin": "chènshān", "pos": "N", "meaning": "shirt", "characters": ["衬", "衫"]},
+          {"hanzi": "色", "pinyin": "sè", "pos": "N", "meaning": "color", "characters": ["色"]},
+          {"hanzi": "颜色", "pinyin": "yánsè", "pos": "N", "meaning": "color", "characters": ["颜", "色"]},
+          {"hanzi": "黑", "pinyin": "hēi", "pos": "A", "meaning": "black", "characters": ["黑"]},
+          {"hanzi": "蓝", "pinyin": "lán", "pos": "A", "meaning": "blue", "characters": ["蓝"]},
+          {"hanzi": "红", "pinyin": "hóng", "pos": "A", "meaning": "red", "characters": ["红"]},
+          {"hanzi": "试", "pinyin": "shì", "pos": "V", "meaning": "to try", "characters": ["试"]},
+          {"hanzi": "穿", "pinyin": "chuān", "pos": "V", "meaning": "to wear", "characters": ["穿"]},
+          {"hanzi": "号", "pinyin": "hào", "pos": "N", "meaning": "size", "characters": ["号"]},
+          {"hanzi": "觉得", "pinyin": "juéde", "pos": "V", "meaning": "to think, to feel", "characters": ["觉", "得"]},
+          {"hanzi": "合适", "pinyin": "héshì", "pos": "A", "meaning": "suitable", "characters": ["合", "适"]},
+          {"hanzi": "不太", "pinyin": "bú tài", "pos": null, "meaning": "not very", "characters": ["不", "太"]},
+          {"hanzi": "双", "pinyin": "shuāng", "pos": "M", "meaning": "pair", "characters": ["双"]},
+          {"hanzi": "鞋", "pinyin": "xié", "pos": "N", "meaning": "shoe(s)", "characters": ["鞋"]},
+          {"hanzi": "贵", "pinyin": "guì", "pos": "A", "meaning": "expensive", "characters": ["贵"]},
+          {"hanzi": "大小", "pinyin": "dàxiǎo", "pos": "N", "meaning": "size", "characters": ["大", "小"]},
+          {"hanzi": "不错", "pinyin": "búcuò", "pos": "A", "meaning": "not bad, good", "characters": ["不", "错"]}
+        ],
+        "dictation_characters": [
+          {"hanzi": "衣服", "pinyin": "yīfu", "meaning": "clothes"},
+          {"hanzi": "件", "pinyin": "jiàn", "meaning": "(a measure word for particular items) piece"},
+          {"hanzi": "衬衫", "pinyin": "chènshān", "meaning": "shirt"},
+          {"hanzi": "颜色", "pinyin": "yánsè", "meaning": "color"},
+          {"hanzi": "觉得", "pinyin": "juéde", "meaning": "to think, to feel"},
+          {"hanzi": "合适", "pinyin": "héshì", "meaning": "suitable"},
+          {"hanzi": "双", "pinyin": "shuāng", "meaning": "pair"},
+          {"hanzi": "鞋", "pinyin": "xié", "meaning": "shoe(s)"},
+          {"hanzi": "贵", "pinyin": "guì", "meaning": "expensive"},
+          {"hanzi": "不错", "pinyin": "búcuò", "meaning": "not bad, good"}
+        ],
+        "language_points": [
+          {
+            "title": "量词小结 / Summary of measure words",
+            "pattern": "numeral + measure word + noun",
+            "explanation": "汉语中表达一定数量的名词之前一般都有量词，位于数词和名词之间。不同特点的名词搭配不同的量词，具有某些相似特点的名词搭配同样的量词。In Chinese, a measure word is usually used between a numeral and a noun to indicate a certain number or amount. Nouns with different characteristics match different measure words, and nouns with some similar characteristics collocate with the same measure words.",
+            "examples": [
+              {"zh": "一个人 / 苹果", "pinyin": "yí gè rén / píngguǒ", "en": "a person / an apple"},
+              {"zh": "一只猫 / 狗", "pinyin": "yì zhī māo / gǒu", "en": "a cat / dog"},
+              {"zh": "一件衣服 / 衬衫", "pinyin": "yí jiàn yīfu / chènshān", "en": "a piece of clothing / a shirt"},
+              {"zh": "一双鞋", "pinyin": "yì shuāng xié", "en": "a pair of shoes"},
+              {"zh": "一家书店 / 饭店", "pinyin": "yì jiā shūdiàn / fàndiàn", "en": "a bookshop / a restaurant"}
+            ]
+          },
+          {
+            "title": "“的”字结构 / The 的-structure",
+            "pattern": "noun / personal pronoun / adjective + 的",
+            "explanation": "名词、人称代词、形容词后面加助词“的”，可以构成“的”字结构，省略名词，相当于一个名词。Nouns, personal pronouns and adjectives can be followed by the particle “的” to form a 的-structure and act as a noun on its own, without any noun following it.",
+            "examples": [
+              {"zh": "这双鞋有黑的吗？（黑的 = 黑的颜色）", "pinyin": "Zhè shuāng xié yǒu hēi de ma?", "en": "Do these shoes come in black? (black one = black color)"},
+              {"zh": "我的手机是苹果的。（苹果的 = 苹果手机）", "pinyin": "Wǒ de shǒujī shì Píngguǒ de.", "en": "My phone is an Apple one. (Apple one = Apple phone)"},
+              {"zh": "这件衣服不是我的，是他的。（他的 = 他的衣服）", "pinyin": "Zhè jiàn yīfu bú shì wǒ de, shì tā de.", "en": "This piece of clothing isn't mine, it's his. (his = his clothing)"}
+            ]
+          }
+        ]
+      },
+      {
+        "lesson_number": 5,
+        "title_zh": null,
+        "title_en": null,
+        "new_words": [
+          {"hanzi": "喂", "pinyin": "wèi", "pos": "Int", "meaning": "hello (on the phone)", "characters": ["喂"]},
+          {"hanzi": "位", "pinyin": "wèi", "pos": "M", "meaning": "a measure word for people", "characters": ["位"]},
+          {"hanzi": "忙", "pinyin": "máng", "pos": "A", "meaning": "busy", "characters": ["忙"]},
+          {"hanzi": "有点儿", "pinyin": "yǒudiǎnr", "pos": "Adv", "meaning": "a bit", "characters": ["有", "点", "儿"]},
+          {"hanzi": "考试", "pinyin": "kǎoshì", "pos": "V", "meaning": "to take an exam; exam", "characters": ["考", "试"]},
+          {"hanzi": "HSK", "pinyin": "HSK", "pos": "PN", "meaning": "Chinese Proficiency Test", "characters": ["HSK"]},
+          {"hanzi": "帮", "pinyin": "bāng", "pos": "V", "meaning": "to help", "characters": ["帮"]},
+          {"hanzi": "准备", "pinyin": "zhǔnbèi", "pos": "V", "meaning": "to prepare", "characters": ["准", "备"]},
+          {"hanzi": "时候", "pinyin": "shíhou", "pos": "N", "meaning": "time, moment", "characters": ["时", "候"]},
+          {"hanzi": "跟", "pinyin": "gēn", "pos": "Prep", "meaning": "with (sb.)", "characters": ["跟"]},
+          {"hanzi": "上午", "pinyin": "shàngwǔ", "pos": "N", "meaning": "morning", "characters": ["上", "午"]},
+          {"hanzi": "下午", "pinyin": "xiàwǔ", "pos": "N", "meaning": "afternoon", "characters": ["下", "午"]},
+          {"hanzi": "参加", "pinyin": "cānjiā", "pos": "V", "meaning": "to attend, to participate in", "characters": ["参", "加"]},
+          {"hanzi": "比赛", "pinyin": "bǐsài", "pos": "N", "meaning": "match, game", "characters": ["比", "赛"]},
+          {"hanzi": "图书馆", "pinyin": "túshūguǎn", "pos": "N", "meaning": "library", "characters": ["图", "书", "馆"]},
+          {"hanzi": "难", "pinyin": "nán", "pos": "A", "meaning": "difficult", "characters": ["难"]},
+          {"hanzi": "昨天", "pinyin": "zuótiān", "pos": "N", "meaning": "yesterday", "characters": ["昨", "天"]},
+          {"hanzi": "东西", "pinyin": "dōngxi", "pos": "N", "meaning": "stuff, thing", "characters": ["东", "西"]},
+          {"hanzi": "旅行", "pinyin": "lǚxíng", "pos": "V", "meaning": "to travel", "characters": ["旅", "行"]},
+          {"hanzi": "不好意思", "pinyin": "bù hǎoyìsi", "pos": null, "meaning": "(to be) sorry, to feel embarrassed", "characters": ["不", "好", "意", "思"]}
+        ],
+        "dictation_characters": [
+          {"hanzi": "忙", "pinyin": "máng", "meaning": "busy"},
+          {"hanzi": "考试", "pinyin": "kǎoshì", "meaning": "to take an exam; exam"},
+          {"hanzi": "准备", "pinyin": "zhǔnbèi", "meaning": "to prepare"},
+          {"hanzi": "跟", "pinyin": "gēn", "meaning": "with (sb.)"},
+          {"hanzi": "参加", "pinyin": "cānjiā", "meaning": "to attend, to participate in"},
+          {"hanzi": "比赛", "pinyin": "bǐsài", "meaning": "match, game"},
+          {"hanzi": "图书馆", "pinyin": "túshūguǎn", "meaning": "library"},
+          {"hanzi": "难", "pinyin": "nán", "meaning": "difficult"},
+          {"hanzi": "东西", "pinyin": "dōngxi", "meaning": "stuff, thing"},
+          {"hanzi": "旅行", "pinyin": "lǚxíng", "meaning": "to travel"}
+        ],
+        "language_points": [
+          {
+            "title": "介词短语 / Prepositional phrases",
+            "pattern": "Prep (跟 / 给) + object + V",
+            "explanation": "介词“跟、给”与它的宾语组成介词结构放在动词前面，表示主语实现动作或行为的方式或对象。The preposition “跟” or “给” is usually followed by its object, forming a prepositional phrase which precedes the verb in a sentence, indicating the manner or target of the subject's action or behavior.",
+            "examples": [
+              {"zh": "他星期天要跟女朋友一起吃饭。", "pinyin": "Tā xīngqītiān yào gēn nǚpéngyou yìqǐ chī fàn.", "en": "He wants to eat out with his girlfriend on Sunday."},
+              {"zh": "我每个星期给妈妈打电话。", "pinyin": "Wǒ měi gè xīngqī gěi māma dǎ diànhuà.", "en": "I call my mother every week."},
+              {"zh": "你跟我来。", "pinyin": "Nǐ gēn wǒ lái.", "en": "Come with me."}
+            ]
+          },
+          {
+            "title": "“有点儿” 与 “（一）点儿” / “有点儿” and “(一)点儿”",
+            "pattern": "有点儿 + adjective / psychological verb; (一)点儿 after adjective or between verb and noun",
+            "explanation": "“有点儿”后跟形容词或心理动词（如想、觉得），表示程度较低，常用来表示消极的感受或评价。“（一）点儿”有两种用法：(1) 置于形容词后，表示祈使语气；(2) 常表示宾语的数量或动作的程度，置于动词后、名词前。“有点儿” is followed by certain adjectives or psychological verbs to indicate a low degree, often used for negative feelings or comments. “(一)点儿” is used after an adjective to indicate an imperative tone, or after a verb and before a noun to indicate the quantity of the object or the degree of the action.",
+            "examples": [
+              {"zh": "我觉得汉字有点儿难。", "pinyin": "Wǒ juéde Hànzì yǒudiǎnr nán.", "en": "I find Chinese characters a bit difficult."},
+              {"zh": "今天的作业有点儿多。", "pinyin": "Jīntiān de zuòyè yǒudiǎnr duō.", "en": "Today's homework is a bit much."},
+              {"zh": "我没吃早饭，现在有点儿饿。", "pinyin": "Wǒ méi chī zǎofàn, xiànzài yǒudiǎnr è.", "en": "I didn't eat breakfast; I'm a bit hungry now."},
+              {"zh": "你快（一）点儿！", "pinyin": "Nǐ kuài (yī) diǎnr!", "en": "Hurry up a bit!"},
+              {"zh": "请慢（一）点儿！", "pinyin": "Qǐng màn (yī) diǎnr!", "en": "Please slow down a bit!"},
+              {"zh": "便宜（一）点儿吧！", "pinyin": "Piányi (yī) diǎnr ba!", "en": "Make it a bit cheaper, please!"},
+              {"zh": "我喝（一）点儿茶。", "pinyin": "Wǒ hē yì diǎnr chá.", "en": "I drink some tea."},
+              {"zh": "我吃（一）点儿东西。", "pinyin": "Wǒ chī yì diǎnr dōngxi.", "en": "I eat something."},
+              {"zh": "我想买（一）点儿苹果。", "pinyin": "Wǒ xiǎng mǎi yì diǎnr píngguǒ.", "en": "I'd like to buy some apples."}
+            ]
+          }
+        ]
+      },
+      {
+        "lesson_number": 6,
+        "title_zh": "上个周末你做什么了？",
+        "title_en": "What did you do last weekend?",
+        "new_words": [
+          {"hanzi": "上个", "pinyin": "shàng gè", "pos": null, "meaning": "last", "characters": ["上", "个"]},
+          {"hanzi": "了", "pinyin": "le", "pos": "Pt", "meaning": "indicating a completed action", "characters": ["了"]},
+          {"hanzi": "一些", "pinyin": "yīxiē", "pos": "Q", "meaning": "some", "characters": ["一", "些"]},
+          {"hanzi": "参观", "pinyin": "cānguān", "pos": "V", "meaning": "to visit (a place)", "characters": ["参", "观"]},
+          {"hanzi": "博物馆", "pinyin": "bówùguǎn", "pos": "N", "meaning": "museum", "characters": ["博", "物", "馆"]},
+          {"hanzi": "公园", "pinyin": "gōngyuán", "pos": "N", "meaning": "park", "characters": ["公", "园"]},
+          {"hanzi": "非常", "pinyin": "fēicháng", "pos": "Adv", "meaning": "very, very much", "characters": ["非", "常"]},
+          {"hanzi": "门票", "pinyin": "ménpiào", "pos": "N", "meaning": "(admission) ticket", "characters": ["门", "票"]},
+          {"hanzi": "票", "pinyin": "piào", "pos": "N", "meaning": "ticket", "characters": ["票"]},
+          {"hanzi": "累", "pinyin": "lèi", "pos": "A", "meaning": "tired", "characters": ["累"]},
+          {"hanzi": "看上去", "pinyin": "kàn shàngqù", "pos": "VP", "meaning": "to appear, to seem", "characters": ["看", "上", "去"]},
+          {"hanzi": "好玩儿", "pinyin": "hǎowánr", "pos": "A", "meaning": "fun, interesting", "characters": ["好", "玩", "儿"]},
+          {"hanzi": "风景", "pinyin": "fēngjǐng", "pos": "N", "meaning": "scenery", "characters": ["风", "景"]},
+          {"hanzi": "美", "pinyin": "měi", "pos": "A", "meaning": "beautiful", "characters": ["美"]},
+          {"hanzi": "空气", "pinyin": "kōngqì", "pos": "N", "meaning": "air", "characters": ["空", "气"]},
+          {"hanzi": "拍", "pinyin": "pāi", "pos": "V", "meaning": "to take (photos, videos, etc.)", "characters": ["拍"]},
+          {"hanzi": "里", "pinyin": "li", "pos": "N", "meaning": "in, inside", "characters": ["里"]},
+          {"hanzi": "本", "pinyin": "běn", "pos": "M", "meaning": "a measure word for books", "characters": ["本"]},
+          {"hanzi": "真", "pinyin": "zhēn", "pos": "Adv", "meaning": "really", "characters": ["真"]},
+          {"hanzi": "爱", "pinyin": "ài", "pos": "V", "meaning": "to like, to love", "characters": ["爱"]}
+        ],
+        "dictation_characters": [
+          {"hanzi": "一些", "pinyin": "yīxiē", "meaning": "some"},
+          {"hanzi": "参观", "pinyin": "cānguān", "meaning": "to visit (a place)"},
+          {"hanzi": "非常", "pinyin": "fēicháng", "meaning": "very, very much"},
+          {"hanzi": "门票", "pinyin": "ménpiào", "meaning": "(admission) ticket"},
+          {"hanzi": "看上去", "pinyin": "kàn shàngqù", "meaning": "to appear, to seem"},
+          {"hanzi": "好玩儿", "pinyin": "hǎowánr", "meaning": "fun, interesting"},
+          {"hanzi": "拍", "pinyin": "pāi", "meaning": "to take (photos, videos, etc.)"},
+          {"hanzi": "本", "pinyin": "běn", "meaning": "a measure word for books"},
+          {"hanzi": "真", "pinyin": "zhēn", "meaning": "really"},
+          {"hanzi": "爱", "pinyin": "ài", "meaning": "to like, to love"}
+        ],
+        "language_points": [
+          {
+            "title": "“了”表完成 / “了” indicating completion",
+            "pattern": "V + O + 了; V + 了 + O (with a modifier)",
+            "explanation": "(1) “了”置于句末，表示介绍过去发生或完成的事件，宾语无特定修饰词。(2) 若动词后跟有具体修饰词的宾语，“了”需置于动词后宾语前，表示动作已经完成或实现。(1) “了” is used at the end of a sentence to indicate the occurrence or completion of a past event, with the object having no specific modifiers. (2) If the verb is followed by an object with a specific modifier, “了” is put after the verb and before the object to indicate the action is finished.",
+            "examples": [
+              {"zh": "你昨天买什么了？", "pinyin": "Nǐ zuótiān mǎi shénme le?", "en": "What did you buy yesterday?"},
+              {"zh": "我买衣服了。", "pinyin": "Wǒ mǎi yīfu le.", "en": "I bought clothes."},
+              {"zh": "你周末去哪儿了？", "pinyin": "Nǐ zhōumò qù nǎr le?", "en": "Where did you go last weekend?"},
+              {"zh": "我去图书馆了。", "pinyin": "Wǒ qù túshūguǎn le.", "en": "I went to the library."},
+              {"zh": "你买了什么衣服？", "pinyin": "Nǐ mǎile shénme yīfu?", "en": "What clothes did you buy?"},
+              {"zh": "我买了一件衬衫和一双鞋。", "pinyin": "Wǒ mǎile yí jiàn chènshān hé yì shuāng xié.", "en": "I bought a shirt and a pair of shoes."},
+              {"zh": "你看了什么电影？", "pinyin": "Nǐ kànle shénme diànyǐng?", "en": "What movie did you watch?"},
+              {"zh": "我看了一个中国电影。", "pinyin": "Wǒ kànle yí gè Zhōngguó diànyǐng.", "en": "I watched a Chinese movie."}
+            ]
+          },
+          {
+            "title": "问句形式（过去事件） / Interrogative forms for a past event",
+            "pattern": "(1) V(O) + 了 吗? (2) V(O) + 了 没有? (3) V + 没 + V(O)?",
+            "explanation": "针对过去发生或完成事件的提问有三种方式。There are three ways to ask about a past event.",
+            "examples": [
+              {"zh": "你吃饭了吗？", "pinyin": "Nǐ chī fàn le ma?", "en": "Did you eat?"},
+              {"zh": "你昨天打球了吗？", "pinyin": "Nǐ zuótiān dǎ qiú le ma?", "en": "Did you play ball yesterday?"},
+              {"zh": "你吃饭了没有？", "pinyin": "Nǐ chī fàn le méiyǒu?", "en": "Did you eat or not?"},
+              {"zh": "你昨天打球了没有？", "pinyin": "Nǐ zuótiān dǎ qiú le méiyǒu?", "en": "Did you play ball yesterday?"},
+              {"zh": "你吃没吃饭？", "pinyin": "Nǐ chī méi chī fàn?", "en": "Did you eat?"},
+              {"zh": "你昨天打没打球？", "pinyin": "Nǐ zuótiān dǎ méi dǎ qiú?", "en": "Did you play ball yesterday?"}
+            ]
+          },
+          {
+            "title": "否定形式 / Negative with 没",
+            "pattern": "没 + V(+O) (no 了)",
+            "explanation": "否定过去事件或动作用“没”，后面不加“了”，因为动作没有发生。“没” is used to negate the occurrence of an event or action; “了” is not used since the action didn't happen.",
+            "examples": [
+              {"zh": "你今天吃早饭了吗？", "pinyin": "Nǐ jīntiān chī zǎofàn le ma?", "en": "Did you eat breakfast today?"},
+              {"zh": "我没吃（早饭）。", "pinyin": "Wǒ méi chī (zǎofàn).", "en": "I didn't eat (breakfast)."},
+              {"zh": "你昨天打球了没有？", "pinyin": "Nǐ zuótiān dǎ qiú le méiyǒu?", "en": "Did you play ball yesterday?"},
+              {"zh": "我没打（球）。", "pinyin": "Wǒ méi dǎ (qiú).", "en": "I didn't (play ball)."},
+              {"zh": "你上个星期买没买衣服？", "pinyin": "Nǐ shàng gè xīngqī mǎi méi mǎi yīfu?", "en": "Did you buy clothes last week?"},
+              {"zh": "我没买（衣服）。", "pinyin": "Wǒ méi mǎi (yīfu).", "en": "I didn't buy (clothes)."}
+            ]
+          },
+          {
+            "title": "主谓谓语句 / The S-P predicate sentence",
+            "pattern": "topic + [subject + predicate]",
+            "explanation": "谓语是主谓结构的句子叫主谓谓语句，主语也可看作句子的话题。口头表达时，话题后可稍微停顿。否定时，否定词应置于主谓结构中的谓语前。The S-P predicate sentence has a subject-predicate structure as its predicate; the subject can also be considered the topic. In oral expression a slight pause can be made after the topic; in negation the negative word precedes the predicate of the subject-predicate structure.",
+            "examples": [
+              {"zh": "北京博物馆很多，广场不多。", "pinyin": "Běijīng bówùguǎn hěn duō, guǎngchǎng bù duō.", "en": "Beijing has many museums but not many squares."},
+              {"zh": "那个博物馆东西很多，人不多。", "pinyin": "Nàge bówùguǎn dōngxi hěn duō, rén bù duō.", "en": "That museum has many things but not many people."},
+              {"zh": "他汉语很好，英语不好。", "pinyin": "Tā Hànyǔ hěn hǎo, Yīngyǔ bù hǎo.", "en": "His Chinese is very good; his English is not."}
+            ]
+          }
+        ]
+      },
+      {
+        "lesson_number": 7,
+        "title_zh": "你是跟谁一起去的？",
+        "title_en": "Whom did you go with?",
+        "new_words": [
+          {"hanzi": "听说", "pinyin": "tīngshuō", "pos": "V", "meaning": "to hear of", "characters": ["听", "说"]},
+          {"hanzi": "玩儿", "pinyin": "wánr", "pos": "V", "meaning": "to hang out", "characters": ["玩", "儿"]},
+          {"hanzi": "告诉", "pinyin": "gàosu", "pos": "V", "meaning": "to tell", "characters": ["告", "诉"]},
+          {"hanzi": "微信", "pinyin": "wēixìn", "pos": "N", "meaning": "WeChat", "characters": ["微", "信"]},
+          {"hanzi": "忘", "pinyin": "wàng", "pos": "V", "meaning": "to forget", "characters": ["忘"]},
+          {"hanzi": "哈哈", "pinyin": "hāhā", "pos": "Ono", "meaning": "hah", "characters": ["哈", "哈"]},
+          {"hanzi": "当然", "pinyin": "dāngrán", "pos": "Adv", "meaning": "of course", "characters": ["当", "然"]},
+          {"hanzi": "有意思", "pinyin": "yǒu yìsi", "pos": null, "meaning": "interesting", "characters": ["有", "意", "思"]},
+          {"hanzi": "骑", "pinyin": "qí", "pos": "V", "meaning": "to ride", "characters": ["骑"]},
+          {"hanzi": "自行车", "pinyin": "zìxíngchē", "pos": "N", "meaning": "bicycle", "characters": ["自", "行", "车"]},
+          {"hanzi": "多长", "pinyin": "duō cháng", "pos": null, "meaning": "how long", "characters": ["多", "长"]},
+          {"hanzi": "时间", "pinyin": "shíjiān", "pos": "N", "meaning": "time", "characters": ["时", "间"]},
+          {"hanzi": "小时", "pinyin": "xiǎoshí", "pos": "N", "meaning": "hour", "characters": ["小", "时"]},
+          {"hanzi": "行", "pinyin": "xíng", "pos": "A", "meaning": "capable", "characters": ["行"]},
+          {"hanzi": "张", "pinyin": "zhāng", "pos": "M", "meaning": "(a measure word for flat things such as paper, etc.) piece", "characters": ["张"]},
+          {"hanzi": "好看", "pinyin": "hǎokàn", "pos": "A", "meaning": "beautiful", "characters": ["好", "看"]},
+          {"hanzi": "自己", "pinyin": "zìjǐ", "pos": "Pron", "meaning": "oneself", "characters": ["自", "己"]},
+          {"hanzi": "最近", "pinyin": "zuìjìn", "pos": "N", "meaning": "recently", "characters": ["最", "近"]},
+          {"hanzi": "去年", "pinyin": "qùnián", "pos": "N", "meaning": "last year", "characters": ["去", "年"]},
+          {"hanzi": "年", "pinyin": "nián", "pos": "N", "meaning": "year", "characters": ["年"]},
+          {"hanzi": "法国", "pinyin": "Fǎguó", "pos": "PN", "meaning": "France", "characters": ["法", "国"]},
+          {"hanzi": "对", "pinyin": "duì", "pos": "A", "meaning": "right, correct", "characters": ["对"]}
+        ],
+        "dictation_characters": [
+          {"hanzi": "听说", "pinyin": "tīngshuō", "meaning": "to hear of"},
+          {"hanzi": "告诉", "pinyin": "gàosu", "meaning": "to tell"},
+          {"hanzi": "忘", "pinyin": "wàng", "meaning": "to forget"},
+          {"hanzi": "当然", "pinyin": "dāngrán", "meaning": "of course"},
+          {"hanzi": "有意思", "pinyin": "yǒu yìsi", "meaning": "interesting"},
+          {"hanzi": "自行车", "pinyin": "zìxíngchē", "meaning": "bicycle"},
+          {"hanzi": "时间", "pinyin": "shíjiān", "meaning": "time"},
+          {"hanzi": "小时", "pinyin": "xiǎoshí", "meaning": "hour"},
+          {"hanzi": "自己", "pinyin": "zìjǐ", "meaning": "oneself"},
+          {"hanzi": "最近", "pinyin": "zuìjìn", "meaning": "recently"}
+        ],
+        "language_points": [
+          {
+            "title": "“是……的”句 / The “是……的” sentence",
+            "pattern": "是 + time / location / manner / doer + V + 的; negative: 不是 + …… + V + 的",
+            "explanation": "用以介绍或询问双方已知的某一事件发生的时间、地点、方式或动作发出者等。“是”后可接时间、地点、方式、动作发出者等，后接动词再加“的”。肯定句或者问句，口语中“是”可省略；回答时答句主语也可以省略。否定形式为“不是+时间/地点/方式/动作发出者+V+的”，“是”不可省略，常用于对比中。The “是……的” sentence introduces or asks about the time, location, manner, or doer of a past event known to both speakers. “是” can be omitted in spoken affirmative or interrogative sentences, and the answer subject may be omitted. The negative form “不是 + …… + V + 的” keeps “是” and is often used for comparison.",
+            "examples": [
+              {"zh": "你今天（是）几点来学校的？", "pinyin": "Nǐ jīntiān (shì) jǐ diǎn lái xuéxiào de?", "en": "What time did you come to school today?"},
+              {"zh": "（我）（是）早上八点十分来学校的。", "pinyin": "(Wǒ) (shì) zǎoshang bā diǎn shí fēn lái xuéxiào de.", "en": "I came at 8:10 this morning."},
+              {"zh": "这张照片（是）在哪儿拍的？", "pinyin": "Zhè zhāng zhàopiàn (shì) zài nǎr pāi de?", "en": "Where was this photo taken?"},
+              {"zh": "（这张照片）（是）在学校拍的。", "pinyin": "(Zhè zhāng zhàopiàn) (shì) zài xuéxiào pāi de.", "en": "It was taken at school."},
+              {"zh": "你今天（是）怎么来学校的？", "pinyin": "Nǐ jīntiān (shì) zěnme lái xuéxiào de?", "en": "How did you come to school today?"},
+              {"zh": "（我）（是）走路来学校的。", "pinyin": "(Wǒ) (shì) zǒu lù lái xuéxiào de.", "en": "I walked."},
+              {"zh": "这件事（是）谁告诉你的？", "pinyin": "Zhè jiàn shì (shì) shéi gàosu nǐ de?", "en": "Who told you about this?"},
+              {"zh": "（这件事）（是）朋友告诉我的。", "pinyin": "(Zhè jiàn shì) (shì) péngyou gàosu wǒ de.", "en": "A friend told me."},
+              {"zh": "你是一个人来中国的吗？", "pinyin": "Nǐ shì yí gè rén lái Zhōngguó de ma?", "en": "Did you come to China alone?"},
+              {"zh": "我不是一个人来的，是跟我哥哥一起来的。", "pinyin": "Wǒ bú shì yí gè rén lái de, shì gēn wǒ gēge yìqǐ lái de.", "en": "I didn't come alone; I came with my older brother."}
+            ]
+          }
+        ]
+      },
+      {
+        "lesson_number": 8,
+        "title_zh": "你会做菜吗？",
+        "title_en": "Can you cook?",
+        "new_words": [
+          {"hanzi": "回", "pinyin": "huí", "pos": "V", "meaning": "to return", "characters": ["回"]},
+          {"hanzi": "回来", "pinyin": "huílái", "pos": "VO", "meaning": "to come back", "characters": ["回", "来"]},
+          {"hanzi": "会", "pinyin": "huì", "pos": "V", "meaning": "can, may", "characters": ["会"]},
+          {"hanzi": "做菜", "pinyin": "zuò cài", "pos": null, "meaning": "to cook", "characters": ["做", "菜"]},
+          {"hanzi": "水果", "pinyin": "shuǐguǒ", "pos": "N", "meaning": "fruit", "characters": ["水", "果"]},
+          {"hanzi": "沙拉", "pinyin": "shālā", "pos": "N", "meaning": "salad", "characters": ["沙", "拉"]},
+          {"hanzi": "酒", "pinyin": "jiǔ", "pos": "N", "meaning": "liquor, wine", "characters": ["酒"]},
+          {"hanzi": "瓶", "pinyin": "píng", "pos": "M", "meaning": "bottle", "characters": ["瓶"]},
+          {"hanzi": "哪里", "pinyin": "nǎlǐ", "pos": "Pron", "meaning": "not at all", "characters": ["哪", "里"]},
+          {"hanzi": "尝", "pinyin": "cháng", "pos": "V", "meaning": "to taste", "characters": ["尝"]},
+          {"hanzi": "聪明", "pinyin": "cōngming", "pos": "A", "meaning": "intelligent, smart", "characters": ["聪", "明"]},
+          {"hanzi": "外语", "pinyin": "wàiyǔ", "pos": "N", "meaning": "foreign language", "characters": ["外", "语"]},
+          {"hanzi": "除了……以外", "pinyin": "chúle…yǐwài", "pos": null, "meaning": "besides, except", "characters": ["除", "了", "以", "外"]},
+          {"hanzi": "日语", "pinyin": "Rìyǔ", "pos": "PN", "meaning": "Japanese (language)", "characters": ["日", "语"]},
+          {"hanzi": "真的", "pinyin": "zhēn de", "pos": null, "meaning": "really", "characters": ["真", "的"]},
+          {"hanzi": "好喝", "pinyin": "hǎohē", "pos": "A", "meaning": "(of drinks) tasty", "characters": ["好", "喝"]},
+          {"hanzi": "法语", "pinyin": "Fǎyǔ", "pos": "PN", "meaning": "French (language)", "characters": ["法", "语"]}
+        ],
+        "dictation_characters": [],
+        "language_points": [
+          {
+            "title": "能愿动词“会₁” / The modal verb “会₁”",
+            "pattern": "会 + V; negative: 不会 + V(+O)",
+            "explanation": "“会”后接动词可表示具有经过学习以后掌握的某种技能或特长。若技能程度或水平较低，动词后可加“一点儿”，或动词和宾语中间可插入“一点儿”。“会” followed by a verb indicates mastery of a skill acquired through learning. If the proficiency is limited, “一点儿” is used after the verb, or between the verb and the object.",
+            "examples": [
+              {"zh": "我会唱中文歌。", "pinyin": "Wǒ huì chàng zhōngwéngē.", "en": "I can sing Chinese songs."},
+              {"zh": "欧文会说英语，还会说法语。", "pinyin": "Ōuwén huì shuō Yīngyǔ, hái huì shuō Fǎyǔ.", "en": "Owen can speak English and also French."},
+              {"zh": "美京会说韩语，还会说一点儿英语和汉语。", "pinyin": "Měijīng huì shuō Hányǔ, hái huì shuō yìdiǎnr Yīngyǔ hé Hànyǔ.", "en": "Meijing can speak Korean, and a little English and Chinese."},
+              {"zh": "他不会说汉语。", "pinyin": "Tā bú huì shuō Hànyǔ.", "en": "He can't speak Chinese."},
+              {"zh": "我不会喝酒。", "pinyin": "Wǒ bú huì hē jiǔ.", "en": "I can't drink alcohol."},
+              {"zh": "田中不会做饭。", "pinyin": "Tiánzhōng bú huì zuò fàn.", "en": "Tanaka can't cook."}
+            ]
+          },
+          {
+            "title": "除了……以外，……还…… / Besides …, … also …",
+            "pattern": "除了……以外，……还……",
+            "explanation": "格式表示不包括在第一项内容之外，还有同一动作下支配的其他内容。The pattern indicates that besides the first item, the second item is also included in the content governed by the same verb.",
+            "examples": [
+              {"zh": "除了英语以外，我还会汉语。", "pinyin": "Chúle Yīngyǔ yǐwài, wǒ hái huì Hànyǔ.", "en": "Besides English, I can also speak Chinese."}
+            ]
+          }
+        ]
+      },
+      {
+        "lesson_number": 9,
+        "title_zh": null,
+        "title_en": null,
+        "new_words": [
+          {"hanzi": "打算", "pinyin": "dǎsuàn", "pos": "V", "meaning": "to plan; plan", "characters": ["打", "算"]},
+          {"hanzi": "已经", "pinyin": "yǐjīng", "pos": "Adv", "meaning": "already", "characters": ["已", "经"]},
+          {"hanzi": "地方", "pinyin": "dìfang", "pos": "N", "meaning": "place", "characters": ["地", "方"]},
+          {"hanzi": "建议", "pinyin": "jiànyì", "pos": "N", "meaning": "advice; to advise", "characters": ["建", "议"]},
+          {"hanzi": "过", "pinyin": "guo", "pos": "Pt", "meaning": "indicating a past experience", "characters": ["过"]},
+          {"hanzi": "熊猫", "pinyin": "xióngmāo", "pos": "N", "meaning": "panda", "characters": ["熊", "猫"]},
+          {"hanzi": "功夫熊猫", "pinyin": "Gōngfu Xióngmāo", "pos": "PN", "meaning": "Kung Fu Panda", "characters": ["功", "夫", "熊", "猫"]},
+          {"hanzi": "郊区", "pinyin": "jiāoqū", "pos": "N", "meaning": "suburb", "characters": ["郊", "区"]},
+          {"hanzi": "动物园", "pinyin": "dòngwùyuán", "pos": "N", "meaning": "zoo", "characters": ["动", "物", "园"]},
+          {"hanzi": "动物", "pinyin": "dòngwù", "pos": "N", "meaning": "animal", "characters": ["动", "物"]},
+          {"hanzi": "……极了", "pinyin": "……jí le", "pos": null, "meaning": "extremely", "characters": ["极", "了"]},
+          {"hanzi": "对……感兴趣", "pinyin": "duì…gǎn xìngqù", "pos": null, "meaning": "to be interested in", "characters": ["对", "感", "兴", "趣"]},
+          {"hanzi": "对", "pinyin": "duì", "pos": "Prep", "meaning": "towards, regarding", "characters": ["对"]},
+          {"hanzi": "感", "pinyin": "gǎn", "pos": "V", "meaning": "to feel", "characters": ["感"]},
+          {"hanzi": "兴趣", "pinyin": "xìngqù", "pos": "N", "meaning": "interest, hobby", "characters": ["兴", "趣"]},
+          {"hanzi": "的话", "pinyin": "dehuà", "pos": "Pt", "meaning": "if, in case", "characters": ["的", "话"]},
+          {"hanzi": "约会", "pinyin": "yuēhuì", "pos": "V", "meaning": "to date; appointment", "characters": ["约", "会"]},
+          {"hanzi": "遗憾", "pinyin": "yíhàn", "pos": "A", "meaning": "pitiful, sorry", "characters": ["遗", "憾"]},
+          {"hanzi": "市中心", "pinyin": "shìzhōngxīn", "pos": "NP", "meaning": "city center, downtown area", "characters": ["市", "中", "心"]},
+          {"hanzi": "感谢", "pinyin": "gǎnxiè", "pos": "V", "meaning": "to thank", "characters": ["感", "谢"]},
+          {"hanzi": "烤鸭", "pinyin": "kǎoyā", "pos": "N", "meaning": "roast duck", "characters": ["烤", "鸭"]},
+          {"hanzi": "味道", "pinyin": "wèidào", "pos": "N", "meaning": "taste", "characters": ["味", "道"]},
+          {"hanzi": "肚子", "pinyin": "dùzi", "pos": "N", "meaning": "tummy", "characters": ["肚", "子"]}
+        ],
+        "dictation_characters": [],
+        "language_points": [
+          {
+            "title": "助词“过” / The particle “过”",
+            "pattern": "V + 过 + (O); interrogative: V+过+(O) 吗 / V没+V+过+(O); negative: 没+V+过+(O) / 还+没+V+过+(O)",
+            "explanation": "“过”用于动词后，表示过去曾经有过某种经历，后面常常引出某种感受或评价。“过” is used after a verb, indicating a past experience, usually followed by one's personal feelings or comments.",
+            "examples": [
+              {"zh": "我吃过中国菜，很好吃。", "pinyin": "Wǒ chīguo zhōngguócài, hěn hǎochī.", "en": "I've eaten Chinese food; it's delicious."},
+              {"zh": "海伦唱过中国歌，很好听。", "pinyin": "Hǎilún chàngguo zhōngguógē, hěn hǎotīng.", "en": "Hailun has sung Chinese songs; they sound nice."},
+              {"zh": "他看过中国电影，很喜欢。", "pinyin": "Tā kànguo Zhōngguó diànyǐng, hěn xǐhuan.", "en": "He has watched Chinese movies and likes them a lot."},
+              {"zh": "你吃过中国菜吗？", "pinyin": "Nǐ chīguo zhōngguócài ma?", "en": "Have you eaten Chinese food?"},
+              {"zh": "你听过中国歌吗？", "pinyin": "Nǐ tīngguo zhōngguógē ma?", "en": "Have you heard Chinese songs?"},
+              {"zh": "你吃没吃过中国菜？", "pinyin": "Nǐ chī méi chīguo zhōngguócài?", "en": "Have you eaten Chinese food or not?"},
+              {"zh": "你听没听过中国歌？", "pinyin": "Nǐ tīng méi tīngguo zhōngguógē?", "en": "Have you heard Chinese songs or not?"},
+              {"zh": "我没吃过中国菜。", "pinyin": "Wǒ méi chīguo zhōngguócài.", "en": "I haven't eaten Chinese food."},
+              {"zh": "我没听过中国歌。", "pinyin": "Wǒ méi tīngguo zhōngguógē.", "en": "I haven't heard Chinese songs."},
+              {"zh": "我还没吃过中国菜。", "pinyin": "Wǒ hái méi chīguo zhōngguócài.", "en": "I still haven't eaten Chinese food."},
+              {"zh": "我还没听过中国歌。", "pinyin": "Wǒ hái méi tīngguo zhōngguógē.", "en": "I still haven't heard Chinese songs."}
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
