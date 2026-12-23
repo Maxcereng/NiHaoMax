@@ -1541,11 +1541,11 @@
       "mnemonic": "Combine 不 (no) + 大 (big) -> whole meaning: \"not very\".",
       "sound_tag": "Pronounced: bù dà",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "不大",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège bù dà hěn yǒuyòng.",
-        "meaning": "This (not very) is very useful."
+        "hanzi_after": "",
+        "pinyin": "bù dà",
+        "meaning": "Common word: not very"
       },
       "examples": [
         {
@@ -1601,11 +1601,11 @@
       "mnemonic": "Combine 不 (no) + 对 (correct) -> whole meaning: \"incorrect\".",
       "sound_tag": "Pronounced: bù duì",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "不对",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège bù duì hěn yǒuyòng.",
-        "meaning": "This (incorrect) is very useful."
+        "hanzi_after": "",
+        "pinyin": "bù duì",
+        "meaning": "Common word: incorrect"
       },
       "examples": [
         {
@@ -1661,11 +1661,11 @@
       "mnemonic": "Combine 不 (no) + 要 (essential) -> whole meaning: \"don't!\".",
       "sound_tag": "Pronounced: bù yào",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "不要",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège bù yào hěn yǒuyòng.",
-        "meaning": "This (don't!) is very useful."
+        "hanzi_after": "",
+        "pinyin": "bù yào",
+        "meaning": "Common word: don't!"
       },
       "examples": [
         {
@@ -1721,11 +1721,11 @@
       "mnemonic": "Combine 不 (no) + 用 (to use) -> whole meaning: \"need not\".",
       "sound_tag": "Pronounced: bù yòng",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "不用",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège bù yòng hěn yǒuyòng.",
-        "meaning": "This (need not) is very useful."
+        "hanzi_after": "",
+        "pinyin": "bù yòng",
+        "meaning": "Common word: need not"
       },
       "examples": [
         {
@@ -1781,11 +1781,11 @@
       "mnemonic": "Combine 地 (earth) + 上 (above) -> whole meaning: \"on the ground\".",
       "sound_tag": "Pronounced: dì shang",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "地上",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège dì shang hěn yǒuyòng.",
-        "meaning": "This (on the ground) is very useful."
+        "hanzi_after": "",
+        "pinyin": "dì shang",
+        "meaning": "Common word: on the ground"
       },
       "examples": [
         {
@@ -1841,11 +1841,11 @@
       "mnemonic": "Combine 国 (country) + 家 (house) -> whole meaning: \"country\".",
       "sound_tag": "Pronounced: guó jiā",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "我们去",
         "hanzi_target": "国家",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège guó jiā hěn yǒuyòng.",
-        "meaning": "This (country) is very useful."
+        "hanzi_after": "吧。",
+        "pinyin": "Wǒmen qù guó jiā ba.",
+        "meaning": "Let's go to the country."
       },
       "examples": [
         {
@@ -1901,11 +1901,11 @@
       "mnemonic": "Combine 还 (also) + 有 (to have) -> whole meaning: \"furthermore\".",
       "sound_tag": "Pronounced: hái yǒu",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "还有",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège hái yǒu hěn yǒuyòng.",
-        "meaning": "This (furthermore) is very useful."
+        "hanzi_after": "",
+        "pinyin": "hái yǒu",
+        "meaning": "Common word: furthermore"
       },
       "examples": [
         {
@@ -2021,11 +2021,11 @@
       "mnemonic": "Combine 没 (not) + 有 (to have) -> whole meaning: \"haven't\".",
       "sound_tag": "Pronounced: méi yǒu",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "没有",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège méi yǒu hěn yǒuyòng.",
-        "meaning": "This (haven't) is very useful."
+        "hanzi_after": "",
+        "pinyin": "méi yǒu",
+        "meaning": "Common word: haven't"
       },
       "examples": [
         {
@@ -2081,11 +2081,11 @@
       "mnemonic": "Combine 上 (above) + 学 (learning) -> whole meaning: \"to go to school\".",
       "sound_tag": "Pronounced: shàng xué",
       "micro_context": {
-        "hanzi_before": "我每天都喜欢",
+        "hanzi_before": "我们去",
         "hanzi_target": "上学",
-        "hanzi_after": "。",
-        "pinyin": "Wǒ měitiān dōu xǐhuan shàng xué.",
-        "meaning": "I like to go school every day."
+        "hanzi_after": "吧。",
+        "pinyin": "Wǒmen qù shàng xué ba.",
+        "meaning": "Let's go to the to go to school."
       },
       "examples": [
         {
@@ -2191,11 +2191,11 @@
       "mnemonic": "Combine 有 (to have) + 的 (aim) -> whole meaning: \"(there are) some (who are...)\".",
       "sound_tag": "Pronounced: yǒu de",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "有的",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège yǒu de hěn yǒuyòng.",
-        "meaning": "This ((there are) some (who are...)) is very useful."
+        "hanzi_after": "",
+        "pinyin": "yǒu de",
+        "meaning": "Common word: (there are) some (who are...)"
       },
       "examples": [
         {
@@ -2311,11 +2311,11 @@
       "mnemonic": "Combine 有 (to have) + 些 (little) -> whole meaning: \"some\".",
       "sound_tag": "Pronounced: yǒu xiē",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "有些",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège yǒu xiē hěn yǒuyòng.",
-        "meaning": "This (some) is very useful."
+        "hanzi_after": "",
+        "pinyin": "yǒu xiē",
+        "meaning": "Common word: some"
       },
       "examples": [
         {
@@ -2371,11 +2371,11 @@
       "mnemonic": "Combine 有 (to have) + 用 (to use) -> whole meaning: \"useful\".",
       "sound_tag": "Pronounced: yǒu yòng",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "有用",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège yǒu yòng hěn yǒuyòng.",
-        "meaning": "This (useful) is very useful."
+        "hanzi_after": "",
+        "pinyin": "yǒu yòng",
+        "meaning": "Common word: useful"
       },
       "examples": [
         {
@@ -2431,11 +2431,11 @@
       "mnemonic": "Combine 这 (this) + 里 (unit of distance equal to 0.5km) -> whole meaning: \"here\".",
       "sound_tag": "Pronounced: zhè lǐ",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "这里",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège zhè lǐ hěn yǒuyòng.",
-        "meaning": "This (here) is very useful."
+        "hanzi_after": "",
+        "pinyin": "zhè lǐ",
+        "meaning": "Common word: here"
       },
       "examples": [
         {
@@ -2491,11 +2491,11 @@
       "mnemonic": "Combine 这 (this) + 些 (little) -> whole meaning: \"these\".",
       "sound_tag": "Pronounced: zhè xiē",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "这些",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège zhè xiē hěn yǒuyòng.",
-        "meaning": "This (these) is very useful."
+        "hanzi_after": "",
+        "pinyin": "zhè xiē",
+        "meaning": "Common word: these"
       },
       "examples": [
         {
@@ -2551,11 +2551,11 @@
       "mnemonic": "Combine 中 (central) + 国 (country) -> whole meaning: \"China\".",
       "sound_tag": "Pronounced: Zhōng guó",
       "micro_context": {
-        "hanzi_before": "他现在在",
+        "hanzi_before": "常用词：",
         "hanzi_target": "中国",
-        "hanzi_after": "。",
-        "pinyin": "Tā xiànzài zài Zhōng guó.",
-        "meaning": "He is at/in China right now."
+        "hanzi_after": "",
+        "pinyin": "Zhōng guó",
+        "meaning": "Common word: China"
       },
       "examples": [
         {
@@ -2619,11 +2619,11 @@
       "mnemonic": "Combine 对 (correct) + 不 (no) + 起 (to begin) -> whole meaning: \"I'm sorry\".",
       "sound_tag": "Pronounced: duì bu qǐ",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "平时大家常说“",
         "hanzi_target": "对不起",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège duì bu qǐ hěn yǒuyòng.",
-        "meaning": "This (I'm sorry) is very useful."
+        "hanzi_after": "”。",
+        "pinyin": "Píngshí dàjiā cháng shuō \"duì bu qǐ\".",
+        "meaning": "People often say \"I'm sorry\" (对不起)."
       },
       "examples": [
         {
@@ -2747,11 +2747,11 @@
       "mnemonic": "Combine 是 (to be) + 不 (no) + 是 (to be) -> whole meaning: \"is or isn't\".",
       "sound_tag": "Pronounced: shì bù shì",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "是不是",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège shì bù shì hěn yǒuyòng.",
-        "meaning": "This (is or isn't) is very useful."
+        "hanzi_after": "",
+        "pinyin": "shì bù shì",
+        "meaning": "Common word: is or isn't"
       },
       "examples": [
         {
@@ -2815,11 +2815,11 @@
       "mnemonic": "Combine 有 (to have) + 一 (one) + 些 (little) -> whole meaning: \"somewhat\".",
       "sound_tag": "Pronounced: yǒu yī xiē",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "有一些",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège yǒu yī xiē hěn yǒuyòng.",
-        "meaning": "This (somewhat) is very useful."
+        "hanzi_after": "",
+        "pinyin": "yǒu yī xiē",
+        "meaning": "Common word: somewhat"
       },
       "examples": [
         {
@@ -2875,11 +2875,11 @@
       "mnemonic": "Combine 不 (no) + 但 (only) -> whole meaning: \"not only (... but also ...)\".",
       "sound_tag": "Pronounced: bù dàn",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "不但",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège bù dàn hěn yǒuyòng.",
-        "meaning": "This (not only (... but also ...)) is very useful."
+        "hanzi_after": "",
+        "pinyin": "bù dàn",
+        "meaning": "Common word: not only (... but also ...)"
       },
       "examples": [
         {
@@ -2935,11 +2935,11 @@
       "mnemonic": "Combine 不 (no) + 过 (pass) -> whole meaning: \"only\".",
       "sound_tag": "Pronounced: bù guò",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "平时大家常说“",
         "hanzi_target": "不过",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège bù guò hěn yǒuyòng.",
-        "meaning": "This (only) is very useful."
+        "hanzi_after": "”。",
+        "pinyin": "Píngshí dàjiā cháng shuō \"bù guò\".",
+        "meaning": "People often say \"only\" (不过)."
       },
       "examples": [
         {
@@ -2995,11 +2995,11 @@
       "mnemonic": "Combine 不 (no) + 如 (as) -> whole meaning: \"not equal to\".",
       "sound_tag": "Pronounced: bù rú",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "不如",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège bù rú hěn yǒuyòng.",
-        "meaning": "This (not equal to) is very useful."
+        "hanzi_after": "",
+        "pinyin": "bù rú",
+        "meaning": "Common word: not equal to"
       },
       "examples": [
         {
@@ -3055,11 +3055,11 @@
       "mnemonic": "Combine 不 (no) + 同 (same) -> whole meaning: \"different\".",
       "sound_tag": "Pronounced: bù tóng",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "不同",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège bù tóng hěn yǒuyòng.",
-        "meaning": "This (different) is very useful."
+        "hanzi_after": "",
+        "pinyin": "bù tóng",
+        "meaning": "Common word: different"
       },
       "examples": [
         {
@@ -3115,11 +3115,11 @@
       "mnemonic": "Combine 不 (no) + 行 (to go) -> whole meaning: \"won't do\".",
       "sound_tag": "Pronounced: bù xíng",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "不行",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège bù xíng hěn yǒuyòng.",
-        "meaning": "This (won't do) is very useful."
+        "hanzi_after": "",
+        "pinyin": "bù xíng",
+        "meaning": "Common word: won't do"
       },
       "examples": [
         {
@@ -3175,11 +3175,11 @@
       "mnemonic": "Combine 部 (department) + 分 (to divide) -> whole meaning: \"part\".",
       "sound_tag": "Pronounced: bù fen",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "部分",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège bù fen hěn yǒuyòng.",
-        "meaning": "This (part) is very useful."
+        "hanzi_after": "",
+        "pinyin": "bù fen",
+        "meaning": "Common word: part"
       },
       "examples": [
         {
@@ -3235,11 +3235,11 @@
       "mnemonic": "Combine 出 (to go out) + 国 (country) -> whole meaning: \"to go abroad\".",
       "sound_tag": "Pronounced: chū guó",
       "micro_context": {
-        "hanzi_before": "我每天都喜欢",
+        "hanzi_before": "我们去",
         "hanzi_target": "出国",
-        "hanzi_after": "。",
-        "pinyin": "Wǒ měitiān dōu xǐhuan chū guó.",
-        "meaning": "I like to go abroad every day."
+        "hanzi_after": "吧。",
+        "pinyin": "Wǒmen qù chū guó ba.",
+        "meaning": "Let's go to the to go abroad."
       },
       "examples": [
         {
@@ -3295,11 +3295,11 @@
       "mnemonic": "Combine 对 (correct) + 面 (face) -> whole meaning: \"(sitting) opposite\".",
       "sound_tag": "Pronounced: duì miàn",
       "micro_context": {
-        "hanzi_before": "他现在在",
+        "hanzi_before": "常用词：",
         "hanzi_target": "对面",
-        "hanzi_after": "。",
-        "pinyin": "Tā xiànzài zài duì miàn.",
-        "meaning": "He is at/in (sitting) opposite right now."
+        "hanzi_after": "",
+        "pinyin": "duì miàn",
+        "meaning": "Common word: (sitting) opposite"
       },
       "examples": [
         {
@@ -3355,11 +3355,11 @@
       "mnemonic": "Combine 多 (much) + 么 (interrogative particle) -> whole meaning: \"how (wonderful etc)\".",
       "sound_tag": "Pronounced: duō me",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "多么",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège duō me hěn yǒuyòng.",
-        "meaning": "This (how (wonderful etc)) is very useful."
+        "hanzi_after": "",
+        "pinyin": "duō me",
+        "meaning": "Common word: how (wonderful etc)"
       },
       "examples": [
         {
@@ -3475,11 +3475,11 @@
       "mnemonic": "Combine 个 (this) + 子 (son) -> whole meaning: \"height\".",
       "sound_tag": "Pronounced: gè zi",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "个子",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège gè zi hěn yǒuyòng.",
-        "meaning": "This (height) is very useful."
+        "hanzi_after": "",
+        "pinyin": "gè zi",
+        "meaning": "Common word: height"
       },
       "examples": [
         {
@@ -3535,11 +3535,11 @@
       "mnemonic": "Combine 好 (good) + 多 (much) -> whole meaning: \"many\".",
       "sound_tag": "Pronounced: hǎo duō",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "这位",
         "hanzi_target": "好多",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège hǎo duō hěn yǒuyòng.",
-        "meaning": "This (many) is very useful."
+        "hanzi_after": "很友好。",
+        "pinyin": "Zhè wèi hǎo duō hěn yǒuhǎo.",
+        "meaning": "This many is very friendly."
       },
       "examples": [
         {
@@ -3595,11 +3595,11 @@
       "mnemonic": "Combine 就 (just) + 要 (essential) -> whole meaning: \"will\".",
       "sound_tag": "Pronounced: jiù yào",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "就要",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège jiù yào hěn yǒuyòng.",
-        "meaning": "This (will) is very useful."
+        "hanzi_after": "",
+        "pinyin": "jiù yào",
+        "meaning": "Common word: will"
       },
       "examples": [
         {
@@ -3715,11 +3715,11 @@
       "mnemonic": "Combine 上 (above) + 面 (face) -> whole meaning: \"on top of\".",
       "sound_tag": "Pronounced: shàng miàn",
       "micro_context": {
-        "hanzi_before": "他现在在",
+        "hanzi_before": "常用词：",
         "hanzi_target": "上面",
-        "hanzi_after": "。",
-        "pinyin": "Tā xiànzài zài shàng miàn.",
-        "meaning": "He is at/in on top of right now."
+        "hanzi_after": "",
+        "pinyin": "shàng miàn",
+        "meaning": "Common word: on top of"
       },
       "examples": [
         {
@@ -3835,11 +3835,11 @@
       "mnemonic": "Combine 所 (place) + 有 (to have) -> whole meaning: \"all\".",
       "sound_tag": "Pronounced: suǒ yǒu",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "所有",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège suǒ yǒu hěn yǒuyòng.",
-        "meaning": "This (all) is very useful."
+        "hanzi_after": "",
+        "pinyin": "suǒ yǒu",
+        "meaning": "Common word: all"
       },
       "examples": [
         {
@@ -3895,11 +3895,11 @@
       "mnemonic": "Combine 天 (sky) + 上 (above) -> whole meaning: \"celestial\".",
       "sound_tag": "Pronounced: tiān shàng",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "天上",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège tiān shàng hěn yǒuyòng.",
-        "meaning": "This (celestial) is very useful."
+        "hanzi_after": "",
+        "pinyin": "tiān shàng",
+        "meaning": "Common word: celestial"
       },
       "examples": [
         {
@@ -3955,11 +3955,11 @@
       "mnemonic": "Combine 小 (small) + 说 (to speak) -> whole meaning: \"novel\".",
       "sound_tag": "Pronounced: xiǎo shuō",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "小说",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège xiǎo shuō hěn yǒuyòng.",
-        "meaning": "This (novel) is very useful."
+        "hanzi_after": "",
+        "pinyin": "xiǎo shuō",
+        "meaning": "Common word: novel"
       },
       "examples": [
         {
@@ -4015,11 +4015,11 @@
       "mnemonic": "Combine 以 (according to) + 上 (above) -> whole meaning: \"that level or higher\".",
       "sound_tag": "Pronounced: yǐ shàng",
       "micro_context": {
-        "hanzi_before": "他现在在",
+        "hanzi_before": "常用词：",
         "hanzi_target": "以上",
-        "hanzi_after": "。",
-        "pinyin": "Tā xiànzài zài yǐ shàng.",
-        "meaning": "He is at/in that level or higher right now."
+        "hanzi_after": "",
+        "pinyin": "yǐ shàng",
+        "meaning": "Common word: that level or higher"
       },
       "examples": [
         {
@@ -4075,11 +4075,11 @@
       "mnemonic": "Combine 有 (to have) + 人 (man) -> whole meaning: \"someone\".",
       "sound_tag": "Pronounced: yǒu rén",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "有人",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège yǒu rén hěn yǒuyòng.",
-        "meaning": "This (someone) is very useful."
+        "hanzi_after": "",
+        "pinyin": "yǒu rén",
+        "meaning": "Common word: someone"
       },
       "examples": [
         {
@@ -4135,11 +4135,11 @@
       "mnemonic": "Combine 这 (this) + 么 (interrogative particle) -> whole meaning: \"so much\".",
       "sound_tag": "Pronounced: zhè me",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "这么",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège zhè me hěn yǒuyòng.",
-        "meaning": "This (so much) is very useful."
+        "hanzi_after": "",
+        "pinyin": "zhè me",
+        "meaning": "Common word: so much"
       },
       "examples": [
         {
@@ -4255,11 +4255,11 @@
       "mnemonic": "Combine 这 (this) + 样 (form) -> whole meaning: \"this kind of\".",
       "sound_tag": "Pronounced: zhè yàng",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "这样",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège zhè yàng hěn yǒuyòng.",
-        "meaning": "This (this kind of) is very useful."
+        "hanzi_after": "",
+        "pinyin": "zhè yàng",
+        "meaning": "Common word: this kind of"
       },
       "examples": [
         {
@@ -4315,11 +4315,11 @@
       "mnemonic": "Combine 只 (only) + 要 (essential) -> whole meaning: \"if only\".",
       "sound_tag": "Pronounced: zhǐ yào",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "只要",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège zhǐ yào hěn yǒuyòng.",
-        "meaning": "This (if only) is very useful."
+        "hanzi_after": "",
+        "pinyin": "zhǐ yào",
+        "meaning": "Common word: if only"
       },
       "examples": [
         {
@@ -4375,11 +4375,11 @@
       "mnemonic": "Combine 主 (to own) + 要 (essential) -> whole meaning: \"main\".",
       "sound_tag": "Pronounced: zhǔ yào",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "主要",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège zhǔ yào hěn yǒuyòng.",
-        "meaning": "This (main) is very useful."
+        "hanzi_after": "",
+        "pinyin": "zhǔ yào",
+        "meaning": "Common word: main"
       },
       "examples": [
         {
@@ -4435,11 +4435,11 @@
       "mnemonic": "Combine 本 (root) + 子 (son) -> whole meaning: \"book\".",
       "sound_tag": "Pronounced: běn zi",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "本子",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège běn zi hěn yǒuyòng.",
-        "meaning": "This (book) is very useful."
+        "hanzi_after": "",
+        "pinyin": "běn zi",
+        "meaning": "Common word: book"
       },
       "examples": [
         {
@@ -4503,11 +4503,11 @@
       "mnemonic": "Combine 不 (no) + 一 (one) + 定 (to decide) -> whole meaning: \"not necessarily\".",
       "sound_tag": "Pronounced: bù yī dìng",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "不一定",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège bù yī dìng hěn yǒuyòng.",
-        "meaning": "This (not necessarily) is very useful."
+        "hanzi_after": "",
+        "pinyin": "bù yī dìng",
+        "meaning": "Common word: not necessarily"
       },
       "examples": [
         {
@@ -4691,11 +4691,11 @@
       "mnemonic": "Combine 大 (big) + 部 (department) + 分 (to divide) -> whole meaning: \"in large part\".",
       "sound_tag": "Pronounced: dà bù fen",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "大部分",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège dà bù fen hěn yǒuyòng.",
-        "meaning": "This (in large part) is very useful."
+        "hanzi_after": "",
+        "pinyin": "dà bù fen",
+        "meaning": "Common word: in large part"
       },
       "examples": [
         {
@@ -4751,11 +4751,11 @@
       "mnemonic": "Combine 大 (big) + 家 (house) -> whole meaning: \"everyone\".",
       "sound_tag": "Pronounced: dà jiā",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "大家",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège dà jiā hěn yǒuyòng.",
-        "meaning": "This (everyone) is very useful."
+        "hanzi_after": "",
+        "pinyin": "dà jiā",
+        "meaning": "Common word: everyone"
       },
       "examples": [
         {
@@ -4811,11 +4811,11 @@
       "mnemonic": "Combine 大 (big) + 学 (learning) -> whole meaning: \"the Great Learning\".",
       "sound_tag": "Pronounced: Dà xué",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "大学",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège Dà xué hěn yǒuyòng.",
-        "meaning": "This (the Great Learning) is very useful."
+        "hanzi_after": "",
+        "pinyin": "Dà xué",
+        "meaning": "Common word: the Great Learning"
       },
       "examples": [
         {
@@ -4871,11 +4871,11 @@
       "mnemonic": "Combine 地 (earth) + 方 (square) -> whole meaning: \"region\".",
       "sound_tag": "Pronounced: dì fāng",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "地方",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège dì fāng hěn yǒuyòng.",
-        "meaning": "This (region) is very useful."
+        "hanzi_after": "",
+        "pinyin": "dì fāng",
+        "meaning": "Common word: region"
       },
       "examples": [
         {
@@ -4991,11 +4991,11 @@
       "mnemonic": "Combine 动 (to move) + 作 (to make) -> whole meaning: \"movement\".",
       "sound_tag": "Pronounced: dòng zuò",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "动作",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège dòng zuò hěn yǒuyòng.",
-        "meaning": "This (movement) is very useful."
+        "hanzi_after": "",
+        "pinyin": "dòng zuò",
+        "meaning": "Common word: movement"
       },
       "examples": [
         {
@@ -5051,11 +5051,11 @@
       "mnemonic": "Combine 还 (also) + 是 (to be) -> whole meaning: \"still (as before)\".",
       "sound_tag": "Pronounced: hái shi",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "还是",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège hái shi hěn yǒuyòng.",
-        "meaning": "This (still (as before)) is very useful."
+        "hanzi_after": "",
+        "pinyin": "hái shi",
+        "meaning": "Common word: still (as before)"
       },
       "examples": [
         {
@@ -5111,11 +5111,11 @@
       "mnemonic": "Combine 好 (good) + 看 (to look) -> whole meaning: \"good-looking\".",
       "sound_tag": "Pronounced: hǎo kàn",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "好看",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège hǎo kàn hěn yǒuyòng.",
-        "meaning": "This (good-looking) is very useful."
+        "hanzi_after": "",
+        "pinyin": "hǎo kàn",
+        "meaning": "Common word: good-looking"
       },
       "examples": [
         {
@@ -5171,11 +5171,11 @@
       "mnemonic": "Combine 后 (after) + 面 (face) -> whole meaning: \"the back\".",
       "sound_tag": "Pronounced: hòu mian",
       "micro_context": {
-        "hanzi_before": "他现在在",
+        "hanzi_before": "常用词：",
         "hanzi_target": "后面",
-        "hanzi_after": "。",
-        "pinyin": "Tā xiànzài zài hòu mian.",
-        "meaning": "He is at/in the back right now."
+        "hanzi_after": "",
+        "pinyin": "hòu mian",
+        "meaning": "Common word: the back"
       },
       "examples": [
         {
@@ -5291,11 +5291,11 @@
       "mnemonic": "Combine 家 (house) + 里 (unit of distance equal to 0.5km) -> whole meaning: \"home\".",
       "sound_tag": "Pronounced: jiā lǐ",
       "micro_context": {
-        "hanzi_before": "他现在在",
+        "hanzi_before": "我们去",
         "hanzi_target": "家里",
-        "hanzi_after": "。",
-        "pinyin": "Tā xiànzài zài jiā lǐ.",
-        "meaning": "He is at/in home right now."
+        "hanzi_after": "吧。",
+        "pinyin": "Wǒmen qù jiā lǐ ba.",
+        "meaning": "Let's go to the home."
       },
       "examples": [
         {
@@ -5351,11 +5351,11 @@
       "mnemonic": "Combine 家 (house) + 人 (man) -> whole meaning: \"family member\".",
       "sound_tag": "Pronounced: jiā rén",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "这位",
         "hanzi_target": "家人",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège jiā rén hěn yǒuyòng.",
-        "meaning": "This (family member) is very useful."
+        "hanzi_after": "很友好。",
+        "pinyin": "Zhè wèi jiā rén hěn yǒuhǎo.",
+        "meaning": "This family member is very friendly."
       },
       "examples": [
         {
@@ -5591,11 +5591,11 @@
       "mnemonic": "Combine 可 (may) + 以 (according to) -> whole meaning: \"can\".",
       "sound_tag": "Pronounced: kě yǐ",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "平时大家常说“",
         "hanzi_target": "可以",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège kě yǐ hěn yǒuyòng.",
-        "meaning": "This (can) is very useful."
+        "hanzi_after": "”。",
+        "pinyin": "Píngshí dàjiā cháng shuō \"kě yǐ\".",
+        "meaning": "People often say \"can\" (可以)."
       },
       "examples": [
         {
@@ -5771,11 +5771,11 @@
       "mnemonic": "Combine 那 (that) + 里 (unit of distance equal to 0.5km) -> whole meaning: \"there\".",
       "sound_tag": "Pronounced: nà li",
       "micro_context": {
-        "hanzi_before": "他现在在",
+        "hanzi_before": "常用词：",
         "hanzi_target": "那里",
-        "hanzi_after": "。",
-        "pinyin": "Tā xiànzài zài nà li.",
-        "meaning": "He is at/in there right now."
+        "hanzi_after": "",
+        "pinyin": "nà li",
+        "meaning": "Common word: there"
       },
       "examples": [
         {
@@ -5831,11 +5831,11 @@
       "mnemonic": "Combine 那 (that) + 些 (little) -> whole meaning: \"those\".",
       "sound_tag": "Pronounced: nà xiē",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "那些",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège nà xiē hěn yǒuyòng.",
-        "meaning": "This (those) is very useful."
+        "hanzi_after": "",
+        "pinyin": "nà xiē",
+        "meaning": "Common word: those"
       },
       "examples": [
         {
@@ -5891,11 +5891,11 @@
       "mnemonic": "Combine 你 (you) + 们 (plural marker for pronouns and some nouns) -> whole meaning: \"you (plural)\".",
       "sound_tag": "Pronounced: nǐ men",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "你们",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège nǐ men hěn yǒuyòng.",
-        "meaning": "This (you (plural)) is very useful."
+        "hanzi_after": "",
+        "pinyin": "nǐ men",
+        "meaning": "Common word: you (plural)"
       },
       "examples": [
         {
@@ -6011,11 +6011,11 @@
       "mnemonic": "Combine 前 (in front) + 面 (face) -> whole meaning: \"ahead\".",
       "sound_tag": "Pronounced: qián miàn",
       "micro_context": {
-        "hanzi_before": "他现在在",
+        "hanzi_before": "常用词：",
         "hanzi_target": "前面",
-        "hanzi_after": "。",
-        "pinyin": "Tā xiànzài zài qián miàn.",
-        "meaning": "He is at/in ahead right now."
+        "hanzi_after": "",
+        "pinyin": "qián miàn",
+        "meaning": "Common word: ahead"
       },
       "examples": [
         {
@@ -6191,11 +6191,11 @@
       "mnemonic": "Combine 他 (other) + 们 (plural marker for pronouns and some nouns) -> whole meaning: \"they\".",
       "sound_tag": "Pronounced: tā men",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "他们",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège tā men hěn yǒuyòng.",
-        "meaning": "This (they) is very useful."
+        "hanzi_after": "",
+        "pinyin": "tā men",
+        "meaning": "Common word: they"
       },
       "examples": [
         {
@@ -6251,11 +6251,11 @@
       "mnemonic": "Combine 她 (she) + 们 (plural marker for pronouns and some nouns) -> whole meaning: \"they\".",
       "sound_tag": "Pronounced: tā men",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "她们",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège tā men hěn yǒuyòng.",
-        "meaning": "This (they) is very useful."
+        "hanzi_after": "",
+        "pinyin": "tā men",
+        "meaning": "Common word: they"
       },
       "examples": [
         {
@@ -6311,11 +6311,11 @@
       "mnemonic": "Combine 同 (same) + 学 (learning) -> whole meaning: \"to study at the same school\".",
       "sound_tag": "Pronounced: tóng xué",
       "micro_context": {
-        "hanzi_before": "我每天都喜欢",
+        "hanzi_before": "我们去",
         "hanzi_target": "同学",
-        "hanzi_after": "。",
-        "pinyin": "Wǒ měitiān dōu xǐhuan tóng xué.",
-        "meaning": "I like to study at the same school every day."
+        "hanzi_after": "吧。",
+        "pinyin": "Wǒmen qù tóng xué ba.",
+        "meaning": "Let's go to the to study at the same school."
       },
       "examples": [
         {
@@ -6371,11 +6371,11 @@
       "mnemonic": "Combine 我 (I) + 们 (plural marker for pronouns and some nouns) -> whole meaning: \"we\".",
       "sound_tag": "Pronounced: wǒ men",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "我们",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège wǒ men hěn yǒuyòng.",
-        "meaning": "This (we) is very useful."
+        "hanzi_after": "",
+        "pinyin": "wǒ men",
+        "meaning": "Common word: we"
       },
       "examples": [
         {
@@ -6431,11 +6431,11 @@
       "mnemonic": "Combine 现 (to appear) + 在 (at) -> whole meaning: \"now\".",
       "sound_tag": "Pronounced: xiàn zài",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "现在",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège xiàn zài hěn yǒuyòng.",
-        "meaning": "This (now) is very useful."
+        "hanzi_after": "",
+        "pinyin": "xiàn zài",
+        "meaning": "Common word: now"
       },
       "examples": [
         {
@@ -6551,11 +6551,11 @@
       "mnemonic": "Combine 小 (small) + 学 (learning) -> whole meaning: \"elementary school\".",
       "sound_tag": "Pronounced: xiǎo xué",
       "micro_context": {
-        "hanzi_before": "他现在在",
+        "hanzi_before": "我们去",
         "hanzi_target": "小学",
-        "hanzi_after": "。",
-        "pinyin": "Tā xiànzài zài xiǎo xué.",
-        "meaning": "He is at/in elementary school right now."
+        "hanzi_after": "吧。",
+        "pinyin": "Wǒmen qù xiǎo xué ba.",
+        "meaning": "Let's go to the elementary school."
       },
       "examples": [
         {
@@ -6611,11 +6611,11 @@
       "mnemonic": "Combine 学 (learning) + 生 (life) -> whole meaning: \"student\".",
       "sound_tag": "Pronounced: xué sheng",
       "micro_context": {
-        "hanzi_before": "他现在在",
+        "hanzi_before": "这位",
         "hanzi_target": "学生",
-        "hanzi_after": "。",
-        "pinyin": "Tā xiànzài zài xué sheng.",
-        "meaning": "He is at/in student right now."
+        "hanzi_after": "很友好。",
+        "pinyin": "Zhè wèi xué sheng hěn yǒuhǎo.",
+        "meaning": "This student is very friendly."
       },
       "examples": [
         {
@@ -6679,11 +6679,11 @@
       "mnemonic": "Combine 一 (one) + 部 (department) + 分 (to divide) -> whole meaning: \"portion\".",
       "sound_tag": "Pronounced: yī bù fen",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "一部分",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège yī bù fen hěn yǒuyòng.",
-        "meaning": "This (portion) is very useful."
+        "hanzi_after": "",
+        "pinyin": "yī bù fen",
+        "meaning": "Common word: portion"
       },
       "examples": [
         {
@@ -6739,11 +6739,11 @@
       "mnemonic": "Combine 一 (one) + 起 (to begin) -> whole meaning: \"in the same place\".",
       "sound_tag": "Pronounced: yī qǐ",
       "micro_context": {
-        "hanzi_before": "他现在在",
+        "hanzi_before": "常用词：",
         "hanzi_target": "一起",
-        "hanzi_after": "。",
-        "pinyin": "Tā xiànzài zài yī qǐ.",
-        "meaning": "He is at/in in the same place right now."
+        "hanzi_after": "",
+        "pinyin": "yī qǐ",
+        "meaning": "Common word: in the same place"
       },
       "examples": [
         {
@@ -6799,11 +6799,11 @@
       "mnemonic": "Combine 一 (one) + 些 (little) -> whole meaning: \"some\".",
       "sound_tag": "Pronounced: yī xiē",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "一些",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège yī xiē hěn yǒuyòng.",
-        "meaning": "This (some) is very useful."
+        "hanzi_after": "",
+        "pinyin": "yī xiē",
+        "meaning": "Common word: some"
       },
       "examples": [
         {
@@ -6859,11 +6859,11 @@
       "mnemonic": "Combine 一 (one) + 样 (form) -> whole meaning: \"same\".",
       "sound_tag": "Pronounced: yī yàng",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "一样",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège yī yàng hěn yǒuyòng.",
-        "meaning": "This (same) is very useful."
+        "hanzi_after": "",
+        "pinyin": "yī yàng",
+        "meaning": "Common word: same"
       },
       "examples": [
         {
@@ -6919,11 +6919,11 @@
       "mnemonic": "Combine 在 (at) + 家 (house) -> whole meaning: \"to be at home\".",
       "sound_tag": "Pronounced: zài jiā",
       "micro_context": {
-        "hanzi_before": "我每天都喜欢",
+        "hanzi_before": "我们去",
         "hanzi_target": "在家",
-        "hanzi_after": "。",
-        "pinyin": "Wǒ měitiān dōu xǐhuan zài jiā.",
-        "meaning": "I like to be at home every day."
+        "hanzi_after": "吧。",
+        "pinyin": "Wǒmen qù zài jiā ba.",
+        "meaning": "Let's go to the to be at home."
       },
       "examples": [
         {
@@ -6979,11 +6979,11 @@
       "mnemonic": "Combine 中 (central) + 学 (learning) -> whole meaning: \"middle school\".",
       "sound_tag": "Pronounced: zhōng xué",
       "micro_context": {
-        "hanzi_before": "他现在在",
+        "hanzi_before": "我们去",
         "hanzi_target": "中学",
-        "hanzi_after": "。",
-        "pinyin": "Tā xiànzài zài zhōng xué.",
-        "meaning": "He is at/in middle school right now."
+        "hanzi_after": "吧。",
+        "pinyin": "Wǒmen qù zhōng xué ba.",
+        "meaning": "Let's go to the middle school."
       },
       "examples": [
         {
@@ -7047,11 +7047,11 @@
       "mnemonic": "Combine 大 (big) + 学 (learning) + 生 (life) -> whole meaning: \"university student\".",
       "sound_tag": "Pronounced: dà xué shēng",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "这位",
         "hanzi_target": "大学生",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège dà xué shēng hěn yǒuyòng.",
-        "meaning": "This (university student) is very useful."
+        "hanzi_after": "很友好。",
+        "pinyin": "Zhè wèi dà xué shēng hěn yǒuhǎo.",
+        "meaning": "This university student is very friendly."
       },
       "examples": [
         {
@@ -7167,11 +7167,11 @@
       "mnemonic": "Combine 对 (correct) + 方 (square) -> whole meaning: \"the other person\".",
       "sound_tag": "Pronounced: duì fāng",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "这位",
         "hanzi_target": "对方",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège duì fāng hěn yǒuyòng.",
-        "meaning": "This (the other person) is very useful."
+        "hanzi_after": "很友好。",
+        "pinyin": "Zhè wèi duì fāng hěn yǒuhǎo.",
+        "meaning": "This the other person is very friendly."
       },
       "examples": [
         {
@@ -7227,11 +7227,11 @@
       "mnemonic": "Combine 个 (this) + 人 (man) -> whole meaning: \"individual\".",
       "sound_tag": "Pronounced: gè rén",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "个人",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège gè rén hěn yǒuyòng.",
-        "meaning": "This (individual) is very useful."
+        "hanzi_after": "",
+        "pinyin": "gè rén",
+        "meaning": "Common word: individual"
       },
       "examples": [
         {
@@ -7355,11 +7355,11 @@
       "mnemonic": "Combine 小 (small) + 学 (learning) + 生 (life) -> whole meaning: \"primary school student\".",
       "sound_tag": "Pronounced: xiǎo xué shēng",
       "micro_context": {
-        "hanzi_before": "他现在在",
+        "hanzi_before": "这位",
         "hanzi_target": "小学生",
-        "hanzi_after": "。",
-        "pinyin": "Tā xiànzài zài xiǎo xué shēng.",
-        "meaning": "He is at/in primary school student right now."
+        "hanzi_after": "很友好。",
+        "pinyin": "Zhè wèi xiǎo xué shēng hěn yǒuhǎo.",
+        "meaning": "This primary school student is very friendly."
       },
       "examples": [
         {
@@ -7415,11 +7415,11 @@
       "mnemonic": "Combine 要 (essential) + 是 (to be) -> whole meaning: \"(coll.) if\".",
       "sound_tag": "Pronounced: yào shi",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "要是",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège yào shi hěn yǒuyòng.",
-        "meaning": "This ((coll.) if) is very useful."
+        "hanzi_after": "",
+        "pinyin": "yào shi",
+        "meaning": "Common word: (coll.) if"
       },
       "examples": [
         {
@@ -7475,11 +7475,11 @@
       "mnemonic": "Combine 只 (only) + 有 (to have) -> whole meaning: \"only have ...\".",
       "sound_tag": "Pronounced: zhǐ yǒu",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "只有",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège zhǐ yǒu hěn yǒuyòng.",
-        "meaning": "This (only have ...) is very useful."
+        "hanzi_after": "",
+        "pinyin": "zhǐ yǒu",
+        "meaning": "Common word: only have ..."
       },
       "examples": [
         {
@@ -7543,11 +7543,11 @@
       "mnemonic": "Combine 中 (central) + 学 (learning) + 生 (life) -> whole meaning: \"middle-school student\".",
       "sound_tag": "Pronounced: zhōng xué shēng",
       "micro_context": {
-        "hanzi_before": "他现在在",
+        "hanzi_before": "这位",
         "hanzi_target": "中学生",
-        "hanzi_after": "。",
-        "pinyin": "Tā xiànzài zài zhōng xué shēng.",
-        "meaning": "He is at/in middle-school student right now."
+        "hanzi_after": "很友好。",
+        "pinyin": "Zhè wèi zhōng xué shēng hěn yǒuhǎo.",
+        "meaning": "This middle-school student is very friendly."
       },
       "examples": [
         {
@@ -8155,11 +8155,11 @@
       "mnemonic": "Combine 打 (to attack) + 车 (cart) -> whole meaning: \"to take a taxi (in town)\".",
       "sound_tag": "Pronounced: dǎ chē",
       "micro_context": {
-        "hanzi_before": "我每天都喜欢",
+        "hanzi_before": "我们去",
         "hanzi_target": "打车",
-        "hanzi_after": "。",
-        "pinyin": "Wǒ měitiān dōu xǐhuan dǎ chē.",
-        "meaning": "I like to take a taxi (in town) every day."
+        "hanzi_after": "吧。",
+        "pinyin": "Wǒmen qù dǎ chē ba.",
+        "meaning": "Let's go to the to take a taxi (in town)."
       },
       "examples": [
         {
@@ -8335,11 +8335,11 @@
       "mnemonic": "Combine 别 (to separate) + 的 (aim) -> whole meaning: \"else\".",
       "sound_tag": "Pronounced: bié de",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "别的",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège bié de hěn yǒuyòng.",
-        "meaning": "This (else) is very useful."
+        "hanzi_after": "",
+        "pinyin": "bié de",
+        "meaning": "Common word: else"
       },
       "examples": [
         {
@@ -8395,11 +8395,11 @@
       "mnemonic": "Combine 别 (to separate) + 人 (man) -> whole meaning: \"other people\".",
       "sound_tag": "Pronounced: bié ren",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "这位",
         "hanzi_target": "别人",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège bié ren hěn yǒuyòng.",
-        "meaning": "This (other people) is very useful."
+        "hanzi_after": "很友好。",
+        "pinyin": "Zhè wèi bié ren hěn yǒuhǎo.",
+        "meaning": "This other people is very friendly."
       },
       "examples": [
         {
@@ -8455,11 +8455,11 @@
       "mnemonic": "Combine 车 (cart) + 上 (above) -> whole meaning: \"Car\".",
       "sound_tag": "Pronounced: chē shàng",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "车上",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège chē shàng hěn yǒuyòng.",
-        "meaning": "This (Car) is very useful."
+        "hanzi_after": "",
+        "pinyin": "chē shàng",
+        "meaning": "Common word: Car"
       },
       "examples": [
         {
@@ -8515,11 +8515,11 @@
       "mnemonic": "Combine 电 (electricity) + 话 (talk) -> whole meaning: \"telephone\".",
       "sound_tag": "Pronounced: diàn huà",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "电话",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège diàn huà hěn yǒuyòng.",
-        "meaning": "This (telephone) is very useful."
+        "hanzi_after": "",
+        "pinyin": "diàn huà",
+        "meaning": "Common word: telephone"
       },
       "examples": [
         {
@@ -8575,11 +8575,11 @@
       "mnemonic": "Combine 电 (electricity) + 视 (to look at) -> whole meaning: \"television\".",
       "sound_tag": "Pronounced: diàn shì",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "电视",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège diàn shì hěn yǒuyòng.",
-        "meaning": "This (television) is very useful."
+        "hanzi_after": "",
+        "pinyin": "diàn shì",
+        "meaning": "Common word: television"
       },
       "examples": [
         {
@@ -8635,11 +8635,11 @@
       "mnemonic": "Combine 电 (electricity) + 影 (shadow) -> whole meaning: \"movie\".",
       "sound_tag": "Pronounced: diàn yǐng",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "电影",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège diàn yǐng hěn yǒuyòng.",
-        "meaning": "This (movie) is very useful."
+        "hanzi_after": "",
+        "pinyin": "diàn yǐng",
+        "meaning": "Common word: movie"
       },
       "examples": [
         {
@@ -8695,11 +8695,11 @@
       "mnemonic": "Combine 多 (much) + 少 (few) -> whole meaning: \"number\".",
       "sound_tag": "Pronounced: duō shǎo",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "多少",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège duō shǎo hěn yǒuyòng.",
-        "meaning": "This (number) is very useful."
+        "hanzi_after": "",
+        "pinyin": "duō shǎo",
+        "meaning": "Common word: number"
       },
       "examples": [
         {
@@ -8815,11 +8815,11 @@
       "mnemonic": "Combine 国 (country) + 外 (out) -> whole meaning: \"abroad\".",
       "sound_tag": "Pronounced: guó wài",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "我们去",
         "hanzi_target": "国外",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège guó wài hěn yǒuyòng.",
-        "meaning": "This (abroad) is very useful."
+        "hanzi_after": "吧。",
+        "pinyin": "Wǒmen qù guó wài ba.",
+        "meaning": "Let's go to the abroad."
       },
       "examples": [
         {
@@ -8875,11 +8875,11 @@
       "mnemonic": "Combine 路 (road) + 上 (above) -> whole meaning: \"on the road\".",
       "sound_tag": "Pronounced: lù shang",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "我们去",
         "hanzi_target": "路上",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège lù shang hěn yǒuyòng.",
-        "meaning": "This (on the road) is very useful."
+        "hanzi_after": "吧。",
+        "pinyin": "Wǒmen qù lù shang ba.",
+        "meaning": "Let's go to the on the road."
       },
       "examples": [
         {
@@ -8935,11 +8935,11 @@
       "mnemonic": "Combine 上 (above) + 边 (border) -> whole meaning: \"the top\".",
       "sound_tag": "Pronounced: shàng bian",
       "micro_context": {
-        "hanzi_before": "他现在在",
+        "hanzi_before": "常用词：",
         "hanzi_target": "上边",
-        "hanzi_after": "。",
-        "pinyin": "Tā xiànzài zài shàng bian.",
-        "meaning": "He is at/in the top right now."
+        "hanzi_after": "",
+        "pinyin": "shàng bian",
+        "meaning": "Common word: the top"
       },
       "examples": [
         {
@@ -8999,7 +8999,7 @@
         "hanzi_target": "上车",
         "hanzi_after": "。",
         "pinyin": "Wǒ měitiān dōu xǐhuan shàng chē.",
-        "meaning": "I like to get on or in(a bus every day."
+        "meaning": "I like to get on or into (a bus every day."
       },
       "examples": [
         {
@@ -9115,11 +9115,11 @@
       "mnemonic": "Combine 身 (body) + 上 (above) -> whole meaning: \"on the body\".",
       "sound_tag": "Pronounced: shēn shang",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "身上",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège shēn shang hěn yǒuyòng.",
-        "meaning": "This (on the body) is very useful."
+        "hanzi_after": "",
+        "pinyin": "shēn shang",
+        "meaning": "Common word: on the body"
       },
       "examples": [
         {
@@ -9235,11 +9235,11 @@
       "mnemonic": "Combine 外 (out) + 国 (country) -> whole meaning: \"foreign (country)\".",
       "sound_tag": "Pronounced: wài guó",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "我们去",
         "hanzi_target": "外国",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège wài guó hěn yǒuyòng.",
-        "meaning": "This (foreign (country)) is very useful."
+        "hanzi_after": "吧。",
+        "pinyin": "Wǒmen qù wài guó ba.",
+        "meaning": "Let's go to the foreign (country)."
       },
       "examples": [
         {
@@ -9345,11 +9345,11 @@
       "mnemonic": "Combine 有 (to have) + 名 (name) -> whole meaning: \"famous\".",
       "sound_tag": "Pronounced: yǒu míng",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "有名",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège yǒu míng hěn yǒuyòng.",
-        "meaning": "This (famous) is very useful."
+        "hanzi_after": "",
+        "pinyin": "yǒu míng",
+        "meaning": "Common word: famous"
       },
       "examples": [
         {
@@ -9465,11 +9465,11 @@
       "mnemonic": "Combine 这 (this) + 边 (border) -> whole meaning: \"this side\".",
       "sound_tag": "Pronounced: zhè biān",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "这边",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège zhè biān hěn yǒuyòng.",
-        "meaning": "This (this side) is very useful."
+        "hanzi_after": "",
+        "pinyin": "zhè biān",
+        "meaning": "Common word: this side"
       },
       "examples": [
         {
@@ -9525,11 +9525,11 @@
       "mnemonic": "Combine 这 (this) + 儿 (son) -> whole meaning: \"here\".",
       "sound_tag": "Pronounced: zhè r",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "这儿",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège zhè r hěn yǒuyòng.",
-        "meaning": "This (here) is very useful."
+        "hanzi_after": "",
+        "pinyin": "zhè r",
+        "meaning": "Common word: here"
       },
       "examples": [
         {
@@ -9585,11 +9585,11 @@
       "mnemonic": "Combine 真 (real) + 的 (aim) -> whole meaning: \"really\".",
       "sound_tag": "Pronounced: zhēn de",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "平时大家常说“",
         "hanzi_target": "真的",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège zhēn de hěn yǒuyòng.",
-        "meaning": "This (really) is very useful."
+        "hanzi_after": "”。",
+        "pinyin": "Píngshí dàjiā cháng shuō \"zhēn de\".",
+        "meaning": "People often say \"really\" (真的)."
       },
       "examples": [
         {
@@ -9645,11 +9645,11 @@
       "mnemonic": "Combine 重 (heavy) + 要 (essential) -> whole meaning: \"important\".",
       "sound_tag": "Pronounced: zhòng yào",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "重要",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège zhòng yào hěn yǒuyòng.",
-        "meaning": "This (important) is very useful."
+        "hanzi_after": "",
+        "pinyin": "zhòng yào",
+        "meaning": "Common word: important"
       },
       "examples": [
         {
@@ -9705,11 +9705,11 @@
       "mnemonic": "Combine 出 (to go out) + 院 (court) -> whole meaning: \"to leave hospital\".",
       "sound_tag": "Pronounced: chū yuàn",
       "micro_context": {
-        "hanzi_before": "我每天都喜欢",
+        "hanzi_before": "我们去",
         "hanzi_target": "出院",
-        "hanzi_after": "。",
-        "pinyin": "Wǒ měitiān dōu xǐhuan chū yuàn.",
-        "meaning": "I like to leave hospital every day."
+        "hanzi_after": "吧。",
+        "pinyin": "Wǒmen qù chū yuàn ba.",
+        "meaning": "Let's go to the to leave hospital."
       },
       "examples": [
         {
@@ -9841,11 +9841,11 @@
       "mnemonic": "Combine 电 (electricity) + 视 (to look at) + 机 (desk) -> whole meaning: \"television set\".",
       "sound_tag": "Pronounced: diàn shì jī",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "电视机",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège diàn shì jī hěn yǒuyòng.",
-        "meaning": "This (television set) is very useful."
+        "hanzi_after": "",
+        "pinyin": "diàn shì jī",
+        "meaning": "Common word: television set"
       },
       "examples": [
         {
@@ -9909,11 +9909,11 @@
       "mnemonic": "Combine 电 (electricity) + 影 (shadow) + 院 (court) -> whole meaning: \"cinema\".",
       "sound_tag": "Pronounced: diàn yǐng yuàn",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "电影院",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège diàn yǐng yuàn hěn yǒuyòng.",
-        "meaning": "This (cinema) is very useful."
+        "hanzi_after": "",
+        "pinyin": "diàn yǐng yuàn",
+        "meaning": "Common word: cinema"
       },
       "examples": [
         {
@@ -9977,11 +9977,11 @@
       "mnemonic": "Combine 干 (arid) + 什 (what? mixed) + 么 (interrogative particle) -> whole meaning: \"what are you doing?\".",
       "sound_tag": "Pronounced: gàn shén me",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "干什么",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège gàn shén me hěn yǒuyòng.",
-        "meaning": "This (what are you doing?) is very useful."
+        "hanzi_after": "",
+        "pinyin": "gàn shén me",
+        "meaning": "Common word: what are you doing?"
       },
       "examples": [
         {
@@ -10045,11 +10045,11 @@
       "mnemonic": "Combine 一 (one) + 会 (to assemble) + 儿 (son) -> whole meaning: \"a moment\".",
       "sound_tag": "Pronounced: yī huì r",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "一会儿",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège yī huì r hěn yǒuyòng.",
-        "meaning": "This (a moment) is very useful."
+        "hanzi_after": "",
+        "pinyin": "yī huì r",
+        "meaning": "Common word: a moment"
       },
       "examples": [
         {
@@ -10113,11 +10113,11 @@
       "mnemonic": "Combine 有 (to have) + 点 (dot) + 儿 (son) -> whole meaning: \"slightly\".",
       "sound_tag": "Pronounced: yǒu diǎn r",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "平时大家常说“",
         "hanzi_target": "有点儿",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège yǒu diǎn r hěn yǒuyòng.",
-        "meaning": "This (slightly) is very useful."
+        "hanzi_after": "”。",
+        "pinyin": "Píngshí dàjiā cháng shuō \"yǒu diǎn r\".",
+        "meaning": "People often say \"slightly\" (有点儿)."
       },
       "examples": [
         {
@@ -10301,11 +10301,11 @@
       "mnemonic": "Combine 住 (to reside) + 院 (court) -> whole meaning: \"to be in hospital\".",
       "sound_tag": "Pronounced: zhù yuàn",
       "micro_context": {
-        "hanzi_before": "我每天都喜欢",
+        "hanzi_before": "我们去",
         "hanzi_target": "住院",
-        "hanzi_after": "。",
-        "pinyin": "Wǒ měitiān dōu xǐhuan zhù yuàn.",
-        "meaning": "I like to be in hospital every day."
+        "hanzi_after": "吧。",
+        "pinyin": "Wǒmen qù zhù yuàn ba.",
+        "meaning": "Let's go to the to be in hospital."
       },
       "examples": [
         {
@@ -10361,11 +10361,11 @@
       "mnemonic": "Combine 安 (peaceful) + 全 (whole) -> whole meaning: \"safe\".",
       "sound_tag": "Pronounced: ān quán",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "安全",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège ān quán hěn yǒuyòng.",
-        "meaning": "This (safe) is very useful."
+        "hanzi_after": "",
+        "pinyin": "ān quán",
+        "meaning": "Common word: safe"
       },
       "examples": [
         {
@@ -10421,11 +10421,11 @@
       "mnemonic": "Combine 不 (no) + 满 (to fill) -> whole meaning: \"resentful\".",
       "sound_tag": "Pronounced: bù mǎn",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "不满",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège bù mǎn hěn yǒuyòng.",
-        "meaning": "This (resentful) is very useful."
+        "hanzi_after": "",
+        "pinyin": "bù mǎn",
+        "meaning": "Common word: resentful"
       },
       "examples": [
         {
@@ -10481,11 +10481,11 @@
       "mnemonic": "Combine 不 (no) + 少 (few) -> whole meaning: \"many\".",
       "sound_tag": "Pronounced: bù shǎo",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "这位",
         "hanzi_target": "不少",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège bù shǎo hěn yǒuyòng.",
-        "meaning": "This (many) is very useful."
+        "hanzi_after": "很友好。",
+        "pinyin": "Zhè wèi bù shǎo hěn yǒuhǎo.",
+        "meaning": "This many is very friendly."
       },
       "examples": [
         {
@@ -10541,11 +10541,11 @@
       "mnemonic": "Combine 不 (no) + 太 (very) -> whole meaning: \"Not too\".",
       "sound_tag": "Pronounced: bù tài",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "不太",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège bù tài hěn yǒuyòng.",
-        "meaning": "This (Not too) is very useful."
+        "hanzi_after": "",
+        "pinyin": "bù tài",
+        "meaning": "Common word: Not too"
       },
       "examples": [
         {
@@ -10601,11 +10601,11 @@
       "mnemonic": "Combine 的 (aim) + 话 (talk) -> whole meaning: \"if (coming after a conditional clause)\".",
       "sound_tag": "Pronounced: de huà",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "的话",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège de huà hěn yǒuyòng.",
-        "meaning": "This (if (coming after a conditional clause)) is very useful."
+        "hanzi_after": "",
+        "pinyin": "de huà",
+        "meaning": "Common word: if (coming after a conditional clause)"
       },
       "examples": [
         {
@@ -10721,11 +10721,11 @@
       "mnemonic": "Combine 多 (much) + 数 (count) -> whole meaning: \"majority\".",
       "sound_tag": "Pronounced: duō shù",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "多数",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège duō shù hěn yǒuyòng.",
-        "meaning": "This (majority) is very useful."
+        "hanzi_after": "",
+        "pinyin": "duō shù",
+        "meaning": "Common word: majority"
       },
       "examples": [
         {
@@ -10781,11 +10781,11 @@
       "mnemonic": "Combine 分 (to divide) + 数 (count) -> whole meaning: \"(exam) grade\".",
       "sound_tag": "Pronounced: fēn shù",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "分数",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège fēn shù hěn yǒuyòng.",
-        "meaning": "This ((exam) grade) is very useful."
+        "hanzi_after": "",
+        "pinyin": "fēn shù",
+        "meaning": "Common word: (exam) grade"
       },
       "examples": [
         {
@@ -10841,11 +10841,11 @@
       "mnemonic": "Combine 国 (country) + 际 (border) -> whole meaning: \"international\".",
       "sound_tag": "Pronounced: guó jì",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "国际",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège guó jì hěn yǒuyòng.",
-        "meaning": "This (international) is very useful."
+        "hanzi_after": "",
+        "pinyin": "guó jì",
+        "meaning": "Common word: international"
       },
       "examples": [
         {
@@ -10901,11 +10901,11 @@
       "mnemonic": "Combine 回 (to return) + 国 (country) -> whole meaning: \"to return to one's home country\".",
       "sound_tag": "Pronounced: huí guó",
       "micro_context": {
-        "hanzi_before": "我每天都喜欢",
+        "hanzi_before": "我们去",
         "hanzi_target": "回国",
-        "hanzi_after": "。",
-        "pinyin": "Wǒ měitiān dōu xǐhuan huí guó.",
-        "meaning": "I like to return one's home country every day."
+        "hanzi_after": "吧。",
+        "pinyin": "Wǒmen qù huí guó ba.",
+        "meaning": "Let's go to the to return to one's home country."
       },
       "examples": [
         {
@@ -10961,11 +10961,11 @@
       "mnemonic": "Combine 机 (desk) + 会 (to assemble) -> whole meaning: \"opportunity\".",
       "sound_tag": "Pronounced: jī huì",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "机会",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège jī huì hěn yǒuyòng.",
-        "meaning": "This (opportunity) is very useful."
+        "hanzi_after": "",
+        "pinyin": "jī huì",
+        "meaning": "Common word: opportunity"
       },
       "examples": [
         {
@@ -11021,11 +11021,11 @@
       "mnemonic": "Combine 快 (speedy) + 要 (essential) -> whole meaning: \"nearly at the point of (doing sth)\".",
       "sound_tag": "Pronounced: kuài yào",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "快要",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège kuài yào hěn yǒuyòng.",
-        "meaning": "This (nearly at the point of (doing sth)) is very useful."
+        "hanzi_after": "",
+        "pinyin": "kuài yào",
+        "meaning": "Common word: nearly at the point of (doing sth)"
       },
       "examples": [
         {
@@ -11081,11 +11081,11 @@
       "mnemonic": "Combine 目 (eye) + 的 (aim) -> whole meaning: \"purpose\".",
       "sound_tag": "Pronounced: mù dì",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "目的",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège mù dì hěn yǒuyòng.",
-        "meaning": "This (purpose) is very useful."
+        "hanzi_after": "",
+        "pinyin": "mù dì",
+        "meaning": "Common word: purpose"
       },
       "examples": [
         {
@@ -11141,11 +11141,11 @@
       "mnemonic": "Combine 平 (flat) + 安 (peaceful) -> whole meaning: \"safe and sound\".",
       "sound_tag": "Pronounced: píng ān",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "平安",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège píng ān hěn yǒuyòng.",
-        "meaning": "This (safe and sound) is very useful."
+        "hanzi_after": "",
+        "pinyin": "píng ān",
+        "meaning": "Common word: safe and sound"
       },
       "examples": [
         {
@@ -11201,11 +11201,11 @@
       "mnemonic": "Combine 全 (whole) + 国 (country) -> whole meaning: \"whole nation\".",
       "sound_tag": "Pronounced: quán guó",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "全国",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège quán guó hěn yǒuyòng.",
-        "meaning": "This (whole nation) is very useful."
+        "hanzi_after": "",
+        "pinyin": "quán guó",
+        "meaning": "Common word: whole nation"
       },
       "examples": [
         {
@@ -11261,11 +11261,11 @@
       "mnemonic": "Combine 上 (above) + 周 (Zhou dynasty) -> whole meaning: \"last week\".",
       "sound_tag": "Pronounced: shàng zhōu",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "上周",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège shàng zhōu hěn yǒuyòng.",
-        "meaning": "This (last week) is very useful."
+        "hanzi_after": "",
+        "pinyin": "shàng zhōu",
+        "meaning": "Common word: last week"
       },
       "examples": [
         {
@@ -11321,11 +11321,11 @@
       "mnemonic": "Combine 十 (ten) + 分 (to divide) -> whole meaning: \"very\".",
       "sound_tag": "Pronounced: shí fēn",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "十分",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège shí fēn hěn yǒuyòng.",
-        "meaning": "This (very) is very useful."
+        "hanzi_after": "",
+        "pinyin": "shí fēn",
+        "meaning": "Common word: very"
       },
       "examples": [
         {
@@ -11441,11 +11441,11 @@
       "mnemonic": "Combine 特 (special) + 别 (to separate) -> whole meaning: \"unusual\".",
       "sound_tag": "Pronounced: tè bié",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "特别",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège tè bié hěn yǒuyòng.",
-        "meaning": "This (unusual) is very useful."
+        "hanzi_after": "",
+        "pinyin": "tè bié",
+        "meaning": "Common word: unusual"
       },
       "examples": [
         {
@@ -11561,11 +11561,11 @@
       "mnemonic": "Combine 许 (to consent) + 多 (much) -> whole meaning: \"many\".",
       "sound_tag": "Pronounced: xǔ duō",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "这位",
         "hanzi_target": "许多",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège xǔ duō hěn yǒuyòng.",
-        "meaning": "This (many) is very useful."
+        "hanzi_after": "很友好。",
+        "pinyin": "Zhè wèi xǔ duō hěn yǒuhǎo.",
+        "meaning": "This many is very friendly."
       },
       "examples": [
         {
@@ -11801,11 +11801,11 @@
       "mnemonic": "Combine 包 (wrap) + 子 (son) -> whole meaning: \"bao (steamed stuffed bun)\".",
       "sound_tag": "Pronounced: bāo zi",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "包子",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège bāo zi hěn yǒuyòng.",
-        "meaning": "This (bao (steamed stuffed bun)) is very useful."
+        "hanzi_after": "",
+        "pinyin": "bāo zi",
+        "meaning": "Common word: bao (steamed stuffed bun)"
       },
       "examples": [
         {
@@ -11861,11 +11861,11 @@
       "mnemonic": "Combine 北 (north) + 边 (border) -> whole meaning: \"north\".",
       "sound_tag": "Pronounced: běi biān",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "北边",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège běi biān hěn yǒuyòng.",
-        "meaning": "This (north) is very useful."
+        "hanzi_after": "",
+        "pinyin": "běi biān",
+        "meaning": "Common word: north"
       },
       "examples": [
         {
@@ -11929,11 +11929,11 @@
       "mnemonic": "Combine 比 (to compare) + 如 (as) + 说 (to speak) -> whole meaning: \"for example\".",
       "sound_tag": "Pronounced: bǐ rú shuō",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "比如说",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège bǐ rú shuō hěn yǒuyòng.",
-        "meaning": "This (for example) is very useful."
+        "hanzi_after": "",
+        "pinyin": "bǐ rú shuō",
+        "meaning": "Common word: for example"
       },
       "examples": [
         {
@@ -11989,11 +11989,11 @@
       "mnemonic": "Combine 病 (sickness) + 人 (man) -> whole meaning: \"sick person\".",
       "sound_tag": "Pronounced: bìng rén",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "这位",
         "hanzi_target": "病人",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège bìng rén hěn yǒuyòng.",
-        "meaning": "This (sick person) is very useful."
+        "hanzi_after": "很友好。",
+        "pinyin": "Zhè wèi bìng rén hěn yǒuhǎo.",
+        "meaning": "This sick person is very friendly."
       },
       "examples": [
         {
@@ -12065,11 +12065,11 @@
       "mnemonic": "Combine 不 (no) + 好 (good) + 意 (thought) + 思 (to think) -> whole meaning: \"to feel embarrassed\".",
       "sound_tag": "Pronounced: bù hǎo yì si",
       "micro_context": {
-        "hanzi_before": "我每天都喜欢",
+        "hanzi_before": "平时大家常说“",
         "hanzi_target": "不好意思",
-        "hanzi_after": "。",
-        "pinyin": "Wǒ měitiān dōu xǐhuan bù hǎo yì si.",
-        "meaning": "I like to feel embarrassed every day."
+        "hanzi_after": "”。",
+        "pinyin": "Píngshí dàjiā cháng shuō \"bù hǎo yì si\".",
+        "meaning": "People often say \"to feel embarrassed\" (不好意思)."
       },
       "examples": [
         {
@@ -12141,11 +12141,11 @@
       "mnemonic": "Combine 不 (no) + 一 (one) + 会 (to assemble) + 儿 (son) -> whole meaning: \"Take a short while\".",
       "sound_tag": "Pronounced: bù yīhuǐr5",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "不一会儿",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège bù yīhuǐr5 hěn yǒuyòng.",
-        "meaning": "This (Take a short while) is very useful."
+        "hanzi_after": "",
+        "pinyin": "bù yīhuǐr5",
+        "meaning": "Common word: Take a short while"
       },
       "examples": [
         {
@@ -12201,11 +12201,11 @@
       "mnemonic": "Combine 常 (common) + 常 (common) -> whole meaning: \"frequently\".",
       "sound_tag": "Pronounced: cháng cháng",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "常常",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège cháng cháng hěn yǒuyòng.",
-        "meaning": "This (frequently) is very useful."
+        "hanzi_after": "",
+        "pinyin": "cháng cháng",
+        "meaning": "Common word: frequently"
       },
       "examples": [
         {
@@ -12329,11 +12329,11 @@
       "mnemonic": "Combine 大 (big) + 多 (much) + 数 (count) -> whole meaning: \"(great) majority\".",
       "sound_tag": "Pronounced: dà duō shù",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "大多数",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège dà duō shù hěn yǒuyòng.",
-        "meaning": "This ((great) majority) is very useful."
+        "hanzi_after": "",
+        "pinyin": "dà duō shù",
+        "meaning": "Common word: (great) majority"
       },
       "examples": [
         {
@@ -12389,11 +12389,11 @@
       "mnemonic": "Combine 地 (earth) + 点 (dot) -> whole meaning: \"place\".",
       "sound_tag": "Pronounced: dì diǎn",
       "micro_context": {
-        "hanzi_before": "他现在在",
+        "hanzi_before": "常用词：",
         "hanzi_target": "地点",
-        "hanzi_after": "。",
-        "pinyin": "Tā xiànzài zài dì diǎn.",
-        "meaning": "He is at/in place right now."
+        "hanzi_after": "",
+        "pinyin": "dì diǎn",
+        "meaning": "Common word: place"
       },
       "examples": [
         {
@@ -12449,11 +12449,11 @@
       "mnemonic": "Combine 地 (earth) + 图 (diagram) -> whole meaning: \"map\".",
       "sound_tag": "Pronounced: dì tú",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "地图",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège dì tú hěn yǒuyòng.",
-        "meaning": "This (map) is very useful."
+        "hanzi_after": "",
+        "pinyin": "dì tú",
+        "meaning": "Common word: map"
       },
       "examples": [
         {
@@ -12509,11 +12509,11 @@
       "mnemonic": "Combine 第 (sequence) + 二 (two) -> whole meaning: \"second\".",
       "sound_tag": "Pronounced: dì èr",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "第二",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège dì èr hěn yǒuyòng.",
-        "meaning": "This (second) is very useful."
+        "hanzi_after": "",
+        "pinyin": "dì èr",
+        "meaning": "Common word: second"
       },
       "examples": [
         {
@@ -12569,11 +12569,11 @@
       "mnemonic": "Combine 东 (east) + 边 (border) -> whole meaning: \"east\".",
       "sound_tag": "Pronounced: dōng bian",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "东边",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège dōng bian hěn yǒuyòng.",
-        "meaning": "This (east) is very useful."
+        "hanzi_after": "",
+        "pinyin": "dōng bian",
+        "meaning": "Common word: east"
       },
       "examples": [
         {
@@ -12629,11 +12629,11 @@
       "mnemonic": "Combine 儿 (son) + 子 (son) -> whole meaning: \"son\".",
       "sound_tag": "Pronounced: ér zi",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "儿子",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège ér zi hěn yǒuyòng.",
-        "meaning": "This (son) is very useful."
+        "hanzi_after": "",
+        "pinyin": "ér zi",
+        "meaning": "Common word: son"
       },
       "examples": [
         {
@@ -12689,11 +12689,11 @@
       "mnemonic": "Combine 放 (to release) + 学 (learning) -> whole meaning: \"to dismiss students at the end of the school day\".",
       "sound_tag": "Pronounced: fàng xué",
       "micro_context": {
-        "hanzi_before": "我每天都喜欢",
+        "hanzi_before": "这位",
         "hanzi_target": "放学",
-        "hanzi_after": "。",
-        "pinyin": "Wǒ měitiān dōu xǐhuan fàng xué.",
-        "meaning": "I like to dismiss students at the end of the school day every day."
+        "hanzi_after": "很友好。",
+        "pinyin": "Zhè wèi fàng xué hěn yǒuhǎo.",
+        "meaning": "This to dismiss students at the end of the school day is very friendly."
       },
       "examples": [
         {
@@ -12749,11 +12749,11 @@
       "mnemonic": "Combine 飞 (to fly) + 机 (desk) -> whole meaning: \"airplane\".",
       "sound_tag": "Pronounced: fēi jī",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "飞机",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège fēi jī hěn yǒuyòng.",
-        "meaning": "This (airplane) is very useful."
+        "hanzi_after": "",
+        "pinyin": "fēi jī",
+        "meaning": "Common word: airplane"
       },
       "examples": [
         {
@@ -12809,11 +12809,11 @@
       "mnemonic": "Combine 非 (not) + 常 (common) -> whole meaning: \"very\".",
       "sound_tag": "Pronounced: fēi cháng",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "平时大家常说“",
         "hanzi_target": "非常",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège fēi cháng hěn yǒuyòng.",
-        "meaning": "This (very) is very useful."
+        "hanzi_after": "”。",
+        "pinyin": "Píngshí dàjiā cháng shuō \"fēi cháng\".",
+        "meaning": "People often say \"very\" (非常)."
       },
       "examples": [
         {
@@ -12877,11 +12877,11 @@
       "mnemonic": "Combine 干 (arid) + 活 (to exist) + 儿 (son) -> whole meaning: \"erhua variant of 干活\".",
       "sound_tag": "Pronounced: gàn huó r",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "干活儿",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège gàn huó r hěn yǒuyòng.",
-        "meaning": "This (erhua variant of 干活) is very useful."
+        "hanzi_after": "",
+        "pinyin": "gàn huó r",
+        "meaning": "Common word: erhua variant of 干活"
       },
       "examples": [
         {
@@ -12937,11 +12937,11 @@
       "mnemonic": "Combine 工 (labor) + 人 (man) -> whole meaning: \"worker\".",
       "sound_tag": "Pronounced: gōng rén",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "这位",
         "hanzi_target": "工人",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège gōng rén hěn yǒuyòng.",
-        "meaning": "This (worker) is very useful."
+        "hanzi_after": "很友好。",
+        "pinyin": "Zhè wèi gōng rén hěn yǒuhǎo.",
+        "meaning": "This worker is very friendly."
       },
       "examples": [
         {
@@ -12997,11 +12997,11 @@
       "mnemonic": "Combine 公 (fair) + 司 (to take charge of) -> whole meaning: \"company\".",
       "sound_tag": "Pronounced: gōng sī",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "我们去",
         "hanzi_target": "公司",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège gōng sī hěn yǒuyòng.",
-        "meaning": "This (company) is very useful."
+        "hanzi_after": "吧。",
+        "pinyin": "Wǒmen qù gōng sī ba.",
+        "meaning": "Let's go to the company."
       },
       "examples": [
         {
@@ -13057,11 +13057,11 @@
       "mnemonic": "Combine 好 (good) + 吃 (to eat) -> whole meaning: \"tasty\".",
       "sound_tag": "Pronounced: hǎo chī",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "好吃",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège hǎo chī hěn yǒuyòng.",
-        "meaning": "This (tasty) is very useful."
+        "hanzi_after": "",
+        "pinyin": "hǎo chī",
+        "meaning": "Common word: tasty"
       },
       "examples": [
         {
@@ -13117,11 +13117,11 @@
       "mnemonic": "Combine 好 (good) + 听 (to hear) -> whole meaning: \"pleasant to hear\".",
       "sound_tag": "Pronounced: hǎo tīng",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "好听",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège hǎo tīng hěn yǒuyòng.",
-        "meaning": "This (pleasant to hear) is very useful."
+        "hanzi_after": "",
+        "pinyin": "hǎo tīng",
+        "meaning": "Common word: pleasant to hear"
       },
       "examples": [
         {
@@ -13177,11 +13177,11 @@
       "mnemonic": "Combine 后 (after) + 边 (border) -> whole meaning: \"the back\".",
       "sound_tag": "Pronounced: hòu bian",
       "micro_context": {
-        "hanzi_before": "他现在在",
+        "hanzi_before": "常用词：",
         "hanzi_target": "后边",
-        "hanzi_after": "。",
-        "pinyin": "Tā xiànzài zài hòu bian.",
-        "meaning": "He is at/in the back right now."
+        "hanzi_after": "",
+        "pinyin": "hòu bian",
+        "meaning": "Common word: the back"
       },
       "examples": [
         {
@@ -13297,11 +13297,11 @@
       "mnemonic": "Combine 回 (to return) + 家 (house) -> whole meaning: \"to return home\".",
       "sound_tag": "Pronounced: huí jiā",
       "micro_context": {
-        "hanzi_before": "我每天都喜欢",
+        "hanzi_before": "我们去",
         "hanzi_target": "回家",
-        "hanzi_after": "。",
-        "pinyin": "Wǒ měitiān dōu xǐhuan huí jiā.",
-        "meaning": "I like to return home every day."
+        "hanzi_after": "吧。",
+        "pinyin": "Wǒmen qù huí jiā ba.",
+        "meaning": "Let's go to the to return home."
       },
       "examples": [
         {
@@ -13477,11 +13477,11 @@
       "mnemonic": "Combine 火 (fire) + 车 (cart) -> whole meaning: \"train\".",
       "sound_tag": "Pronounced: huǒ chē",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "火车",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège huǒ chē hěn yǒuyòng.",
-        "meaning": "This (train) is very useful."
+        "hanzi_after": "",
+        "pinyin": "huǒ chē",
+        "meaning": "Common word: train"
       },
       "examples": [
         {
@@ -13537,11 +13537,11 @@
       "mnemonic": "Combine 机 (desk) + 场 (field) -> whole meaning: \"airport\".",
       "sound_tag": "Pronounced: jī chǎng",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "我们去",
         "hanzi_target": "机场",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège jī chǎng hěn yǒuyòng.",
-        "meaning": "This (airport) is very useful."
+        "hanzi_after": "吧。",
+        "pinyin": "Wǒmen qù jī chǎng ba.",
+        "meaning": "Let's go to the airport."
       },
       "examples": [
         {
@@ -13597,11 +13597,11 @@
       "mnemonic": "Combine 记 (mark) + 得 (to obtain) -> whole meaning: \"to remember\".",
       "sound_tag": "Pronounced: jì de",
       "micro_context": {
-        "hanzi_before": "我每天都喜欢",
+        "hanzi_before": "这位",
         "hanzi_target": "记得",
-        "hanzi_after": "。",
-        "pinyin": "Wǒ měitiān dōu xǐhuan jì de.",
-        "meaning": "I like to remember every day."
+        "hanzi_after": "很友好。",
+        "pinyin": "Zhè wèi jì de hěn yǒuhǎo.",
+        "meaning": "This to remember is very friendly."
       },
       "examples": [
         {
@@ -13657,11 +13657,11 @@
       "mnemonic": "Combine 记 (mark) + 住 (to reside) -> whole meaning: \"to remember\".",
       "sound_tag": "Pronounced: jì zhu",
       "micro_context": {
-        "hanzi_before": "我每天都喜欢",
+        "hanzi_before": "这位",
         "hanzi_target": "记住",
-        "hanzi_after": "。",
-        "pinyin": "Wǒ měitiān dōu xǐhuan jì zhu.",
-        "meaning": "I like to remember every day."
+        "hanzi_after": "很友好。",
+        "pinyin": "Zhè wèi jì zhu hěn yǒuhǎo.",
+        "meaning": "This to remember is very friendly."
       },
       "examples": [
         {
@@ -13897,11 +13897,11 @@
       "mnemonic": "Combine 看 (to look) + 病 (sickness) -> whole meaning: \"to visit a doctor\".",
       "sound_tag": "Pronounced: kàn bìng",
       "micro_context": {
-        "hanzi_before": "我每天都喜欢",
+        "hanzi_before": "这位",
         "hanzi_target": "看病",
-        "hanzi_after": "。",
-        "pinyin": "Wǒ měitiān dōu xǐhuan kàn bìng.",
-        "meaning": "I like to visit a doctor every day."
+        "hanzi_after": "很友好。",
+        "pinyin": "Zhè wèi kàn bìng hěn yǒuhǎo.",
+        "meaning": "This to visit a doctor is very friendly."
       },
       "examples": [
         {
@@ -14017,11 +14017,11 @@
       "mnemonic": "Combine 老 (old) + 人 (man) -> whole meaning: \"old man or woman\".",
       "sound_tag": "Pronounced: lǎo rén",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "这位",
         "hanzi_target": "老人",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège lǎo rén hěn yǒuyòng.",
-        "meaning": "This (old man or woman) is very useful."
+        "hanzi_after": "很友好。",
+        "pinyin": "Zhè wèi lǎo rén hěn yǒuhǎo.",
+        "meaning": "This old man or woman is very friendly."
       },
       "examples": [
         {
@@ -14077,11 +14077,11 @@
       "mnemonic": "Combine 老 (old) + 师 (teacher) -> whole meaning: \"teacher\".",
       "sound_tag": "Pronounced: lǎo shī",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "这位",
         "hanzi_target": "老师",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège lǎo shī hěn yǒuyòng.",
-        "meaning": "This (teacher) is very useful."
+        "hanzi_after": "很友好。",
+        "pinyin": "Zhè wèi lǎo shī hěn yǒuhǎo.",
+        "meaning": "This teacher is very friendly."
       },
       "examples": [
         {
@@ -14137,11 +14137,11 @@
       "mnemonic": "Combine 里 (unit of distance equal to 0.5km) + 边 (border) -> whole meaning: \"inside\".",
       "sound_tag": "Pronounced: lǐ bian",
       "micro_context": {
-        "hanzi_before": "他现在在",
+        "hanzi_before": "常用词：",
         "hanzi_target": "里边",
-        "hanzi_after": "。",
-        "pinyin": "Tā xiànzài zài lǐ bian.",
-        "meaning": "He is at/in inside right now."
+        "hanzi_after": "",
+        "pinyin": "lǐ bian",
+        "meaning": "Common word: inside"
       },
       "examples": [
         {
@@ -14197,11 +14197,11 @@
       "mnemonic": "Combine 路 (road) + 口 (mouth) -> whole meaning: \"crossing\".",
       "sound_tag": "Pronounced: lù kǒu",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "路口",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège lù kǒu hěn yǒuyòng.",
-        "meaning": "This (crossing) is very useful."
+        "hanzi_after": "",
+        "pinyin": "lù kǒu",
+        "meaning": "Common word: crossing"
       },
       "examples": [
         {
@@ -14257,11 +14257,11 @@
       "mnemonic": "Combine 马 (horse) + 路 (road) -> whole meaning: \"street\".",
       "sound_tag": "Pronounced: mǎ lù",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "我们去",
         "hanzi_target": "马路",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège mǎ lù hěn yǒuyòng.",
-        "meaning": "This (street) is very useful."
+        "hanzi_after": "吧。",
+        "pinyin": "Wǒmen qù mǎ lù ba.",
+        "meaning": "Let's go to the street."
       },
       "examples": [
         {
@@ -14317,11 +14317,11 @@
       "mnemonic": "Combine 门 (gate) + 口 (mouth) -> whole meaning: \"doorway\".",
       "sound_tag": "Pronounced: mén kǒu",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "门口",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège mén kǒu hěn yǒuyòng.",
-        "meaning": "This (doorway) is very useful."
+        "hanzi_after": "",
+        "pinyin": "mén kǒu",
+        "meaning": "Common word: doorway"
       },
       "examples": [
         {
@@ -14377,11 +14377,11 @@
       "mnemonic": "Combine 面 (face) + 包 (wrap) -> whole meaning: \"bread\".",
       "sound_tag": "Pronounced: miàn bāo",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "面包",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège miàn bāo hěn yǒuyòng.",
-        "meaning": "This (bread) is very useful."
+        "hanzi_after": "",
+        "pinyin": "miàn bāo",
+        "meaning": "Common word: bread"
       },
       "examples": [
         {
@@ -14437,11 +14437,11 @@
       "mnemonic": "Combine 名 (name) + 字 (character) -> whole meaning: \"name (of a person or thing)\".",
       "sound_tag": "Pronounced: míng zi",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "这位",
         "hanzi_target": "名字",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège míng zi hěn yǒuyòng.",
-        "meaning": "This (name (of a person or thing)) is very useful."
+        "hanzi_after": "很友好。",
+        "pinyin": "Zhè wèi míng zi hěn yǒuhǎo.",
+        "meaning": "This name (of a person or thing) is very friendly."
       },
       "examples": [
         {
@@ -14617,11 +14617,11 @@
       "mnemonic": "Combine 那 (that) + 边 (border) -> whole meaning: \"over there\".",
       "sound_tag": "Pronounced: nà bian",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "那边",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège nà bian hěn yǒuyòng.",
-        "meaning": "This (over there) is very useful."
+        "hanzi_after": "",
+        "pinyin": "nà bian",
+        "meaning": "Common word: over there"
       },
       "examples": [
         {
@@ -14677,11 +14677,11 @@
       "mnemonic": "Combine 那 (that) + 儿 (son) -> whole meaning: \"there\".",
       "sound_tag": "Pronounced: nà r",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "那儿",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège nà r hěn yǒuyòng.",
-        "meaning": "This (there) is very useful."
+        "hanzi_after": "",
+        "pinyin": "nà r",
+        "meaning": "Common word: there"
       },
       "examples": [
         {
@@ -15061,7 +15061,7 @@
         "hanzi_target": "上班",
         "hanzi_after": "。",
         "pinyin": "Wǒ měitiān dōu xǐhuan shàng bān.",
-        "meaning": "I like to go work every day."
+        "meaning": "I like to go to work every day."
       },
       "examples": [
         {
@@ -15847,11 +15847,11 @@
       "mnemonic": "Combine 楼 (multi-story building) + 上 (above) -> whole meaning: \"upstairs\".",
       "sound_tag": "Pronounced: lóu shàng",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "楼上",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège lóu shàng hěn yǒuyòng.",
-        "meaning": "This (upstairs) is very useful."
+        "hanzi_after": "",
+        "pinyin": "lóu shàng",
+        "meaning": "Common word: upstairs"
       },
       "examples": [
         {
@@ -15907,11 +15907,11 @@
       "mnemonic": "Combine 晚 (night) + 上 (above) -> whole meaning: \"evening\".",
       "sound_tag": "Pronounced: wǎn shang",
       "micro_context": {
-        "hanzi_before": "我们",
+        "hanzi_before": "常用词：",
         "hanzi_target": "晚上",
-        "hanzi_after": "见面吧。",
-        "pinyin": "Wǒmen wǎn shang jiànmiàn ba.",
-        "meaning": "Let's meet (evening)."
+        "hanzi_after": "",
+        "pinyin": "wǎn shang",
+        "meaning": "Common word: evening"
       },
       "examples": [
         {
@@ -15967,11 +15967,11 @@
       "mnemonic": "Combine 网 (net) + 上 (above) -> whole meaning: \"online\".",
       "sound_tag": "Pronounced: wǎng shàng",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "网上",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège wǎng shàng hěn yǒuyòng.",
-        "meaning": "This (online) is very useful."
+        "hanzi_after": "",
+        "pinyin": "wǎng shàng",
+        "meaning": "Common word: online"
       },
       "examples": [
         {
@@ -16077,11 +16077,11 @@
       "mnemonic": "Combine 右 (right) + 边 (border) -> whole meaning: \"right side\".",
       "sound_tag": "Pronounced: yòu bian",
       "micro_context": {
-        "hanzi_before": "他现在在",
+        "hanzi_before": "常用词：",
         "hanzi_target": "右边",
-        "hanzi_after": "。",
-        "pinyin": "Tā xiànzài zài yòu bian.",
-        "meaning": "He is at/in right side right now."
+        "hanzi_after": "",
+        "pinyin": "yòu bian",
+        "meaning": "Common word: right side"
       },
       "examples": [
         {
@@ -16145,11 +16145,11 @@
       "mnemonic": "Combine 不 (no) + 客 (guest) + 气 (air) -> whole meaning: \"you're welcome\".",
       "sound_tag": "Pronounced: bù kè qi",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "平时大家常说“",
         "hanzi_target": "不客气",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège bù kè qi hěn yǒuyòng.",
-        "meaning": "This (you're welcome) is very useful."
+        "hanzi_after": "”。",
+        "pinyin": "Píngshí dàjiā cháng shuō \"bù kè qi\".",
+        "meaning": "People often say \"you're welcome\" (不客气)."
       },
       "examples": [
         {
@@ -16265,11 +16265,11 @@
       "mnemonic": "Combine 安 (peaceful) + 静 (still) -> whole meaning: \"quiet\".",
       "sound_tag": "Pronounced: ān jìng",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "安静",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège ān jìng hěn yǒuyòng.",
-        "meaning": "This (quiet) is very useful."
+        "hanzi_after": "",
+        "pinyin": "ān jìng",
+        "meaning": "Common word: quiet"
       },
       "examples": [
         {
@@ -16325,11 +16325,11 @@
       "mnemonic": "Combine 不 (no) + 错 (error) -> whole meaning: \"correct\".",
       "sound_tag": "Pronounced: bù cuò",
       "micro_context": {
-        "hanzi_before": "他现在在",
+        "hanzi_before": "常用词：",
         "hanzi_target": "不错",
-        "hanzi_after": "。",
-        "pinyin": "Tā xiànzài zài bù cuò.",
-        "meaning": "He is at/in correct right now."
+        "hanzi_after": "",
+        "pinyin": "bù cuò",
+        "meaning": "Common word: correct"
       },
       "examples": [
         {
@@ -16385,11 +16385,11 @@
       "mnemonic": "Combine 不 (no) + 够 (enough) -> whole meaning: \"not enough\".",
       "sound_tag": "Pronounced: bù gòu",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "不够",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège bù gòu hěn yǒuyòng.",
-        "meaning": "This (not enough) is very useful."
+        "hanzi_after": "",
+        "pinyin": "bù gòu",
+        "meaning": "Common word: not enough"
       },
       "examples": [
         {
@@ -16445,11 +16445,11 @@
       "mnemonic": "Combine 不 (no) + 久 (long ago) -> whole meaning: \"not long (after)\".",
       "sound_tag": "Pronounced: bù jiǔ",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "不久",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège bù jiǔ hěn yǒuyòng.",
-        "meaning": "This (not long (after)) is very useful."
+        "hanzi_after": "",
+        "pinyin": "bù jiǔ",
+        "meaning": "Common word: not long (after)"
       },
       "examples": [
         {
@@ -16685,11 +16685,11 @@
       "mnemonic": "Combine 多 (much) + 云 (cloud) -> whole meaning: \"cloudy (meteorology)\".",
       "sound_tag": "Pronounced: duō yún",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "多云",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège duō yún hěn yǒuyòng.",
-        "meaning": "This (cloudy (meteorology)) is very useful."
+        "hanzi_after": "",
+        "pinyin": "duō yún",
+        "meaning": "Common word: cloudy (meteorology)"
       },
       "examples": [
         {
@@ -16745,11 +16745,11 @@
       "mnemonic": "Combine 节 (festival) + 目 (eye) -> whole meaning: \"program\".",
       "sound_tag": "Pronounced: jié mù",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "节目",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège jié mù hěn yǒuyòng.",
-        "meaning": "This (program) is very useful."
+        "hanzi_after": "",
+        "pinyin": "jié mù",
+        "meaning": "Common word: program"
       },
       "examples": [
         {
@@ -16925,11 +16925,11 @@
       "mnemonic": "Combine 晚 (night) + 会 (to assemble) -> whole meaning: \"evening party\".",
       "sound_tag": "Pronounced: wǎn huì",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "晚会",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège wǎn huì hěn yǒuyòng.",
-        "meaning": "This (evening party) is very useful."
+        "hanzi_after": "",
+        "pinyin": "wǎn huì",
+        "meaning": "Common word: evening party"
       },
       "examples": [
         {
@@ -16985,11 +16985,11 @@
       "mnemonic": "Combine 音 (sound) + 节 (festival) -> whole meaning: \"syllable\".",
       "sound_tag": "Pronounced: yīn jié",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "音节",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège yīn jié hěn yǒuyòng.",
-        "meaning": "This (syllable) is very useful."
+        "hanzi_after": "",
+        "pinyin": "yīn jié",
+        "meaning": "Common word: syllable"
       },
       "examples": [
         {
@@ -17165,11 +17165,11 @@
       "mnemonic": "Combine 北 (north) + 京 (capital city) -> whole meaning: \"Beijing\".",
       "sound_tag": "Pronounced: Běi jīng",
       "micro_context": {
-        "hanzi_before": "他现在在",
+        "hanzi_before": "常用词：",
         "hanzi_target": "北京",
-        "hanzi_after": "。",
-        "pinyin": "Tā xiànzài zài Běi jīng.",
-        "meaning": "He is at/in Beijing right now."
+        "hanzi_after": "",
+        "pinyin": "Běi jīng",
+        "meaning": "Common word: Beijing"
       },
       "examples": [
         {
@@ -17233,11 +17233,11 @@
       "mnemonic": "Combine 差 (difference) + 不 (no) + 多 (much) -> whole meaning: \"almost\".",
       "sound_tag": "Pronounced: chà bu duō",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "差不多",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège chà bu duō hěn yǒuyòng.",
-        "meaning": "This (almost) is very useful."
+        "hanzi_after": "",
+        "pinyin": "chà bu duō",
+        "meaning": "Common word: almost"
       },
       "examples": [
         {
@@ -17293,11 +17293,11 @@
       "mnemonic": "Combine 超 (to jump over) + 市 (city) -> whole meaning: \"supermarket (abbr. for 超级市场)\".",
       "sound_tag": "Pronounced: chāo shì",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "我们去",
         "hanzi_target": "超市",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège chāo shì hěn yǒuyòng.",
-        "meaning": "This (supermarket (abbr. for 超级市场)) is very useful."
+        "hanzi_after": "吧。",
+        "pinyin": "Wǒmen qù chāo shì ba.",
+        "meaning": "Let's go to the supermarket (abbr. for 超级市场)."
       },
       "examples": [
         {
@@ -17353,11 +17353,11 @@
       "mnemonic": "Combine 车 (cart) + 票 (bank note) -> whole meaning: \"ticket (for a bus or train)\".",
       "sound_tag": "Pronounced: chē piào",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "车票",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège chē piào hěn yǒuyòng.",
-        "meaning": "This (ticket (for a bus or train)) is very useful."
+        "hanzi_after": "",
+        "pinyin": "chē piào",
+        "meaning": "Common word: ticket (for a bus or train)"
       },
       "examples": [
         {
@@ -17413,11 +17413,11 @@
       "mnemonic": "Combine 车 (cart) + 站 (stand) -> whole meaning: \"rail station\".",
       "sound_tag": "Pronounced: chē zhàn",
       "micro_context": {
-        "hanzi_before": "他现在在",
+        "hanzi_before": "我们去",
         "hanzi_target": "车站",
-        "hanzi_after": "。",
-        "pinyin": "Tā xiànzài zài chē zhàn.",
-        "meaning": "He is at/in rail station right now."
+        "hanzi_after": "吧。",
+        "pinyin": "Wǒmen qù chē zhàn ba.",
+        "meaning": "Let's go to the rail station."
       },
       "examples": [
         {
@@ -17473,11 +17473,11 @@
       "mnemonic": "Combine 弟 (young brother) + 弟 (young brother) -> whole meaning: \"younger brother\".",
       "sound_tag": "Pronounced: dì di",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "弟弟",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège dì di hěn yǒuyòng.",
-        "meaning": "This (younger brother) is very useful."
+        "hanzi_after": "",
+        "pinyin": "dì di",
+        "meaning": "Common word: younger brother"
       },
       "examples": [
         {
@@ -17593,11 +17593,11 @@
       "mnemonic": "Combine 房 (building) + 间 (between) -> whole meaning: \"room\".",
       "sound_tag": "Pronounced: fáng jiān",
       "micro_context": {
-        "hanzi_before": "他现在在",
+        "hanzi_before": "我们去",
         "hanzi_target": "房间",
-        "hanzi_after": "。",
-        "pinyin": "Tā xiànzài zài fáng jiān.",
-        "meaning": "He is at/in room right now."
+        "hanzi_after": "吧。",
+        "pinyin": "Wǒmen qù fáng jiān ba.",
+        "meaning": "Let's go to the room."
       },
       "examples": [
         {
@@ -17653,11 +17653,11 @@
       "mnemonic": "Combine 房 (building) + 子 (son) -> whole meaning: \"house\".",
       "sound_tag": "Pronounced: fáng zi",
       "micro_context": {
-        "hanzi_before": "他现在在",
+        "hanzi_before": "我们去",
         "hanzi_target": "房子",
-        "hanzi_after": "。",
-        "pinyin": "Tā xiànzài zài fáng zi.",
-        "meaning": "He is at/in house right now."
+        "hanzi_after": "吧。",
+        "pinyin": "Wǒmen qù fáng zi ba.",
+        "meaning": "Let's go to the house."
       },
       "examples": [
         {
@@ -17773,11 +17773,11 @@
       "mnemonic": "Combine 哥 (elder brother) + 哥 (elder brother) -> whole meaning: \"older brother\".",
       "sound_tag": "Pronounced: gē ge",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "哥哥",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège gē ge hěn yǒuyòng.",
-        "meaning": "This (older brother) is very useful."
+        "hanzi_after": "",
+        "pinyin": "gē ge",
+        "meaning": "Common word: older brother"
       },
       "examples": [
         {
@@ -17823,11 +17823,11 @@
       "mnemonic": "Combine 孩 (baby) + 子 (son) -> whole meaning: \"child\".",
       "sound_tag": "Pronounced: hái zi",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "这位",
         "hanzi_target": "孩子",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège hái zi hěn yǒuyòng.",
-        "meaning": "This (child) is very useful."
+        "hanzi_after": "很友好。",
+        "pinyin": "Zhè wèi hái zi hěn yǒuhǎo.",
+        "meaning": "This child is very friendly."
       },
       "examples": [
         {
@@ -17883,11 +17883,11 @@
       "mnemonic": "Combine 汉 (Chinese people) + 语 (words) -> whole meaning: \"Chinese language\".",
       "sound_tag": "Pronounced: Hàn yǔ",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "汉语",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège Hàn yǔ hěn yǒuyòng.",
-        "meaning": "This (Chinese language) is very useful."
+        "hanzi_after": "",
+        "pinyin": "Hàn yǔ",
+        "meaning": "Common word: Chinese language"
       },
       "examples": [
         {
@@ -17943,11 +17943,11 @@
       "mnemonic": "Combine 汉 (Chinese people) + 字 (character) -> whole meaning: \"Chinese character\".",
       "sound_tag": "Pronounced: hàn zì",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "汉字",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège hàn zì hěn yǒuyòng.",
-        "meaning": "This (Chinese character) is very useful."
+        "hanzi_after": "",
+        "pinyin": "hàn zì",
+        "meaning": "Common word: Chinese character"
       },
       "examples": [
         {
@@ -18003,11 +18003,11 @@
       "mnemonic": "Combine 机 (desk) + 票 (bank note) -> whole meaning: \"air ticket\".",
       "sound_tag": "Pronounced: jī piào",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "机票",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège jī piào hěn yǒuyòng.",
-        "meaning": "This (air ticket) is very useful."
+        "hanzi_after": "",
+        "pinyin": "jī piào",
+        "meaning": "Common word: air ticket"
       },
       "examples": [
         {
@@ -18123,11 +18123,11 @@
       "mnemonic": "Combine 姐 (elder sister) + 姐 (elder sister) -> whole meaning: \"older sister\".",
       "sound_tag": "Pronounced: jiě jie",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "姐姐",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège jiě jie hěn yǒuyòng.",
-        "meaning": "This (older sister) is very useful."
+        "hanzi_after": "",
+        "pinyin": "jiě jie",
+        "meaning": "Common word: older sister"
       },
       "examples": [
         {
@@ -18178,11 +18178,11 @@
       "mnemonic": "Combine 留 (to stay) + 学 (learning) -> whole meaning: \"to study abroad\".",
       "sound_tag": "Pronounced: liú xué",
       "micro_context": {
-        "hanzi_before": "我每天都喜欢",
+        "hanzi_before": "我们去",
         "hanzi_target": "留学",
-        "hanzi_after": "。",
-        "pinyin": "Wǒ měitiān dōu xǐhuan liú xué.",
-        "meaning": "I like to study abroad every day."
+        "hanzi_after": "吧。",
+        "pinyin": "Wǒmen qù liú xué ba.",
+        "meaning": "Let's go to the to study abroad."
       },
       "examples": [
         {
@@ -18238,11 +18238,11 @@
       "mnemonic": "Combine 楼 (multi-story building) + 下 (below) -> whole meaning: \"downstairs\".",
       "sound_tag": "Pronounced: lóu xià",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "楼下",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège lóu xià hěn yǒuyòng.",
-        "meaning": "This (downstairs) is very useful."
+        "hanzi_after": "",
+        "pinyin": "lóu xià",
+        "meaning": "Common word: downstairs"
       },
       "examples": [
         {
@@ -18298,11 +18298,11 @@
       "mnemonic": "Combine 妈 (mother) + 妈 (mother) -> whole meaning: \"mama\".",
       "sound_tag": "Pronounced: mā ma",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "妈妈",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège mā ma hěn yǒuyòng.",
-        "meaning": "This (mama) is very useful."
+        "hanzi_after": "",
+        "pinyin": "mā ma",
+        "meaning": "Common word: mama"
       },
       "examples": [
         {
@@ -18343,11 +18343,11 @@
       "mnemonic": "Combine 门 (gate) + 票 (bank note) -> whole meaning: \"ticket (for theater\".",
       "sound_tag": "Pronounced: mén piào",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "门票",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège mén piào hěn yǒuyòng.",
-        "meaning": "This (ticket (for theater) is very useful."
+        "hanzi_after": "",
+        "pinyin": "mén piào",
+        "meaning": "Common word: ticket (for theater"
       },
       "examples": [
         {
@@ -18403,11 +18403,11 @@
       "mnemonic": "Combine 米 (rice) + 饭 (meal) -> whole meaning: \"(cooked) rice\".",
       "sound_tag": "Pronounced: mǐ fàn",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "米饭",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège mǐ fàn hěn yǒuyòng.",
-        "meaning": "This ((cooked) rice) is very useful."
+        "hanzi_after": "",
+        "pinyin": "mǐ fàn",
+        "meaning": "Common word: (cooked) rice"
       },
       "examples": [
         {
@@ -18463,11 +18463,11 @@
       "mnemonic": "Combine 哪 (which? where? how?) + 儿 (son) -> whole meaning: \"where?\".",
       "sound_tag": "Pronounced: nǎ r",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "哪儿",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège nǎ r hěn yǒuyòng.",
-        "meaning": "This (where?) is very useful."
+        "hanzi_after": "",
+        "pinyin": "nǎ r",
+        "meaning": "Common word: where?"
       },
       "examples": [
         {
@@ -18523,11 +18523,11 @@
       "mnemonic": "Combine 哪 (which? where? how?) + 里 (unit of distance equal to 0.5km) -> whole meaning: \"where?\".",
       "sound_tag": "Pronounced: nǎ lǐ",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "哪里",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège nǎ lǐ hěn yǒuyòng.",
-        "meaning": "This (where?) is very useful."
+        "hanzi_after": "",
+        "pinyin": "nǎ lǐ",
+        "meaning": "Common word: where?"
       },
       "examples": [
         {
@@ -18583,11 +18583,11 @@
       "mnemonic": "Combine 哪 (which? where? how?) + 些 (little) -> whole meaning: \"which ones?\".",
       "sound_tag": "Pronounced: nǎ xiē",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "哪些",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège nǎ xiē hěn yǒuyòng.",
-        "meaning": "This (which ones?) is very useful."
+        "hanzi_after": "",
+        "pinyin": "nǎ xiē",
+        "meaning": "Common word: which ones?"
       },
       "examples": [
         {
@@ -18643,11 +18643,11 @@
       "mnemonic": "Combine 男 (man) + 人 (man) -> whole meaning: \"a man\".",
       "sound_tag": "Pronounced: nán rén",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "这位",
         "hanzi_target": "男人",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège nán rén hěn yǒuyòng.",
-        "meaning": "This (a man) is very useful."
+        "hanzi_after": "很友好。",
+        "pinyin": "Zhè wèi nán rén hěn yǒuhǎo.",
+        "meaning": "This a man is very friendly."
       },
       "examples": [
         {
@@ -18703,11 +18703,11 @@
       "mnemonic": "Combine 男 (man) + 生 (life) -> whole meaning: \"schoolboy\".",
       "sound_tag": "Pronounced: nán shēng",
       "micro_context": {
-        "hanzi_before": "他现在在",
+        "hanzi_before": "这位",
         "hanzi_target": "男生",
-        "hanzi_after": "。",
-        "pinyin": "Tā xiànzài zài nán shēng.",
-        "meaning": "He is at/in schoolboy right now."
+        "hanzi_after": "很友好。",
+        "pinyin": "Zhè wèi nán shēng hěn yǒuhǎo.",
+        "meaning": "This schoolboy is very friendly."
       },
       "examples": [
         {
@@ -18763,11 +18763,11 @@
       "mnemonic": "Combine 旁 (side) + 边 (border) -> whole meaning: \"side\".",
       "sound_tag": "Pronounced: páng biān",
       "micro_context": {
-        "hanzi_before": "他现在在",
+        "hanzi_before": "常用词：",
         "hanzi_target": "旁边",
-        "hanzi_after": "。",
-        "pinyin": "Tā xiànzài zài páng biān.",
-        "meaning": "He is at/in side right now."
+        "hanzi_after": "",
+        "pinyin": "páng biān",
+        "meaning": "Common word: side"
       },
       "examples": [
         {
@@ -18823,11 +18823,11 @@
       "mnemonic": "Combine 钱 (money) + 包 (wrap) -> whole meaning: \"purse\".",
       "sound_tag": "Pronounced: qián bāo",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "钱包",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège qián bāo hěn yǒuyòng.",
-        "meaning": "This (purse) is very useful."
+        "hanzi_after": "",
+        "pinyin": "qián bāo",
+        "meaning": "Common word: purse"
       },
       "examples": [
         {
@@ -18883,11 +18883,11 @@
       "mnemonic": "Combine 请 (to ask) + 坐 (seat) -> whole meaning: \"please\".",
       "sound_tag": "Pronounced: qǐng zuò",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "请坐",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège qǐng zuò hěn yǒuyòng.",
-        "meaning": "This (please) is very useful."
+        "hanzi_after": "",
+        "pinyin": "qǐng zuò",
+        "meaning": "Common word: please"
       },
       "examples": [
         {
@@ -19003,11 +19003,11 @@
       "mnemonic": "Combine 晚 (night) + 饭 (meal) -> whole meaning: \"evening meal\".",
       "sound_tag": "Pronounced: wǎn fàn",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "晚饭",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège wǎn fàn hěn yǒuyòng.",
-        "meaning": "This (evening meal) is very useful."
+        "hanzi_after": "",
+        "pinyin": "wǎn fàn",
+        "meaning": "Common word: evening meal"
       },
       "examples": [
         {
@@ -19063,11 +19063,11 @@
       "mnemonic": "Combine 网 (net) + 友 (friend) -> whole meaning: \"online friend\".",
       "sound_tag": "Pronounced: wǎng yǒu",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "这位",
         "hanzi_target": "网友",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège wǎng yǒu hěn yǒuyòng.",
-        "meaning": "This (online friend) is very useful."
+        "hanzi_after": "很友好。",
+        "pinyin": "Zhè wèi wǎng yǒu hěn yǒuhǎo.",
+        "meaning": "This online friend is very friendly."
       },
       "examples": [
         {
@@ -19183,11 +19183,11 @@
       "mnemonic": "Combine 小 (small) + 姐 (elder sister) -> whole meaning: \"young lady\".",
       "sound_tag": "Pronounced: xiǎo jie",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "小姐",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège xiǎo jie hěn yǒuyòng.",
-        "meaning": "This (young lady) is very useful."
+        "hanzi_after": "",
+        "pinyin": "xiǎo jie",
+        "meaning": "Common word: young lady"
       },
       "examples": [
         {
@@ -19243,11 +19243,11 @@
       "mnemonic": "Combine 谢 (to thank) + 谢 (to thank) -> whole meaning: \"to thank\".",
       "sound_tag": "Pronounced: xiè xie",
       "micro_context": {
-        "hanzi_before": "我每天都喜欢",
+        "hanzi_before": "平时大家常说“",
         "hanzi_target": "谢谢",
-        "hanzi_after": "。",
-        "pinyin": "Wǒ měitiān dōu xǐhuan xiè xie.",
-        "meaning": "I like to thank every day."
+        "hanzi_after": "”。",
+        "pinyin": "Píngshí dàjiā cháng shuō \"xiè xie\".",
+        "meaning": "People often say \"to thank\" (谢谢)."
       },
       "examples": [
         {
@@ -19298,11 +19298,11 @@
       "mnemonic": "Combine 星 (star) + 期 (a period of time) -> whole meaning: \"week\".",
       "sound_tag": "Pronounced: xīng qī",
       "micro_context": {
-        "hanzi_before": "我们",
+        "hanzi_before": "常用词：",
         "hanzi_target": "星期",
-        "hanzi_after": "见面吧。",
-        "pinyin": "Wǒmen xīng qī jiànmiàn ba.",
-        "meaning": "Let's meet (week)."
+        "hanzi_after": "",
+        "pinyin": "xīng qī",
+        "meaning": "Common word: week"
       },
       "examples": [
         {
@@ -19358,11 +19358,11 @@
       "mnemonic": "Combine 学 (learning) + 校 (school) -> whole meaning: \"school\".",
       "sound_tag": "Pronounced: xué xiào",
       "micro_context": {
-        "hanzi_before": "他现在在",
+        "hanzi_before": "我们去",
         "hanzi_target": "学校",
-        "hanzi_after": "。",
-        "pinyin": "Tā xiànzài zài xué xiào.",
-        "meaning": "He is at/in school right now."
+        "hanzi_after": "吧。",
+        "pinyin": "Wǒmen qù xué xiào ba.",
+        "meaning": "Let's go to the school."
       },
       "examples": [
         {
@@ -19418,11 +19418,11 @@
       "mnemonic": "Combine 一 (one) + 半 (half) -> whole meaning: \"half\".",
       "sound_tag": "Pronounced: yī bàn",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "一半",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège yī bàn hěn yǒuyòng.",
-        "meaning": "This (half) is very useful."
+        "hanzi_after": "",
+        "pinyin": "yī bàn",
+        "meaning": "Common word: half"
       },
       "examples": [
         {
@@ -19486,11 +19486,11 @@
       "mnemonic": "Combine 音 (sound) + 乐 (cheerful) + 会 (to assemble) -> whole meaning: \"concert\".",
       "sound_tag": "Pronounced: yīn yuè huì",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "音乐会",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège yīn yuè huì hěn yǒuyòng.",
-        "meaning": "This (concert) is very useful."
+        "hanzi_after": "",
+        "pinyin": "yīn yuè huì",
+        "meaning": "Common word: concert"
       },
       "examples": [
         {
@@ -19546,11 +19546,11 @@
       "mnemonic": "Combine 早 (early) + 饭 (meal) -> whole meaning: \"breakfast\".",
       "sound_tag": "Pronounced: zǎo fàn",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "早饭",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège zǎo fàn hěn yǒuyòng.",
-        "meaning": "This (breakfast) is very useful."
+        "hanzi_after": "",
+        "pinyin": "zǎo fàn",
+        "meaning": "Common word: breakfast"
       },
       "examples": [
         {
@@ -19606,11 +19606,11 @@
       "mnemonic": "Combine 左 (left) + 边 (border) -> whole meaning: \"left\".",
       "sound_tag": "Pronounced: zuǒ bian",
       "micro_context": {
-        "hanzi_before": "他现在在",
+        "hanzi_before": "常用词：",
         "hanzi_target": "左边",
-        "hanzi_after": "。",
-        "pinyin": "Tā xiànzài zài zuǒ bian.",
-        "meaning": "He is at/in left right now."
+        "hanzi_after": "",
+        "pinyin": "zuǒ bian",
+        "meaning": "Common word: left"
       },
       "examples": [
         {
@@ -19906,11 +19906,11 @@
       "mnemonic": "Combine 房 (building) + 屋 (building) -> whole meaning: \"house\".",
       "sound_tag": "Pronounced: fáng wū",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "我们去",
         "hanzi_target": "房屋",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège fáng wū hěn yǒuyòng.",
-        "meaning": "This (house) is very useful."
+        "hanzi_after": "吧。",
+        "pinyin": "Wǒmen qù fáng wū ba.",
+        "meaning": "Let's go to the house."
       },
       "examples": [
         {
@@ -20094,11 +20094,11 @@
       "mnemonic": "Combine 火 (fire) + 车 (cart) + 站 (stand) -> whole meaning: \"train station\".",
       "sound_tag": "Pronounced: huǒ chē zhàn",
       "micro_context": {
-        "hanzi_before": "他现在在",
+        "hanzi_before": "我们去",
         "hanzi_target": "火车站",
-        "hanzi_after": "。",
-        "pinyin": "Tā xiànzài zài huǒ chē zhàn.",
-        "meaning": "He is at/in train station right now."
+        "hanzi_after": "吧。",
+        "pinyin": "Wǒmen qù huǒ chē zhàn ba.",
+        "meaning": "Let's go to the train station."
       },
       "examples": [
         {
@@ -20162,11 +20162,11 @@
       "mnemonic": "Combine 教 (school) + 学 (learning) + 楼 (multi-story building) -> whole meaning: \"teaching block\".",
       "sound_tag": "Pronounced: jiào xué lóu",
       "micro_context": {
-        "hanzi_before": "他现在在",
+        "hanzi_before": "常用词：",
         "hanzi_target": "教学楼",
-        "hanzi_after": "。",
-        "pinyin": "Tā xiànzài zài jiào xué lóu.",
-        "meaning": "He is at/in teaching block right now."
+        "hanzi_after": "",
+        "pinyin": "jiào xué lóu",
+        "meaning": "Common word: teaching block"
       },
       "examples": [
         {
@@ -20282,11 +20282,11 @@
       "mnemonic": "Combine 景 (scenery) + 色 (color) -> whole meaning: \"scenery\".",
       "sound_tag": "Pronounced: jǐng sè",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "景色",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège jǐng sè hěn yǒuyòng.",
-        "meaning": "This (scenery) is very useful."
+        "hanzi_after": "",
+        "pinyin": "jǐng sè",
+        "meaning": "Common word: scenery"
       },
       "examples": [
         {
@@ -20342,11 +20342,11 @@
       "mnemonic": "Combine 绝 (to cut) + 对 (correct) -> whole meaning: \"absolute\".",
       "sound_tag": "Pronounced: jué duì",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "绝对",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège jué duì hěn yǒuyòng.",
-        "meaning": "This (absolute) is very useful."
+        "hanzi_after": "",
+        "pinyin": "jué duì",
+        "meaning": "Common word: absolute"
       },
       "examples": [
         {
@@ -20402,11 +20402,11 @@
       "mnemonic": "Combine 美 (beautiful) + 丽 (beautiful) -> whole meaning: \"beautiful\".",
       "sound_tag": "Pronounced: měi lì",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "美丽",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège měi lì hěn yǒuyòng.",
-        "meaning": "This (beautiful) is very useful."
+        "hanzi_after": "",
+        "pinyin": "měi lì",
+        "meaning": "Common word: beautiful"
       },
       "examples": [
         {
@@ -20462,11 +20462,11 @@
       "mnemonic": "Combine 美 (beautiful) + 食 (food) -> whole meaning: \"culinary delicacy\".",
       "sound_tag": "Pronounced: měi shí",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "美食",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège měi shí hěn yǒuyòng.",
-        "meaning": "This (culinary delicacy) is very useful."
+        "hanzi_after": "",
+        "pinyin": "měi shí",
+        "meaning": "Common word: culinary delicacy"
       },
       "examples": [
         {
@@ -20530,11 +20530,11 @@
       "mnemonic": "Combine 男 (man) + 孩 (baby) + 儿 (son) -> whole meaning: \"erhua variant of 男孩\".",
       "sound_tag": "Pronounced: nán hái r",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "男孩儿",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège nán hái r hěn yǒuyòng.",
-        "meaning": "This (erhua variant of 男孩) is very useful."
+        "hanzi_after": "",
+        "pinyin": "nán hái r",
+        "meaning": "Common word: erhua variant of 男孩"
       },
       "examples": [
         {
@@ -20598,11 +20598,11 @@
       "mnemonic": "Combine 男 (man) + 朋 (friend) + 友 (friend) -> whole meaning: \"boyfriend\".",
       "sound_tag": "Pronounced: nán péng you",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "这位",
         "hanzi_target": "男朋友",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège nán péng you hěn yǒuyòng.",
-        "meaning": "This (boyfriend) is very useful."
+        "hanzi_after": "很友好。",
+        "pinyin": "Zhè wèi nán péng you hěn yǒuhǎo.",
+        "meaning": "This boyfriend is very friendly."
       },
       "examples": [
         {
@@ -20666,11 +20666,11 @@
       "mnemonic": "Combine 女 (woman) + 孩 (baby) + 儿 (son) -> whole meaning: \"erhua variant of 女孩\".",
       "sound_tag": "Pronounced: nǚ hái r",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "女孩儿",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège nǚ hái r hěn yǒuyòng.",
-        "meaning": "This (erhua variant of 女孩) is very useful."
+        "hanzi_after": "",
+        "pinyin": "nǚ hái r",
+        "meaning": "Common word: erhua variant of 女孩"
       },
       "examples": [
         {
@@ -20734,11 +20734,11 @@
       "mnemonic": "Combine 女 (woman) + 朋 (friend) + 友 (friend) -> whole meaning: \"girlfriend\".",
       "sound_tag": "Pronounced: nǚ péng you",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "这位",
         "hanzi_target": "女朋友",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège nǚ péng you hěn yǒuyòng.",
-        "meaning": "This (girlfriend) is very useful."
+        "hanzi_after": "很友好。",
+        "pinyin": "Zhè wèi nǚ péng you hěn yǒuhǎo.",
+        "meaning": "This girlfriend is very friendly."
       },
       "examples": [
         {
@@ -20854,11 +20854,11 @@
       "mnemonic": "Combine 上 (above) + 衣 (cloth) -> whole meaning: \"jacket\".",
       "sound_tag": "Pronounced: shàng yī",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "上衣",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège shàng yī hěn yǒuyòng.",
-        "meaning": "This (jacket) is very useful."
+        "hanzi_after": "",
+        "pinyin": "shàng yī",
+        "meaning": "Common word: jacket"
       },
       "examples": [
         {
@@ -20914,11 +20914,11 @@
       "mnemonic": "Combine 食 (food) + 品 (article) -> whole meaning: \"foodstuff\".",
       "sound_tag": "Pronounced: shí pǐn",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "食品",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège shí pǐn hěn yǒuyòng.",
-        "meaning": "This (foodstuff) is very useful."
+        "hanzi_after": "",
+        "pinyin": "shí pǐn",
+        "meaning": "Common word: foodstuff"
       },
       "examples": [
         {
@@ -21034,11 +21034,11 @@
       "mnemonic": "Combine 屋 (building) + 子 (son) -> whole meaning: \"house\".",
       "sound_tag": "Pronounced: wū zi",
       "micro_context": {
-        "hanzi_before": "他现在在",
+        "hanzi_before": "我们去",
         "hanzi_target": "屋子",
-        "hanzi_after": "。",
-        "pinyin": "Tā xiànzài zài wū zi.",
-        "meaning": "He is at/in house right now."
+        "hanzi_after": "吧。",
+        "pinyin": "Wǒmen qù wū zi ba.",
+        "meaning": "Let's go to the house."
       },
       "examples": [
         {
@@ -21102,11 +21102,11 @@
       "mnemonic": "Combine 小 (small) + 孩 (baby) + 儿 (son) -> whole meaning: \"erhua variant of 小孩\".",
       "sound_tag": "Pronounced: xiǎo hái r",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "小孩儿",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège xiǎo hái r hěn yǒuyòng.",
-        "meaning": "This (erhua variant of 小孩) is very useful."
+        "hanzi_after": "",
+        "pinyin": "xiǎo hái r",
+        "meaning": "Common word: erhua variant of 小孩"
       },
       "examples": [
         {
@@ -21170,11 +21170,11 @@
       "mnemonic": "Combine 小 (small) + 朋 (friend) + 友 (friend) -> whole meaning: \"child\".",
       "sound_tag": "Pronounced: xiǎo péng yǒu",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "这位",
         "hanzi_target": "小朋友",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège xiǎo péng yǒu hěn yǒuyòng.",
-        "meaning": "This (child) is very useful."
+        "hanzi_after": "很友好。",
+        "pinyin": "Zhè wèi xiǎo péng yǒu hěn yǒuhǎo.",
+        "meaning": "This child is very friendly."
       },
       "examples": [
         {
@@ -21374,11 +21374,11 @@
       "mnemonic": "Combine 一 (one) + 块 (piece) + 儿 (son) -> whole meaning: \"erhua variant of 一块\".",
       "sound_tag": "Pronounced: yī kuài r",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "一块儿",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège yī kuài r hěn yǒuyòng.",
-        "meaning": "This (erhua variant of 一块) is very useful."
+        "hanzi_after": "",
+        "pinyin": "yī kuài r",
+        "meaning": "Common word: erhua variant of 一块"
       },
       "examples": [
         {
@@ -21434,11 +21434,11 @@
       "mnemonic": "Combine 有 (to have) + 效 (result) -> whole meaning: \"effective\".",
       "sound_tag": "Pronounced: yǒu xiào",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "有效",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège yǒu xiào hěn yǒuyòng.",
-        "meaning": "This (effective) is very useful."
+        "hanzi_after": "",
+        "pinyin": "yǒu xiào",
+        "meaning": "Common word: effective"
       },
       "examples": [
         {
@@ -21554,11 +21554,11 @@
       "mnemonic": "Combine 左 (left) + 右 (right) -> whole meaning: \"left and right\".",
       "sound_tag": "Pronounced: zuǒ yòu",
       "micro_context": {
-        "hanzi_before": "他现在在",
+        "hanzi_before": "常用词：",
         "hanzi_target": "左右",
-        "hanzi_after": "。",
-        "pinyin": "Tā xiànzài zài zuǒ yòu.",
-        "meaning": "He is at/in left and right right now."
+        "hanzi_after": "",
+        "pinyin": "zuǒ yòu",
+        "meaning": "Common word: left and right"
       },
       "examples": [
         {
@@ -21614,11 +21614,11 @@
       "mnemonic": "Combine 班 (class) + 长 (long) -> whole meaning: \"class monitor\".",
       "sound_tag": "Pronounced: bān zhǎng",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "班长",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège bān zhǎng hěn yǒuyòng.",
-        "meaning": "This (class monitor) is very useful."
+        "hanzi_after": "",
+        "pinyin": "bān zhǎng",
+        "meaning": "Common word: class monitor"
       },
       "examples": [
         {
@@ -21734,11 +21734,11 @@
       "mnemonic": "Combine 帮 (to help) + 助 (to help) -> whole meaning: \"assistance\".",
       "sound_tag": "Pronounced: bāng zhù",
       "micro_context": {
-        "hanzi_before": "这个",
+        "hanzi_before": "常用词：",
         "hanzi_target": "帮助",
-        "hanzi_after": "很有用。",
-        "pinyin": "Zhège bāng zhù hěn yǒuyòng.",
-        "meaning": "This (assistance) is very useful."
+        "hanzi_after": "",
+        "pinyin": "bāng zhù",
+        "meaning": "Common word: assistance"
       },
       "examples": [
         {
