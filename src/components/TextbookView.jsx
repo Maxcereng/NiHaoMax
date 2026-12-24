@@ -21,6 +21,47 @@ function shuffleArray(arr) {
   return copy;
 }
 
+/**
+ * Find example sentences from the current lesson's language_points that contain
+ * the given vocab/dictation item (handles patterns like 一边……,一边…… or 除了……以外).
+ */
+function findLessonExamples(item, lesson) {
+  if (!item?.hanzi || !lesson?.language_points) return [];
+
+  const raw = item.hanzi.trim();
+  const cleanTokens = raw
+    .split(/[…,，、（）()]+/)
+    .map((t) => t.trim())
+    .filter((t) => t.length >= 1);
+
+  const matched = [];
+  const seen = new Set();
+
+  for (const lp of lesson.language_points) {
+    for (const ex of lp.examples || []) {
+      const zh = ex.zh || '';
+      if (seen.has(zh)) continue;
+
+      const isMatch =
+        zh.includes(raw.replace(/[…,，.。]/g, '')) ||
+        (cleanTokens.length > 0 && cleanTokens.every((tok) => zh.includes(tok)));
+
+      if (isMatch) {
+        seen.add(zh);
+        matched.push({
+          word: ex.zh,
+          pinyin: ex.pinyin,
+          meaning: ex.en,
+          lpTitle: lp.title,
+        });
+      }
+      if (matched.length >= 2) return matched;
+    }
+  }
+
+  return matched;
+}
+
 export default function TextbookView({ textbookData, exercisesData, charLookup = {} }) {
   const lessons =
     textbookData?.textbook_expressway_to_chinese_2?.lessons ||
@@ -63,7 +104,7 @@ export default function TextbookView({ textbookData, exercisesData, charLookup =
     };
   };
 
-  // Convert lesson new_words to QuizGame's word-deck format
+  // Convert lesson new_words to QuizGame's word-deck format WITH matched lesson sentences
   const allVocabQuizDeck = useMemo(() => {
     if (!currentLesson?.new_words) return [];
     return currentLesson.new_words.map((item, idx) => ({
@@ -71,7 +112,7 @@ export default function TextbookView({ textbookData, exercisesData, charLookup =
       word: item.hanzi.replace(/[…,，.。]/g, ''),
       pinyin_display: item.pinyin,
       meaning: item.meaning,
-      examples: [],
+      examples: findLessonExamples(item, currentLesson),
     }));
   }, [currentLesson]);
 
@@ -84,6 +125,10 @@ export default function TextbookView({ textbookData, exercisesData, charLookup =
   }, [currentLesson, dictSeed]);
 
   const currentDictItem = dictationQueue[dictIdx] || dictationQueue[0];
+  const currentDictExamples = useMemo(
+    () => (currentDictItem ? findLessonExamples(currentDictItem, currentLesson) : []),
+    [currentDictItem, currentLesson]
+  );
 
   const handleLessonChange = (num) => {
     setSelectedLessonNum(num);
@@ -320,26 +365,57 @@ export default function TextbookView({ textbookData, exercisesData, charLookup =
                 </div>
 
                 {dictResult !== null && (
-                  <div
-                    style={{
-                      marginTop: '1rem',
-                      display: 'flex',
-                      alignItems: 'center',
-                      justifyContent: 'center',
-                      gap: '0.45rem',
-                      fontSize: '1.05rem',
-                    }}
-                  >
-                    {dictResult ? (
-                      <CheckCircle2 size={18} color="#22c55e" />
-                    ) : (
-                      <XCircle size={18} color="#ef4444" />
+                  <div style={{ marginTop: '1rem' }}>
+                    <div
+                      style={{
+                        display: 'flex',
+                        alignItems: 'center',
+                        justifyContent: 'center',
+                        gap: '0.45rem',
+                        fontSize: '1.05rem',
+                      }}
+                    >
+                      {dictResult ? (
+                        <CheckCircle2 size={18} color="#22c55e" />
+                      ) : (
+                        <XCircle size={18} color="#ef4444" />
+                      )}
+                      <span>
+                        {dictResult
+                          ? `Correct! ${currentDictItem.hanzi}`
+                          : `Expected: ${currentDictItem.hanzi}`}
+                      </span>
+                    </div>
+
+                    {currentDictExamples.length > 0 && (
+                      <div
+                        style={{
+                          marginTop: '0.85rem',
+                          paddingTop: '0.75rem',
+                          borderTop: '1px dashed var(--border)',
+                          textAlign: 'left',
+                        }}
+                      >
+                        <div style={{ fontSize: '0.75rem', color: 'var(--muted)', marginBottom: '0.35rem' }}>
+                          In Lesson {currentLesson.lesson_number} Language Points:
+                        </div>
+                        {currentDictExamples.map((ex, i) => (
+                          <div key={i} style={{ marginBottom: '0.45rem' }}>
+                            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+                              <span className="example-word">{ex.word}</span>
+                              <button
+                                className="btn-audio-mini"
+                                onClick={() => speakMandarin(ex.word, 0.9)}
+                              >
+                                <Volume2 size={13} />
+                              </button>
+                            </div>
+                            <div className="example-pinyin">{ex.pinyin}</div>
+                            <div className="example-meaning">{ex.meaning}</div>
+                          </div>
+                        ))}
+                      </div>
                     )}
-                    <span>
-                      {dictResult
-                        ? `Correct! ${currentDictItem.hanzi}`
-                        : `Expected: ${currentDictItem.hanzi}`}
-                    </span>
                   </div>
                 )}
               </div>
@@ -356,6 +432,7 @@ export default function TextbookView({ textbookData, exercisesData, charLookup =
             <div className="examples-grid">
               {vocabList.map((item, idx) => {
                 const badge = getMetaBadge(item);
+                const lessonExs = findLessonExamples(item, currentLesson);
                 return (
                   <div key={`${item.hanzi}-${idx}`} className="example-card">
                     <div className="example-top">
@@ -387,6 +464,35 @@ export default function TextbookView({ textbookData, exercisesData, charLookup =
                       <div style={{ marginTop: '0.4rem', display: 'flex', gap: '0.35rem' }}>
                         {badge.rank && <span className="meta-tag">Freq #{badge.rank}</span>}
                         {badge.hsk && <span className="meta-tag">HSK {badge.hsk}</span>}
+                      </div>
+                    )}
+
+                    {lessonExs.length > 0 && (
+                      <div
+                        style={{
+                          marginTop: '0.6rem',
+                          paddingTop: '0.5rem',
+                          borderTop: '1px dashed var(--border)',
+                        }}
+                      >
+                        <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '0.35rem' }}>
+                          <span style={{ fontSize: '0.95rem', fontWeight: 500 }}>
+                            {lessonExs[0].word}
+                          </span>
+                          <button
+                            className="btn-audio-mini"
+                            onClick={() => speakMandarin(lessonExs[0].word, 0.9)}
+                            title="Listen to example sentence"
+                          >
+                            <Volume2 size={12} />
+                          </button>
+                        </div>
+                        <div style={{ fontSize: '0.8rem', color: 'var(--accent)' }}>
+                          {lessonExs[0].pinyin}
+                        </div>
+                        <div style={{ fontSize: '0.8rem', color: 'var(--muted)' }}>
+                          {lessonExs[0].meaning}
+                        </div>
                       </div>
                     )}
                   </div>
